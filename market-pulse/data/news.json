@@ -1,7 +1,85 @@
 {
-  "generated_at": "2026-11-28T08:17:35Z",
+  "generated_at": "2026-11-28T20:28:42Z",
   "session_date": "2026-11-28",
   "items": [
+    {
+      "id": "20261128-amd-tensorwave-457mw-hardware-sizing",
+      "time": "2026-11-28T08:00:00Z",
+      "headline": "Analysts size OpenAI's 457 MW TensorWave commitment at $4.6B-$9.1B of AMD hardware, with revenue landing in 2027",
+      "impact": 6,
+      "direction": "bullish",
+      "scope": "company",
+      "tickers": [
+        "AMD",
+        "MU",
+        "NVDA",
+        "AVGO"
+      ],
+      "why": "The contract itself was known; what is new is a dollar frame (IO Fund: roughly $4.6B-$9.1B of AMD hardware, derived from $10-20B per gigawatt deployment cost) that converts a megawatt headline into a modellable 2027 revenue line against consensus. It is also the first publicly named neocloud under OpenAI's six-gigawatt AMD commitment, which de-risks the assumption that those gigawatts find financed homes rather than staying as a letter of intent. Each MI455X rack carries heavy HBM content, so the same deployment schedule underwrites memory bookings, while every gigawatt placed on Instinct is a gigawatt not placed on Nvidia.",
+      "source": "Yahoo Finance / Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNGRqM2NVZ1N5V1hJY2lGNV80RGlqRk94Tl9fTkJJWUxUYWRzNkxqY0J3YkZieWZXV2YtOHNNbi1Kc296ZGRGOVNyX0RoQlRMQWM0MFcwUXBXblpxYjFvWWpmVHBmZnA0RnlqaUtjU1E0cmNIT3VZTzNxQ1JackdTSnh1RGhIaGxnS2FZZkxUaXUwUVV2T1h1Zg?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261128-mrvl-ubs-buy-reiterated-into-print",
+      "time": "2026-11-28T07:00:00Z",
+      "headline": "UBS reiterates Buy on Marvell with a $200 target heading into the fiscal Q3 report",
+      "impact": 5,
+      "direction": "bullish",
+      "scope": "company",
+      "tickers": [
+        "MRVL",
+        "AVGO",
+        "TSM",
+        "ANET"
+      ],
+      "why": "A bulge-bracket reiteration right before the print signals the sell side is not cutting numbers despite a brutal month for the shares, which matters because the bear case has been order deferrals in custom silicon rather than optics demand. The target sits well below the published consensus average, so the practical effect is to compress the dispersion of estimates and anchor expectations lower into the event rather than to re-rate the stock outright. The read-through is to the whole merchant-versus-custom ASIC debate: confirmation of Marvell's attach rates supports the custom-accelerator thesis that also drives Broadcom and the foundry that builds both.",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV212Nm1lQ1Zpa2JZZGZybE9TUzEyMDdNUEVZYXVCZThIOHNwN3BELXQzbHIyYlBFeGhTMEJORFZGYzZOZnNzUVA5bnB5NTJVZDMzYmV2Wmk1VkVTZm1GN3YxYkRWcWFhamEwekhBc25IMmxhVVVSQUVyZmthX2cxWHh3U0tLbE5zWXk3MGhLSGFQVnB6cDJTM05KeDBLOUVXSkU3ai1xbEtrMWV1LWxENWgtSHBXS19LcHRoUFZySDduSVNmNy1xdGZ4ZlBZTmhNU0pr?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261128-tsm-taiwan-gdp-ai-demand-confirmation",
+      "time": "2026-11-28T06:00:00Z",
+      "headline": "Taiwan growth tracking its fastest in nearly five decades on AI hardware exports",
+      "impact": 5,
+      "direction": "bullish",
+      "scope": "sector",
+      "tickers": [
+        "TSM",
+        "NVDA",
+        "AMAT",
+        "LRCX",
+        "KLAC",
+        "ASML",
+        "AVGO"
+      ],
+      "why": "Taiwan's national accounts are effectively a high-frequency proxy for AI server and foundry shipments, so an upgrade of this magnitude is hard evidence that units actually left the island in the quarter rather than sitting as backlog. That directly contradicts the demand-air-pocket narrative that has been compressing semi multiples through November, and it supports the capex plans that drive the equipment names. The caveat is that export strength is a lagging confirmation of orders already placed and says nothing about 2027 bookings.",
+      "source": "The420",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDJ5UUdEWDZMM3FFWEN5VWJpeTlKemw4NVFEbllXMWE3U3JpZFFpMUFqUi02MDR6Y2pzS3VGbkgwMlBHYmJ5STV6NDV1c0JXNEtBa1o5ZmRSSWVVeHNnUk1nU1BubUVBSU9ncXdVc1YybzZKdjNueE9YM0NQcXFhUkdCbVA3OC03ajUwaGlrV1lRdHc?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261128-nvda-distributor-china-rental-block",
+      "time": "2026-11-27T23:00:00Z",
+      "headline": "Nvidia distributors told to withhold GPUs from any cloud provider renting capacity to Chinese entities, closing the remote-access loophole",
+      "impact": 7,
+      "direction": "uncertain",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "SMCI",
+        "AVGO",
+        "MU",
+        "TSM",
+        "AMD",
+        "ANET"
+      ],
+      "why": "The screen moves from a proportional test (previously chips withheld only above a majority-rented threshold) to an absolute one, so a neocloud with any Chinese tenant loses allocation entirely. That makes compliance binary and forces offshore GPU landlords to either purge Chinese demand or lose supply, removing a real slice of incremental rack orders from the order book for Nvidia, its ODM/server chain and the memory and networking content that ships with each rack. Offsetting this, a hard bright line lowers the tail risk of a diversion-driven enforcement action or licence suspension, which is what the credit and multiple have been discounting.",
+      "source": "\ub514\uc9c0\ud138\ud22c\ub370\uc774",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVXVEN1RZTEZZQnVQWVFiNGl1c1hwSnNCVExLTEx2UXp3UlJvUE9JTmNUc0Q2bFFmS2poLWcxUXBfdl92VmZXRmJZVllYMVFTcU4tQ3pabV9wN3RaRFYzN29aTEZqbHVYdEtxclJvcEVqampoWURmektTMkE3OVpzMjN4M0dudFhYNmxxOUlTQW80Z0k0WXlBQmR4T1FfUDI3dENwZXRMZkxFMnBYcncxd0pBemFEbHlFRU5oMHdQbDVBOVFtR1dWRw?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261127-amd-erste-downgrade-buy-to-hold",
       "time": "2026-11-27T14:30:00Z",
@@ -773,86 +851,6 @@
       "why": "Gallium and germanium are feedstock for RF, power and optical components and for the compound-semiconductor and packaging layers that sit around AI accelerators, so a lapse would have raised input costs and introduced build-schedule risk into 2027 bills of materials. Extending the pause removes a near-term cost and allocation shock from consensus gross-margin assumptions, but the deliberately short two-month window means it is a reprieve rather than a settlement and leaves a fresh binary date in late January. Procurement teams will likely keep paying up to pre-build inventory, which is a modest working-capital drag rather than an earnings cut.",
       "source": "International Business Times",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb0EzMGstN3I2a3NtWC1FdkhJckRHSHo5b3o4aE1LaHE4UmZZS2tSVnlxSUx3LWNnOVhnUk9jMm1DSTZuclNjYTVRVjY0VldkUllqYU5yX0ZDWHhJeExnZG5XSl9jYnBrbjhRTWJHWk5fN2FWd3kzbjQtdlltX2hMZDlDRzhOelZyNUxv?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261124-us-morocco-ai-chip-export-easing",
-      "time": "2026-11-24T06:00:00Z",
-      "headline": "US eases AI accelerator export restrictions for Morocco",
-      "impact": 5,
-      "direction": "bullish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "MU",
-        "SMCI",
-        "ANET"
-      ],
-      "view_note": null,
-      "why": "Each country moved out of the restricted tier opens a sovereign-AI buyer that can sign multi-year datacentre build contracts, adding incremental TAM that does not depend on US hyperscaler capex cycles. The volume from a single mid-size market is small, but the policy direction matters more than the unit count: it signals the administration is using tiered approvals as leverage rather than blanket denial, lowering the tail risk investors price into accelerator and AI-infrastructure revenue outside China.",
-      "source": "Barlaman Today",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX1RkalZVb1pjRHhUbk5VVDhjNEgzSTRWSWNwcVByNjVYNk1VMi1vQzdkX1J2UFhvWVo0clNTeGxIM0poYkY3bmxxWEFkRERQQlVhOHgwc0RTYVRIVHJrbzVjRnVNTTREWTN2OUswOEpjLTR1QVlnUFRLYWZJV0lQNE5WY0JuNHJRSFBWVUhB?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261124-amd-s3-337m-warrant-share-registration",
-      "time": "2026-11-24T05:30:00Z",
-      "headline": "AMD files S-3 registering up to 337M shares for resale tied to OpenAI and Meta warrants; stock slips overnight",
-      "impact": 6,
-      "direction": "bearish",
-      "scope": "company",
-      "tickers": [
-        "AMD",
-        "NVDA",
-        "META",
-        "AVGO",
-        "TSM",
-        "MU"
-      ],
-      "why": "Registering ~337M shares formalises a float expansion of roughly a fifth of shares outstanding, so every future EPS line for AMD must be modelled on a materially larger diluted count even though the warrants only vest against GPU purchase milestones and high share-price strikes. The near-term effect is a persistent supply overhang that caps the multiple, while the economic offset \u2014 multi-gigawatt accelerator commitments from two of the largest AI buyers \u2014 only shows up in revenue later. Read-through is positive for the AI compute complex: it re-evidences that hyperscaler and lab capex is being locked in with a second merchant GPU vendor, which pressures NVDA's pricing but supports foundry and HBM demand at TSM and MU.",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdEJEc3NMNGhjTHlKR2tiMTFLWHZrYjBTUmdsMjZseVRCWVpCdDVKUmxCV0kzYnE4MFhPQno1cHZIQzBOWGhzQ0FvNXdsN1dRcnd5RDY2VG13UnlqU1V5Yi1EZGdvTGxTdGc2XzM2RHRzbE01NGFOaThXMlhqTjVuVUlWN1RuM3FHME9kdEFEMUdud1hYVG5tRGNhRk0?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261124-tsla-spacex-merger-special-committees",
-      "time": "2026-11-24T05:23:00Z",
-      "headline": "Tesla and SpaceX name special-committee directors and hire banks to negotiate a combination",
-      "impact": 9,
-      "direction": "uncertain",
-      "scope": "company",
-      "tickers": [
-        "TSLA",
-        "SPY",
-        "QQQ"
-      ],
-      "why": "Standing up independent committees on both sides with bankers attached moves this from Musk-adjacent speculation to a live, negotiable transaction, which means Tesla's equity now trades on exchange-ratio math rather than auto and robotaxi fundamentals alone. A stock-funded deal would dilute existing holders while importing Starlink's subscription cash flows and a launch franchise, changing both the earnings mix and the appropriate multiple, and it would consolidate Musk's voting control. Conflict-of-interest litigation and a shareholder vote are the two gates that make direction genuinely two-sided.",
-      "source": "Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd1IzaXRYZ1Zmel9FV1BGMUVhdlVxcHhJZTR1aVZNSEFjMXUyUDdZMlhKME5qRHRYdjRmWlE2Rm1WR2s2N0RzcWpVQUdaNVREQlBzTWxCWHRha2FqZUZMYk5GcklEcE84MmlXNUwyb3pQSGVoSlB5QVNEbUFXMWZyVkVZNGRCbF8wYVM5cUZBbDBYcTNNTi1OLUEzQ0VIN3VYak02Nk14Qmx0M3J6aF85YWlQZHpEWU5uUkV1MTQ2d3o1R01nMWdwQWktQTA?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261124-tsm-mature-node-16nm-14nm-control-scope",
-      "time": "2026-11-24T04:00:00Z",
-      "headline": "New BIS rules pull decade-old 16nm/14nm nodes into scope, freezing TSMC orders for affected smartphone, TV and automotive chip designers",
-      "impact": 6,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "TSM",
-        "QCOM",
-        "ASML",
-        "AMAT",
-        "LRCX",
-        "KLAC",
-        "AVGO",
-        "MRVL"
-      ],
-      "why": "Extending licence requirements down to mature logic nodes converts an AI-specific control regime into a volume-business problem: 16nm and 14nm underpin high-unit, low-ASP smartphone, display and automotive parts, so a licence queue there idles capacity that TSMC had been running full and pushes affected designers back to 28/40nm. The earnings mechanism is utilisation and mix at the foundry plus deferred tool pull-through for the equipment names, since China mature-node fabs lose the incentive to upgrade. It also raises the probability that Chinese customers accelerate qualification of domestic foundries, a permanent share loss rather than a timing shift.",
-      "source": "Tom's Hardware",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOdGtOVnNvTVh4Z2R4dkZnUVlXTThveFFlT0dxVjFuQnB1Rjd1X3RzRDJtRDd2SEF1WkR0ZDBWQi1fT3A3anBLUmJwbVBSSUd1UFY3ZXdOZllwTURpTzVxTjYwM1dlYm1CcE5pMFhGeTJ4b0VLNTRTeG1EaHRwQ3hCX3hHTGFhME0wX2ozZTM5bmNHcXBucVdfVG1QQmVDS3VVRWtwQkkybTFiSWtUNTZmZGF4SWh0SjlzdEVqWHlNS2cyM3hrVmZoNDRKdEF0aGhtZVpOcURQTE8wTWdRbkg3UGd0UmtDbERwTmNtb1NDWnh3YjhvQ3JUVWdHVk15QjZKamRIMUhNMmpGeEFfbElCRUZhTmdsZWkxdy1Lc2NtSldKeXc5eVVFYjA0X2liR20xMVo0RWV4ZERtd1h6M194ZjZCZVR0QQ?oc=5",
       "alerted": false
     }
   ]
