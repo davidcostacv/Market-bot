@@ -1,7 +1,116 @@
 {
-  "generated_at": "2026-11-29T07:51:02Z",
+  "generated_at": "2026-11-29T20:47:48Z",
   "session_date": "2026-11-29",
   "items": [
+    {
+      "id": "20261129-nvda-hassett-tighten-controls-if-diversion-confirmed",
+      "time": "2026-11-29T15:00:00Z",
+      "headline": "NEC director Hassett says White House will tighten advanced-chip export controls if Nvidia diversion to China is confirmed; next-gen sales to face more rigorous licensing",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "MU",
+        "TSM",
+        "SMCI",
+        "ANET",
+        "MRVL",
+        "AMAT",
+        "LRCX",
+        "KLAC",
+        "QCOM",
+        "INTC"
+      ],
+      "why": "This moves the policy baseline from enforcement of existing rules to a conditional commitment to new restrictions on next-generation parts, which is the opposite direction from Treasury's stance eight days ago that no further curbs were needed \u2014 the administration is now publicly split. A tighter licensing regime on Vera Rubin-class product removes the optionality investors had been pricing for a partial China re-opening and lengthens shipment lead times via end-user verification, compressing the multiple on the whole AI hardware chain rather than just Nvidia. AMD is caught in the same net given its own pending China-ties scrutiny, and memory, foundry and networking suppliers lose attach revenue on any restricted systems.",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSU5HemNYUTZMa1ZjTHpERlB5R0c0RkxWbWxkZzF4Sm9GRlBmTmxlelVvTy1wRERlX1FCQVNYQ3A0M0hsYWZRaW95Zm11ZHB0VHQybmtaSlBJZGFHR3BmaHY3azJ1VWRLODd4UHpjbEJBM3ltVFdyYlo3RkNjcEtHU1dqSTdmbzlvQm55d01jcUN5ZHBMRy1fQmNvb2thR1ZfZGxRY3owV2RWc3AyWTFnZzF6MEgyaW5jSnc?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261129-nvda-spacex-44b-vera-rubin-supply-confirmed",
+      "time": "2026-11-29T14:05:00Z",
+      "headline": "Nvidia confirmed as chip supplier into SpaceX's approved $44B Apollo/Goldman-financed satellite AI data center program",
+      "impact": 6,
+      "direction": "bullish",
+      "scope": "company",
+      "tickers": [
+        "NVDA",
+        "MU",
+        "TSM",
+        "AVGO",
+        "ANET",
+        "SMCI",
+        "GS"
+      ],
+      "why": "This is a funded, non-hyperscaler GPU buyer of size, which matters because the bear case on Nvidia's 2027 backlog is concentration in four cloud customers whose capex is now being questioned by credit markets. Debt-financed equipment leases convert into firm Vera Rubin orders with HBM, foundry and networking attach, so the read-through runs to Micron, TSMC and the switching suppliers. Goldman's role as lead arranger also signals bank appetite for GPU-collateralized paper is not yet closed, which pushes back on the AI-credit-freeze narrative.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNFgxVXNGN1kydkYwbmVuQTlHV0g1elZKMWNYenhJdjZjUVJLSkM2b1hzZHBCcWEtcWtLR0xraDBmSVJSRDlwWUI1U1JPcDltblNwRnZPOXduYW1pbUk1U3ZkanFfU3BQYjdDY3ZPMHZYZWh1cE44QWVOS04zVFJRSmt3M1pCaVJmZkh2dkZaZ2g?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261129-nvda-gtc-dc-keynote-reassigned-huang-absent",
+      "time": "2026-11-29T13:00:00Z",
+      "headline": "Nvidia's Washington GTC opens Dec 1 with the keynote reassigned away from Huang, who is in closed-door House questioning the same day",
+      "impact": 5,
+      "direction": "uncertain",
+      "scope": "company",
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "MU",
+        "TSM",
+        "ANET",
+        "SMCI"
+      ],
+      "why": "GTC keynotes have historically been the venue where Nvidia sets roadmap and customer-commitment expectations that analysts feed into out-year estimates; a keynote delivered by product VPs rather than the CEO lowers the probability of headline-grabbing supply or partnership announcements that typically reset the demand narrative. The scheduling collision with Capitol Hill also means the week's Nvidia news flow will be dominated by export-control politics rather than product, skewing the event-risk distribution to the downside for the whole AI hardware complex.",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONDhTdlNkaVZTenEtaXN4QkFfVENnWEdaNlZlNUt1VU1sM1ZaOVo3SVNYUVlLcTNBR2duZmNnSW1FdWZzdTZ6dFhRR1o3QVh1MVR0ZUNMR1BnamJGenNKMERma2hqS1FoOHZTaTE3b0FKUTlWckVTR0l3UFFHa3VmdGFpemVyTHVaNU1RZzRlLVRhWW1GTmZoVzg1aE1PWExhTEZMbjliUFZSVWc0Vmw2Tg?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261129-semis-ndaa-vehicle-gop-white-house-export-clash",
+      "time": "2026-11-29T12:00:00Z",
+      "headline": "Congressional Republicans move to attach chip export controls to the NDAA, setting up a lame-duck clash with the White House over Nvidia China policy",
+      "impact": 6,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "MU",
+        "SMCI",
+        "TSM",
+        "ANET"
+      ],
+      "why": "Attaching chip restrictions to a must-pass defense authorization is materially different from a standalone bill that can be left to die in committee \u2014 it converts a low-probability legislative risk into a statutory outcome the administration can only stop by vetoing defense spending. Codified controls also strip the executive's discretion to grant case-by-case licenses, which is the mechanism Nvidia and AMD have relied on to keep any China revenue in the model. The overhang applies a persistent discount to the China line item that sell-side models still partially carry.",
+      "source": "The Hill",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41Q18xTkRldklLNG02RnlEMElsMU5jeElici1hX1d2enc2cjJZVDdXUjEwWUV2N3Bwb3hhcDdqcHJIN01NbldINEh2eW5yczdRakRUeFJFaUNCbmJ2ZGhsNDU0Vm1DNVRXRUllLXFsREdJX2h0OUZGQWk5WW_SAYIBQVVfeXFMT1ZEZXkwMjR2QTF5RzIzTkUxWl9HdU9fWjhlUzBaSHdRdC1yR2tSQ0Z0TjR6MnZjejlzblZvUlJYclFKWVg4WDJ3WjEzR3FLdWNrcVBfcDI0YzZEQXgtWWRHWlFiOFkwanlybG5FdUdORklCNWRMT3UxWWlXaW94NW5LQQ?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261129-nvda-500b-financing-framework-undeployed",
+      "time": "2026-11-29T11:00:00Z",
+      "headline": "Nvidia's $500B AI infrastructure financing framework has not deployed any capital since Huang's reinstatement",
+      "impact": 5,
+      "direction": "uncertain",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "SMCI",
+        "AVGO",
+        "MU",
+        "ORCL",
+        "MSFT"
+      ],
+      "why": "The financing vehicle is the demand-side plumbing for Nvidia's second-tier customers \u2014 neoclouds and sovereign buyers who cannot fund GPU purchases off their own balance sheets \u2014 so an undeployed facility means a slice of the forward backlog is contingent rather than contracted. If capital does start flowing it pulls orders forward and validates the installed-base expansion; if it stalls, the revenue path depends entirely on hyperscalers whose capex is already under credit-market scrutiny. The binary nature of that funding question is itself a source of multiple compression until it resolves.",
+      "source": "Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPVjhFV25qTkx1YnVKRXoxY0lKZkNWZWhtd3JUZ3VnRUlsZkNiNkpIOThmVFVqbnBjczgxVnY3TnQ2Z0FRcWMtRUQ2LTE2X0hnaXZVcHBVMm9mU0lyZEhMMV9KaDRCNnhYSEtVWkxQQ21vaGVtYVVHbFAyQTB5YklzbnA0eTJ4eWotSUJnaFZYTnVDN1lQUDVleWVSRjFnMjRfbnZjVHFmckZ5LUpIU25LUmFPQUhxOF9SbFN3cVdRMnAwbTNWUUI1RFlpZjVCQkFwWXRlTlZWUW1GS04wMGJNR2h4MVBuTWg0NzFKYkRCcXN3UTZMYmRWUUpFYmpWRDdLVlFIazQyaVdjUQ?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261128-googl-spacex-compute-rental-interest",
       "time": "2026-11-28T18:00:00Z",
@@ -734,104 +843,6 @@
       "why": "Most of the marginal GPU order book is financed, with accelerators pledged as collateral against useful-life assumptions of five years or more; if lenders shorten that assumed depreciation schedule, advance rates fall and the same equity cheque buys fewer chips. That tightens the credit channel feeding Nvidia and AMD order flow without any change in stated end-demand, and it hits the thin-margin integrators hardest. For the banks it is a defensive margin story \u2014 better underwriting, smaller book.",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORUJzZHdsdUt1VDhNT2xRY1VSX3VQZFpET1NKVHlyNlF3V0FvbENTYkt4akxXbElMOENpZ0xwNEtJTkIyTnIxV0MzU2xjVWUwRm5qVUJvbE1Gc25rRk1fOWtCX1NtYU5qZ1VVdTF1c2hlbmwzWDgwQ0RrMUlJR0sxTEJleU1Gd3JtOXNOWHd2UkZBUV83RkwybnhLWlpjQzdhOTNxY2xqdk9lR2paWTVZRVF6YkZoYWxVV0dSaFB0OA?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261125-nvda-china-diversion-reuters-investigation",
-      "time": "2026-11-25T11:00:00Z",
-      "headline": "Reuters investigation details the channels through which Chinese buyers obtained restricted Nvidia accelerators",
-      "impact": 6,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "SMCI",
-        "TSM",
-        "AVGO"
-      ],
-      "why": "Documented diversion routes give Commerce and Congress the evidentiary basis to extend licensing from named end-users to intermediaries, resellers and rented offshore capacity, which raises compliance cost and lengthens the sales cycle in every tier-2 geography. The second-order risk is retroactive enforcement against partners already in the channel, which makes distributors and integrators tighten credit and order terms even where shipments remain legal.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU05FY1hvQmJod19oM3p3aTZQaS1CdktCWEZsSnk0TmVWREE1a0tmVW5kVnBxdG5VNU1TX2FmWnZ1aTc1UEQyblFkSklCZ3NlcU1XQUZQVDUwTXZ6R3BoVjlRb1RPY0pTNGdmUUdNZkw0Zi1oanJOcXFieGlBdzRTN05pa3FsaVhUWVk0UWpzc0hkN2kySGF6bGRpU1Y1a2IyNi1iaUFQZThLNVZON0E?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261125-nvda-china-resellers-seek-new-buyers",
-      "time": "2026-11-25T10:00:00Z",
-      "headline": "Nvidia channel partners hunt for replacement buyers as Washington closes China export loopholes",
-      "impact": 6,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "TSM",
-        "AVGO"
-      ],
-      "why": "Grey-channel and third-country reselling has quietly absorbed a slice of accelerator supply that never shows up as China revenue in the filings; shutting those routes removes real demand units rather than merely redirecting paperwork. Inventory that has to be re-placed with new customers typically clears at a discount, which pressures blended ASPs in the quarter it happens. Foundry and substrate suppliers feel it one quarter later through order trimming.",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQR0FFc0dNY1lQRTdKdnJMNnRFYlBhYU9hVkhJOXlQYlJfbGN4QUpaN0NYMTJfdU1UV01LcTl6WndpQWxHNkV4cVl4M25ZNmtZbkZNZ29aUlBsUV9wNFVXU1FkY3hNSW00TWtuMVBuRjJmcXlPTHpRMjlhcHFYeGFhQzZEX0hmdkQxZzNYaUdLbU54VmJTcU5KVG1xZEFSX1lHSTRUSlBlcmc3ZC1xOVFnakJBX2czZVdKSzEwNURIOTZnQzBjZVBMY003eTFQS0NvR3Q0TTJKckcxUnhFY3hzZ01sb0NoV2pp?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261125-nvda-citi-pt-raise-240",
-      "time": "2026-11-25T09:30:00Z",
-      "headline": "Citi raises Nvidia price target to $240, calling the leadership overhang resolved",
-      "impact": 7,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "AVGO",
-        "TSM",
-        "MU",
-        "AMD",
-        "ANET",
-        "MRVL"
-      ],
-      "why": "A bulge-bracket target increase that rests on removing a governance discount rather than raising estimates tells you the sell side is re-underwriting the multiple, which is what institutional allocators need before re-adding size after a forced de-risking. Because Nvidia's valuation anchors the whole accelerator complex, a restored key-man premium lifts the comparable multiples applied to its foundry, memory and networking suppliers. The risk is that it collides with the S&P Global governance warning pointing the other way.",
-      "source": "TechFlow",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYjNmZUpWVDlPcmZsVzVRUXRSblYwUDEzODB2QzdFaTVDamdFWTBQZkxQbnpLY1FHWGdZNm1taC1YclBNcHNjRFpKaV9XTG5LeTdpODFsdlIyZzJ1LUJBXzM5aHZCQk83dmxOV2N1b01vdnJ3X19aWWJzREk5TVRxM25vcU50SGc?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261125-nvda-government-equity-stake-pardon-floated",
-      "time": "2026-11-25T03:00:00Z",
-      "headline": "Trump says a federal equity stake in Nvidia is 'probably not too late' and leaves a Huang pardon on the table",
-      "impact": 7,
-      "direction": "uncertain",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "INTC",
-        "AMD",
-        "AVGO",
-        "TSM",
-        "MU"
-      ],
-      "why": "A government equity position on the Intel template would be issued below market and dilute existing holders, while also embedding political objectives into capital allocation, product roadmaps and China licensing decisions \u2014 a structural reason for investors to pay a lower multiple on the same earnings. The pardon talk signals the export-control investigations around the CEO remain live into next week's congressional testimony, keeping headline risk and a possible restriction on China shipments unresolved. Peers trade on the same read: a state-equity precedent extending across US chipmakers would reprice sector governance risk, not just Nvidia's.",
-      "source": "Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ1pxUXlOYnQzSVRGaGRVLWxzNXdsV0ZQS18tLTk4NEk5VTBlUmVUb0VTT2tLaGFYa01wOVFBUHhBRkx5XzdPV1hDYkxtcE1mU1VCOXNYNWZ3S0pLZEJkbnBOUExWaXJwWFpwWTBncGxpb2JtQkh1RnJjVGdSalBtU2NGT1VrQjNxV3RQb3FTVmYxenJvYUpsLVF5WVNoZGRPdk1jSWtQdHk5ZVFpQTZyakdnQXNrQl8xYWs0N2g2eEQ?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261125-asml-match-act-ndaa-dutch-pushback",
-      "time": "2026-11-24T21:21:00Z",
-      "headline": "Dutch lawmakers press government to block US MATCH Act as Congress weighs attaching it to the NDAA",
-      "impact": 7,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "ASML",
-        "AMAT",
-        "LRCX",
-        "KLAC",
-        "TSM",
-        "INTC"
-      ],
-      "why": "The MATCH Act would force the Netherlands and Japan to mirror US controls and reaches older DUV tools, not just EUV, putting at risk the China business ASML expects to be roughly a fifth of this year's sales plus the high-margin installed-base service annuity that follows those tools. Attaching it to the must-pass defense bill converts a slow diplomatic process into a dated legislative event, so the risk is no longer theoretical and compresses the multiple on 2027 bookings visibility. Read-through is direct to US deposition and metrology vendors, whose China mature-node revenue would be hit by the same unilateral-extension mechanism, and indirectly supportive of non-China capacity owners.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzVHX3hnSlM5Wlc1cnprdlZlZ2tEUi1TNkJHYTRzMjUzbnVtek5JSVVFNjZLdXZmeXlUT2lGRFFRaHdZd2pwMWY0MkI3M0tZRVI1d3NmRmotalRHQXdOd3NzUi1ocmJFZU9CY3ByUmZZN3pBSTc3V2NkS0V6d2Jfbzg4V2hJZF81ZHp4djVOU2RJTExUOG1fUlNmYXk3Uy1GWlYxbnR1NmFYcWxjSTRLblNzMmU4UQ?oc=5",
       "alerted": false
     }
   ]
