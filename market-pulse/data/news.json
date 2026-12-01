@@ -1,7 +1,149 @@
 {
-  "generated_at": "2026-11-30T08:52:38Z",
-  "session_date": "2026-11-30",
+  "generated_at": "2026-12-01T02:56:46Z",
+  "session_date": "2026-12-01",
   "items": [
+    {
+      "id": "20261201-nvda-huang-testimony-day-one-export-probe",
+      "time": "2026-12-01T05:00:00Z",
+      "headline": "Huang begins multi-committee congressional testimony on China chip sales as Nvidia overhauls export compliance",
+      "impact": 6,
+      "direction": "uncertain",
+      "scope": "company",
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "TSM",
+        "MU",
+        "SMCI",
+        "ANET"
+      ],
+      "why": "The hearings are the forcing event that determines whether Congress attaches binding export-control language to the defence bill, which would convert a discretionary licensing regime into statute and permanently remove a China revenue option Nvidia currently carries at near zero in consensus. A credible compliance overhaul and no new disclosure of diversion would lift the governance discount; any admission of licence breaches opens penalty and restriction risk. The resolution sets sentiment for the whole AI hardware complex, since export policy is now the dominant swing factor over demand.",
+      "source": "\ud5e4\ub7f4\ub4dc\uacbd\uc81c",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxX0VvX2x4RldpcGFMSG1tQ3NjTG5aaGJNZVpUcWdVWTQ4QXllMEViUkxEakpfOUJ6cVZJVUVXamFqU3lDMDF6VVFOb3J2d08zSG14VExJQQ?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261130-asml-bookings-visibility-2028-capacity-expansion",
+      "time": "2026-11-30T20:49:00Z",
+      "headline": "ASML flags 2027 effectively booked out and demand visibility into 2028, weighing ~30% annual capacity expansion",
+      "impact": 6,
+      "direction": "bullish",
+      "scope": "sector",
+      "tickers": [
+        "ASML",
+        "LRCX",
+        "AMAT",
+        "KLAC",
+        "TSM",
+        "MU",
+        "INTC"
+      ],
+      "why": "Backlog that covers a full year ahead converts ASML's revenue from cyclical to contracted, which supports a higher multiple, and a stated willingness to add roughly 30% capacity a year implies the company believes the order book is durable rather than pulled forward. Tool-level visibility is the cleanest leading indicator of foundry and memory capex, so it raises the floor under equipment peers' 2027-28 estimates. It also argues the AI buildout is constrained by supply, not demand, which cuts against the bubble narrative driving the recent semis drawdown.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelloZ1NuVGQ3Y3dVRGloUzBUU0FfbzRQZkctcTVma2VSUnVmMnlWODd6dGJIQS01ZVVwYzR1Qng1Q2RLWGYxaHRrTXFRM0VuemdGbkxuNzZwaFc4dXNfb09ONWhkV3NiVllVTS1heERGTndLaExJUlR0ZTE1X3pUVjlQcE16TFFSTllNWlE0dzRHY0gzN3lZaw?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261130-macro-us-joint-advisory-china-business-risk",
+      "time": "2026-11-30T20:00:00Z",
+      "headline": "State, DHS and USTR issue joint advisory warning Beijing's new decrees create heightened risk for US firms in China",
+      "impact": 6,
+      "direction": "bearish",
+      "scope": "macro",
+      "tickers": [
+        "AAPL",
+        "TSLA",
+        "NVDA",
+        "QCOM",
+        "INTC",
+        "AMD",
+        "MU",
+        "TSM",
+        "AVGO"
+      ],
+      "why": "A formal interagency advisory pushes boards to re-underwrite China exposure \u2014 inventory, data, personnel and licensing \u2014 which raises the discount rate applied to China-derived revenue even before any rule changes. For hardware names with Chinese assembly or end-demand, it increases the perceived probability of retaliatory licensing or operational seizure, a tail risk that compresses the multiple rather than near-term EPS. It also signals Washington is laying groundwork for further restrictions ahead of this week's export-control hearings.",
+      "source": "The Tech Buzz",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN25XMDJpQUFpTUp6TUxiTXhGZUZmWmVUQTN6Qk5HU0FCWUxZUHRPS1U0Ykw1anZfaEVoTHVUbGFlN0FQeUZxZkpEMDBrWTh2UXIxYlFsemNoMUVnbWtJTkZhcEtWYUlLc2JVdVBMcmFLcGpUTkZmMVpyT2FYS29vbkdPYnA1alVuQXNsY05icXV4VWJXZ1Mydw?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261130-asml-eu-formal-opposition-match-act",
+      "time": "2026-11-30T17:00:00Z",
+      "headline": "EU trade chief tells USTR the bloc rejects US attempt to impose China chip-export rules on ASML",
+      "impact": 7,
+      "direction": "bullish",
+      "scope": "sector",
+      "tickers": [
+        "ASML",
+        "LRCX",
+        "AMAT",
+        "KLAC",
+        "TSM"
+      ],
+      "why": "EU-level opposition, on top of the Dutch government's objection, lowers the probability that extraterritorial US legislation can actually bind ASML's China shipments and service revenue, protecting a double-digit slice of system sales and the high-margin installed-base business that the market has been discounting. The mechanism is regulatory probability, not demand: each step that makes forced compliance less enforceable restores earnings that sell-side models had been haircutting. If Washington escalates anyway, the same channel reverses, so the risk is two-sided for the whole semicap group.",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeXdjNFZTTktXcVk5UzliZ25tbUhqQTllR280eHpPMm1OdVRjZ3VHU3pFTTlmWV9xSEI1T3lFandUX242cS1SVV8zTTNnRW1LYWZNd3kwZW9pX3dlSzJWRmRaR2YzRmtsWDl1dTNpaG43NjJDelVTSloybWxkZU93MDNtZDFoWDVjRnh6aDQ0aEEwU01LSHRwQlFkQkxDb0JvUXoxaE5IeDZXcGc?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261130-mu-domestic-memory-rival-threat",
+      "time": "2026-11-30T16:00:00Z",
+      "headline": "Barron's flags a new competitor targeting the US memory market as Micron shares rebound",
+      "impact": 5,
+      "direction": "bearish",
+      "scope": "company",
+      "tickers": [
+        "MU",
+        "INTC",
+        "NVDA",
+        "AMD"
+      ],
+      "why": "Micron's current multiple embeds a structurally tighter DRAM/HBM market and a domestic-supply premium tied to onshoring policy; a credible second US-based supplier erodes both by adding bits and removing scarcity pricing power in the out-years. Memory earnings are almost entirely a function of price per bit, so incremental supply announcements move the 2028 EPS path far more than volume news. The timing matters because it lands into the December quarter print, when management must defend pricing assumptions.",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NU0tIMEVIcm55UFBBQ3NGSFh5OFNCQlNlYTRXOVBxYXJObUJRaFRDbXZaUWdubEk0VHRmazlRRVFnZktQUFAxcHo5R0hiX1p5VEZ3b2xZS3A4dmJjZnFhUjcxallHcW9sN0pYRFp4TjVFTm1sY0E?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261130-avgo-morgan-stanley-top-semi-pick-over-nvda",
+      "time": "2026-11-30T14:30:00Z",
+      "headline": "Morgan Stanley replaces Nvidia with Broadcom as top semiconductor pick, $505 target",
+      "impact": 7,
+      "direction": "bullish",
+      "scope": "sector",
+      "tickers": [
+        "AVGO",
+        "NVDA",
+        "MRVL",
+        "TSM",
+        "GOOGL",
+        "META",
+        "ANET"
+      ],
+      "why": "A top-pick swap at a bulge-bracket house reallocates the marginal AI-semis dollar toward custom ASIC exposure and away from merchant GPU exposure, which is a multiple event rather than an estimate event \u2014 Broadcom re-rates on the same numbers while Nvidia loses a sponsor at a moment when its governance overhang is unresolved. It also validates the hyperscaler custom-silicon capex thesis that feeds Marvell and TSMC foundry/advanced-packaging loadings, and implicitly caps how much of 2027 accelerator TAM the Street assigns to NVDA.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTVRvcE5XeG9UUmt0QjJ4dWlubEJGdmVvZGFFUE0yQUxQZlR4ZHl0TTIwbFZtd1lhdlRCR2NhQlJTTk9ISEVxZTBnZ3lhUEpXSmJDV0VybXNlMXA3aUwxMHloZzhqSFpaWWRucE5xUGpubHRRYmhSYzNYUk9mRWFnRkpIcFBBZ0Yya0IyRDFMZXBaTENDdHdvT0tlNk0?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261130-mrvl-morgan-stanley-target-cut-equalweight",
+      "time": "2026-11-30T13:00:00Z",
+      "headline": "Morgan Stanley cuts Marvell 12-month target to $196 from $300, keeps Equal-weight, hours before Q3 print",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "company",
+      "tickers": [
+        "MRVL",
+        "AVGO",
+        "NVDA",
+        "TSM",
+        "ANET"
+      ],
+      "why": "The cut is a de-rating of the multiple, not a cut to estimates \u2014 the bank reportedly left forecasts intact \u2014 which signals the Street is now unwilling to capitalise custom-silicon growth at prior AI-cycle multiples and raises the bar for tonight's guidance to re-anchor the stock. Arriving the day of the print, it compresses the sell-side target band into the event and makes any in-line Q4 guide a negative catalyst. Read-through is direct to Broadcom's ASIC franchise, since the same discount-rate logic applies to the whole custom-accelerator complex.",
+      "source": "Coinpedia",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkVNTDVfb0hnY3lrQ0lWdHlMd1NJbzQzNm0xR2U0SEdDZ0dLejc2UnJDbUlLckxEMElmajgxUVQwd2xrNkZMZ1EwQy1ZUTJ2SjhjNjEyaUpYOHh3RUNzWlhmeTd4SzlKbmh0UnBQY05Na1Z2dmt5cGJEa1hoRm5zVGhkMGtiTTlHcDVhazBHMXNoMXpnQ1U5bTBuTjk0eDlhdGp3S3o1a9IBrAFBVV95cUxPVmc4cktMN21XdWRZT19BdHl6VmVydm9XXy1ETWQ2cEkyd1AwQlJCTDVNb1Q5S0UwMVI2am1sY1ZVbmpSY1l6ek9mNFF3ODFHRGlEM3FIX25PQzQzTUs2YUQycFI1dDJxOXJlS2dwazZ2VTRLdzJBZlJhMzFoaGhfeVNybUhNbzc3Q0xKdXJtbjZYRnhCN0dOMVJ6a3hxcEcwWmlZbkI1M2dqSkhr?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261130-tsla-spacex-all-stock-merger-near-agreement",
       "time": "2026-11-30T12:00:00Z",
@@ -694,151 +836,6 @@
       "why": "Memory is a pure price-times-volume business, so any downward revision to the DRAM contract price curve flows straight to Micron's gross margin with almost no cost offset \u2014 this is the single variable that sets the December-quarter print. Tariffs layered onto memory imports raise the landed cost of every server and PC bill of materials, squeezing OEM margins or forcing price increases that dampen unit demand. Note the two wire reports give slightly different declines for Micron (7% vs 6.63%), reflecting premarket versus session quotes.",
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdVJsOHU0U19rQXoydF81cTI2LXFGMGpnblRtTHdCMFpiZnpnZEZHRW0taEQyOXFKdXNmby1VYVVic0RTby00NThyaW8zYzNjRGJXeHZLVEQzWkIxUFYzeGZFTlRqdDItQl83X2UxeFZXVm9IYW9Hc0tmellMZFktb2hDbVhLZmlDZmg2OExSMHhKNklzanc?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261125-nvda-sp-global-credit-downgrade-warning",
-      "time": "2026-11-25T14:00:00Z",
-      "headline": "S&P Global flags possible Nvidia credit rating downgrade on governance risk",
-      "impact": 7,
-      "direction": "bearish",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "ORCL",
-        "SMCI",
-        "AMD"
-      ],
-      "why": "A ratings agency putting governance \u2014 not demand \u2014 at the centre of a downgrade path attaches a permanent risk premium to Nvidia's cost of capital at exactly the moment it is underwriting customer financing, equity stakes and prepay arrangements across the AI buildout. Higher funding costs at the apex vendor transmit to the neocloud and OEM customers that rely on Nvidia-backed credit support. It also legitimises the governance discount applied to the multiple after the leadership turmoil, which is a de-rating rather than an earnings event.",
-      "source": "Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdG5FX1hUSEdYa0toMWVMb29pN2RoeE5naGJESnE1Q1pzcU15M1FkX3NKOVVwa01ESm9ZM2hKa21xZHBzUkxLLWVvNEJ6VF9VNFRTYTBvT1k2T2V5QldBdVF0N2gtQWlGT0FzM3ZwT2dJeUk3WFl0dkJHa3ZOckRSempHLW9zRUVDTEdJNUJaYVVXbFFlMWFLNkV1UXJZUQ?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261125-crossasset-bitcoin-risk-appetite-breakdown",
-      "time": "2026-11-25T14:00:00Z",
-      "headline": "Bitcoin breaks lower into the PCE print, on track for its worst month in over three years",
-      "impact": 5,
-      "direction": "bearish",
-      "scope": "macro",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "NVDA",
-        "PLTR",
-        "TSLA"
-      ],
-      "why": "Crypto is the highest-beta expression of liquidity expectations, so a sustained breakdown while a December hike is being priced signals that leveraged risk books are de-grossing rather than rotating. That matters for the watchlist because the same multiple-expansion trade funds long-duration AI and retail-momentum equities, and forced deleveraging there typically shows up as correlated drawdowns in high-beta tech regardless of company fundamentals.",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUDBZOHNQQ1V2M2l0VjY0dXEwYlNRT2ZZbU15RzhaNkVzd1lCOWpLTERHTXVlNkN5NGU2czhwMlVqOW9UOXUtQnB1ZERnS2tMXy0tNlpvUXpxMm9NTUJZRUdZQTU3elFLbEhoWW9NN211VHRPamowdEJtaUpaNmpyMDVONHA4QzRGTWlVN3hzOXhNdGlWcW1FWHBzZnV2RExTbEYxZEc3WXpMaXBXaExISzBNckdIR0RXajdHN2dJTURJcDIzZDMxUzVRWEhHeEw2czhFYkd4TDd1TVRmRjhHVFBENEc2aHBuTENHSjRETUxld1k?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261125-macro-pce-hot-december-hike-priced",
-      "time": "2026-11-25T13:30:00Z",
-      "headline": "Fed's preferred inflation gauge accelerates, with a December rate increase now the base case",
-      "impact": 8,
-      "direction": "bearish",
-      "scope": "macro",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "NVDA",
-        "MSFT",
-        "AAPL",
-        "GOOGL",
-        "AMZN",
-        "META",
-        "TSLA",
-        "PLTR",
-        "AVGO",
-        "JPM",
-        "GS"
-      ],
-      "why": "A hot PCE print that locks in a hike rather than a cut flips the discount-rate input for the entire long-duration complex: every dollar of 2028-2030 AI earnings gets discounted harder, which compresses multiples fastest on the highest-P/E names (PLTR, NVDA, TSLA) regardless of their order books. It also raises the hurdle rate on debt-funded data-center construction, directly slowing the capex that semis earnings depend on. Banks are the partial offset, since a steeper policy path widens net interest margins.",
-      "source": "MarketWatch / Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLXEwWmxfQlloLXRNcENFN0UwSmFNV0Z1VW9aMzNSeGU3ajdlUVlVNUdKMGNDZTk1a3RjNVJ3ZkNyWXQ3YUN1dEZCMmV5allEUDNVd2FoSnBINFRiYTdXTFh4ajFtNm5HUjVBVmJIT3YwYnlzS3lnMUFycDdwSlpRRlRqV01ZMlpmRGZZb0xVOEF2Y2FrdVlMeGVuNWxJZjlaQWZMV2YzTlVmTkpZQmJCRFRfSlU5azVt?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261125-macro-q3-gdp-revision-two-hike-path",
-      "time": "2026-11-25T13:30:00Z",
-      "headline": "Q3 GDP revised sharply higher to fastest pace in three years on AI-related business investment; October core PCE 3.3% y/y",
-      "impact": 8,
-      "direction": "bearish",
-      "scope": "macro",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "NVDA",
-        "PLTR",
-        "TSLA",
-        "JPM",
-        "GS"
-      ],
-      "why": "A growth upgrade removes the 'slowdown forces the Fed to stop' escape valve, so a firmer core PCE now maps to a December hike plus another in early 2027 rather than a one-off. Higher terminal rates hit the discount rate on the longest-duration AI and small-cap names hardest, which is why strong GDP is bearish for the index composition we hold. Note the revision itself was driven by AI capex, meaning the data confirms the capex cycle is real while simultaneously raising the cost of financing it.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNalBrRjhRWHdhRDduMzduLU1kN1lGVFpzNFllX0RzdjJXMjdtajRZS1l1dms2MFJFbkhJQmx3Qzgydi1nTTJnQ1JPLUtoa1R5LWZjWjItUXJhXzhoZG51NU9ENzVBQjVSZWFpdHlqbV9PSkVncWtjUlptdXhjd0ZKRXZ6d2Y1dw?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261125-semis-congress-export-bill-momentum-post-huang",
-      "time": "2026-11-25T13:00:00Z",
-      "headline": "Huang's reinstatement revives congressional push for statutory China chip restrictions",
-      "impact": 6,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "MRVL",
-        "TSM"
-      ],
-      "why": "Legislated export limits are far stickier than executive-branch licensing because they cannot be traded away in a summit or reversed by the next administration, so they would permanently remove China from the addressable market rather than defer it. The mechanism that matters is optionality: current valuations still embed some probability of a China reopening, and a statutory ban prices that option at zero. Domestic accelerator peers are caught by the same product-performance thresholds.",
-      "source": "The Hill",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLU1qclh6d0MzVTgtQUpCYW11SldmTWt2b0JCRnhOYmxlQ0ROSjFpVktxVi1Ta2wtVE1xYUpRa29mc3JRdjNVSXB5NThYQXQzcDNaVUZGajc1SkIwNkhPU2hIa2plTXVGbFNkTGZwREVOaU9LVjR5ZzJBcnA1WTNORzFZSmVCbkI5bnk0d09n?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261125-nvda-white-house-backs-huang-over-hawks",
-      "time": "2026-11-25T12:30:00Z",
-      "headline": "White House support for Huang marks a setback for the administration's China hawks",
-      "impact": 6,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "TSM"
-      ],
-      "why": "Export licensing is still an executive-discretion regime, so who holds the president's ear determines whether compliant China-spec parts get approved or slow-walked \u2014 a political power shift is therefore a direct input to a revenue line, not atmospherics. A hawk-weakened policy process raises the odds of licence grants that would restore a market analysts have largely written to zero. This directly contradicts the legislative momentum story and the two will not both be right.",
-      "source": "The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmJ6ZEs2YmJNVWgtVTAwMXIycHFWYWdGNlhfLUl6dThuMlY2ODFFZm9LVTlwaThWSWZodUpPbUMxR1pMSEVybEN2MEJ0bUlHV0xyeFpDLVVVZXp1UWtBVnBUUzVMSWlIMFpNQUhvRjlnbXpLaF91NWNFRExIejhjRUZuSmNuS2owVHVqdC1UYVVfSlFzdGtkUDJfY1ZvSG42OEVpYkI3MFNfU3c?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261125-avgo-anthropic-ipo-stake-strategic-exposure",
-      "time": "2026-11-25T12:00:00Z",
-      "headline": "Broadcom took $1 billion of Anthropic's IPO on top of tens of billions in commercial exposure",
-      "impact": 6,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "AVGO",
-        "GOOGL",
-        "AMZN",
-        "NVDA",
-        "TSM",
-        "MRVL"
-      ],
-      "why": "Buying equity in a custom-silicon customer converts a backlog relationship into an entrenched one, lowering the probability that Anthropic's next training cluster reverts to merchant GPUs and lengthening the visibility on Broadcom's XPU revenue. It also means Broadcom's income statement and balance sheet now share the same single-counterparty risk, so an Anthropic funding stumble would hit twice. Negative read-through to Nvidia at the margin, since every custom ASIC socket is a displaced accelerator.",
-      "source": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUXRCdVZpWEpOWmFoY01TWW5faGI4SHlSTHc2SFEzMEhfdS1ucjltcUpzejRzTlNIakFvMEotbEpxYTlMLWxSbjRQaHhBOGM3a0dBdW0zRWdDLWJSS1lZTjJxcXI2aHJPNEVDYmFVcjVPWEwtanRrSVNfQ1ZCYjJIMDVRaDRaSlBqRk5YaC10VFZ6eTc3bU9wZVlVWG1UN1JhUWFYRUJnSVM1QlhsdTdJMXZ4eXRzcVFvcktqYW9TZnpsZnQ4MUtOSk8yUQ?oc=5",
       "alerted": false
     }
   ]
