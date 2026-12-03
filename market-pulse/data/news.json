@@ -1,7 +1,123 @@
 {
-  "generated_at": "2026-12-02T03:21:06Z",
-  "session_date": "2026-12-02",
+  "generated_at": "2026-12-03T08:02:36Z",
+  "session_date": "2026-12-03",
   "items": [
+    {
+      "id": "20261203-nvda-senate-session-catalyst-day",
+      "time": "2026-12-03T14:00:00Z",
+      "headline": "Nvidia's export-control hearings move to the Senate today, the largest single dated risk event for the stock this week",
+      "impact": 6,
+      "direction": "uncertain",
+      "scope": "company",
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "TSM",
+        "SMCI",
+        "ANET",
+        "MRVL"
+      ],
+      "why": "Nvidia alone carries enough index weight that a policy signal from this session reprices SPY and QQQ mechanically, and the stock was already the largest single drag on the S&P 500 in the prior session, closing at $151.71, down about 3%. The substance that moves numbers is whether lawmakers push for codified licence denial versus case-by-case Commerce review, because the former permanently removes a revenue line from consensus models rather than deferring it. Supply-chain names are correlated through the same order book even though none are parties to the inquiry.",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbWd5b3pVZ2tVLTZKTnhpbzBsWnNmdHR1cGprUkVzekdMSk5WMG1ZSElYeWp1TnVRYlJwQk1udV90TUpzRXNhUERRWnVITExnMnNkYWNaNkg0NjVpZW54aTNDekRQZllIaEV0MDR2WGIxNm1lVlQ3dGpLdHpaVGxsN21ocFBVLXZvSEhTR2RoaUNxTlA3ZzRPWnk2amozdDUwVnVsUlJfQ0RtYURObWxqR196bE9yc1Y1QzBnUG9R?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261202-nvda-teter-lobbying-campaign-disclosure",
+      "time": "2026-12-02T23:00:00Z",
+      "headline": "Reporting details a $10 million Nvidia lobbying campaign for China chip sales that overrode internal national-security objections",
+      "impact": 5,
+      "direction": "bearish",
+      "scope": "company",
+      "tickers": [
+        "NVDA"
+      ],
+      "why": "Documented spending to loosen export rules against internal security advice gives committees a factual basis for compliance-focused legislation and raises the odds of an enforcement action rather than a policy debate that fades. For valuation, the issue is governance discount: investors who had treated China access as a free option now have to price legal and remediation costs plus a higher chance of a permanent ban. It does not change near-term shipments, which is why this ranks below the testimony contradiction itself.",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvVWRvOHV2UnJ4cUJWNk5EZ0g3aUdQQjhPUkFaRkR0MTV2U3g4ZHMzdlg1NTNOR2RqTjBTSmNFejdLRnQ3X2NXbE1uamtJZ3dOdHZGLU5CWEd3eEM1OXIyanZoUmktaFJLQVE0VThOUWxZcUNmWWxTbnQzNVo?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261202-nvda-counsel-contradicts-huang-testimony",
+      "time": "2026-12-02T22:00:00Z",
+      "headline": "Nvidia general counsel's closed-door testimony contradicts Jensen Huang's account of China chip diversion",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "company",
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "TSM",
+        "MU"
+      ],
+      "why": "An inconsistency between the CEO's and the general counsel's sworn accounts converts a policy argument into a credibility and potential enforcement problem, which raises the probability of licence conditions, penalties or statutory export language rather than discretionary Commerce approvals. That matters to the earnings path because China-facing data-centre revenue is currently carried as optional upside; a codified restriction removes it and also caps the grey-market demand that has supported pricing. Peer accelerator, foundry and memory names carry the same policy beta even though they are not the subject of the probe.",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM3dQMDBCaFpKd2wwRXg0NlRMcEhTaENNN2xnNjg5bmdRaUF4TEp2YWF5OWsyXzVxNWlYQmo2VlFIUE9OdDRiVFZveTZtMUlwS0ZLRlppdlBaWF9ZRTJvRFpDM0lyZVBoeGVCMTBFOHAyOG56RG9PLXg4WmtaVjlFSUFIN1BTbzBTNHJUMjQwQ2dkVjF5VHg1TTVQNWoxaWpGWUNtdXlfRGFPQUJ6d3o3eHFTeWNJbF9Qc1NqWUlOTWdwcGxnVHl4Ri0wS2VESlhFVmpuWEdoQ19yTjBrR0pmNg?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261202-crm-q4-guidance-miss-selloff",
+      "time": "2026-12-02T21:16:00Z",
+      "headline": "Salesforce beats on FQ3 but guides FQ4 below consensus; shares drop ~10% after hours",
+      "impact": 8,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "CRM",
+        "MSFT",
+        "ORCL",
+        "GOOGL"
+      ],
+      "why": "The quarter itself was fine \u2014 revenue $11.63B up 13% and adjusted EPS $4.14 versus $3.45 consensus \u2014 but the FQ4 adjusted EPS guide of $3.39-$3.41 against $3.56 expected resets the forward earnings base that the multiple is applied to, and cRPO of $33.6B up 14% frames decelerating booked demand. The mechanism that matters for the group is seat-based software monetisation: if agentic AI is deflating seat counts rather than adding upsell, the terminal growth assumption for all subscription software compresses, which is why the read-through hits other enterprise-license models. Sources differ on the size of the after-hours move (roughly 10% to 11%).",
+      "source": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWRyQk9CZlZlMHJpLUlmT0Y2U19UWkhnbWJNd3hzNk0zT0pZbVNJeVNBNk1CdC1VUWV6UXhYb3U5R2djNHAtM193SXF0LWxTdFlrVGljRmpMd3BfWVA1RUFUa0h0ZXQya2QxbS1KR2J4bjkyczA3OGdhRQ?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261203-semis-lutnick-subpoena-public-hearing-dec17",
+      "time": "2026-12-02T20:00:00Z",
+      "headline": "Commerce Secretary faces Senate subpoena threat over Nvidia China exports, then pushes for a public 17 December hearing",
+      "impact": 6,
+      "direction": "uncertain",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "TSM",
+        "ASML",
+        "AMAT",
+        "LRCX",
+        "KLAC"
+      ],
+      "why": "Escalation from a closed briefing to a televised Senate Banking session, with subpoena authority floated, raises the chance that licensing practice gets rewritten in statute rather than left to Commerce discretion \u2014 that is the difference between a recoverable China revenue line and a structurally zeroed one for accelerator and equipment vendors. A public hearing also creates a dated, binary headline risk inside the December options and earnings window. Direction is genuinely two-sided because an open airing could equally clear the overhang if no new diversion evidence surfaces.",
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOFI0dWRxZnpHbFczbmpMdHJBQkNYMHh3d1pvOVVNaWk5b05vMGRudWV0SXhNaFFGUzZtZFJwcURPeTFXV0VuLWk5RkFWREVPb3lFc2p2emV3YmJ5S2tieEZmbUNnekVMcjZYUG9RNkxQOGlWSTl0emZ3MG5Pb3gzT3JSejZpTkZZTkFhUEw2MzB3LWJrX0d6UzdmTVM1dWlUWHFmUjBMWnFvUWZ2SnFUaHgxcV92R21IOXN6NXBFQTViaDE2aXl6ZzZWLXdGa1R4MGFfOXFkUdIB3AFBVV95cUxQbjFUZlVNV3Zib3AxZTJ3d19zRWVORUVqbllrcWM3T3MwZUx1dWJ1TDlHejExQUd5YnZlMklwWktYR2hDRHpwOTc1UHVMMXl4RWhLZExpcld6S0pQR2d5M0s5enl2LTgzdnRUZDA2UWZhb3F5NHdZS1UtamxPNjFoYkFiSVMxeW5KNjNsY0FybkZFM05qSW13RVhPXzJ0VkstMTZaVVdyZm5kOXlLWGQ1aGhzZl9ndHh4bEE5dDNFV1daOTBVU3B6UEhEYmpTSHU5dWRYajlZNm9KQ2li?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261202-macro-adp-november-payrolls-fed-hike-bets",
+      "time": "2026-12-02T13:27:00Z",
+      "headline": "ADP shows private payrolls up 76,000 in November, leaving December Fed hike bets intact ahead of Friday's BLS print",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "macro",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "NVDA",
+        "PLTR",
+        "AMD",
+        "MU"
+      ],
+      "why": "Labour data that fails to crack is the key input into the December 8-9 FOMC decision, where the debate is quarter-point versus half-point; every basis point of added tightening lifts the discount rate applied to the longest-duration cash flows, which is where the AI complex and small caps sit. Gold's drop alongside the data confirms the market read it as keeping hike odds elevated rather than as a growth positive. Note the framing conflicts across sources: the ADP figure is described both as moderate/near consensus and as 'strong' jobs data supporting rate-hike pricing; the BLS November report lands Friday 4 December at 08:30 ET and is the real resolution point.",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeE9KbVRoOThXYkJuMW13bDdfOWJ0TFAtNDNld2Y2bnFLSzJya3lWaVVmSHNaTWdDUVhkUG9HMzZDT243a25sN1ExU1dMT2ZmVUh6Q0RuaWZWV3ZtWlMtOUI5T2pnXzltLWs1MlhQVE1sS2RPMk51bl9YajVKS2hZUGQ5TThEOHZIcnlGOVJiM2JiVy16RXliUE1FcEVWdTVHMmRnX0RRYV9WM1BYemFrendXdFBqZw?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261202-nvda-baird-target-cut-200",
       "time": "2026-12-02T12:00:00Z",
@@ -18,6 +134,22 @@
       "why": "Sell-side targets matter here less as forecasts than as a signal that the anchor valuation is being rebased off 2027 numbers that now exclude restricted offshore revenue. When the marginal buyer is a momentum fund, losing top-pick designation at a large shop removes a sponsorship bid and redirects flows into the custom-ASIC complex. Earnings estimates are unchanged; this is purely a multiple and positioning event.",
       "source": "shattered.io",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnR0TXlRQWhvMnVPRDc4VU9tRGM0NXNOZlZWUjhadE1ka0NIMXhLTmV5Nnl5TXhralpxeEtqQWlhcm0tTl91QjItcV9MT1NFd01VNW5ZbjNUV3NoUXFtdXoxQk5SUGI0Njd3emUzMXctd2FkTnY4cm5GZFAyRFo5WEZ6S1FTbk50OFR6SlhmZVN4Zw?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261202-spx-barclays-raises-year-end-target",
+      "time": "2026-12-02T12:00:00Z",
+      "headline": "Barclays lifts S&P 500 year-end target to 7,950",
+      "impact": 5,
+      "direction": "bullish",
+      "scope": "macro",
+      "tickers": [
+        "SPY",
+        "QQQ"
+      ],
+      "why": "A major-bank index target hike works through positioning rather than fundamentals: it gives discretionary allocators cover to add risk into a tape where the Dow has strung together consecutive gains while the Nasdaq lags on AI-policy noise. The signal is that sell-side earnings models are not yet marking down 2027 AI capex despite the export-control headlines, which is the assumption that has to break for the semis complex to de-rate further.",
+      "source": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaGdsNEc0dTRPYXdrMlViWmd6WnRoQmd2ZVY0ZC1xQ0ZpbVdCa2s1WnYxS1Yzdkx4b2RhX3lBY09KZHE3Z19SNlpGU1pydmJHTWJvMExiWE9pYjlQVDlIMXBLTTZnX05BUlNkS2Z0NkgxS3d3ZFNWTEd2YzJDbmZGdVpwNms5cGFwQjB4REJQd3RMamd6Yms5NXdNS1hadU01TDdtcTRmZDdETmZ1dlpkVUV2ek9GOEljMkd1Q0ZtbUhOQmZGTVNDRENOVll3YTFqVHV5N3B1Y0U0a2VtUTZtNkprRQ?oc=5",
       "alerted": false
     },
     {
@@ -671,158 +803,6 @@
       "why": "Taiwan's national accounts are effectively a high-frequency proxy for AI server and foundry shipments, so an upgrade of this magnitude is hard evidence that units actually left the island in the quarter rather than sitting as backlog. That directly contradicts the demand-air-pocket narrative that has been compressing semi multiples through November, and it supports the capex plans that drive the equipment names. The caveat is that export strength is a lagging confirmation of orders already placed and says nothing about 2027 bookings.",
       "source": "The420",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDJ5UUdEWDZMM3FFWEN5VWJpeTlKemw4NVFEbllXMWE3U3JpZFFpMUFqUi02MDR6Y2pzS3VGbkgwMlBHYmJ5STV6NDV1c0JXNEtBa1o5ZmRSSWVVeHNnUk1nU1BubUVBSU9ncXdVc1YybzZKdjNueE9YM0NQcXFhUkdCbVA3OC03ajUwaGlrV1lRdHc?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261128-nvda-distributor-china-rental-block",
-      "time": "2026-11-27T23:00:00Z",
-      "headline": "Nvidia distributors told to withhold GPUs from any cloud provider renting capacity to Chinese entities, closing the remote-access loophole",
-      "impact": 7,
-      "direction": "uncertain",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "SMCI",
-        "AVGO",
-        "MU",
-        "TSM",
-        "AMD",
-        "ANET"
-      ],
-      "why": "The screen moves from a proportional test (previously chips withheld only above a majority-rented threshold) to an absolute one, so a neocloud with any Chinese tenant loses allocation entirely. That makes compliance binary and forces offshore GPU landlords to either purge Chinese demand or lose supply, removing a real slice of incremental rack orders from the order book for Nvidia, its ODM/server chain and the memory and networking content that ships with each rack. Offsetting this, a hard bright line lowers the tail risk of a diversion-driven enforcement action or licence suspension, which is what the credit and multiple have been discounting.",
-      "source": "\ub514\uc9c0\ud138\ud22c\ub370\uc774",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVXVEN1RZTEZZQnVQWVFiNGl1c1hwSnNCVExLTEx2UXp3UlJvUE9JTmNUc0Q2bFFmS2poLWcxUXBfdl92VmZXRmJZVllYMVFTcU4tQ3pabV9wN3RaRFYzN29aTEZqbHVYdEtxclJvcEVqampoWURmektTMkE3OVpzMjN4M0dudFhYNmxxOUlTQW80Z0k0WXlBQmR4T1FfUDI3dENwZXRMZkxFMnBYcncxd0pBemFEbHlFRU5oMHdQbDVBOVFtR1dWRw?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261127-amd-erste-downgrade-buy-to-hold",
-      "time": "2026-11-27T14:30:00Z",
-      "headline": "Erste Group cuts AMD to Hold from Buy on valuation as chip names rebound",
-      "impact": 5,
-      "direction": "bearish",
-      "scope": "company",
-      "tickers": [
-        "AMD",
-        "NVDA",
-        "AVGO",
-        "MRVL"
-      ],
-      "why": "The downgrade is purely multiple-driven rather than estimate-driven, which matters because AMD's re-rating this year has come almost entirely from the MI-series/OpenAI-linked accelerator narrative rather than delivered data-center cash flow, leaving the share price unusually sensitive to any sell-side willingness to defend the valuation. Coming while the Hunterbrook China-exposure allegations and the resale registration of roughly 337 million warrant-linked shares are still unresolved, it removes a buy-side support point at exactly the moment the float and disclosure overhangs need one. Erste is a mid-tier house, so the earnings path is unchanged and the practical effect is sentiment and incremental flow, not numbers.",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFY2lwdUxPbWU2THNDNlh6enpGdlFVLVMxX2gwSWtyLUJxOWpzRlA1OERWMUtCU2VGVVJ1YXFheERIVnVsYi1JWVBIQVFfZmJyRkhhMHVpZElyc3NlVjA5emZZMThyRXFLSFhJcWFGR0FYdGV0bkE?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261127-nvda-huang-congressional-testimony-dec-1-3",
-      "time": "2026-11-27T13:00:00Z",
-      "headline": "Huang testimony before Congress on Dec 1 and Dec 3 becomes the next binary event for the AI complex",
-      "impact": 6,
-      "direction": "uncertain",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "SMCI",
-        "AMD",
-        "AVGO",
-        "MU",
-        "TSM",
-        "ANET",
-        "QQQ"
-      ],
-      "why": "Live questioning on export-control compliance and chip diversion creates headline risk that feeds directly into pending legislation and licensing policy, which is the variable that sets Nvidia's addressable market in China and Southeast Asia. Any admission or new disclosure raises the probability of statutory restrictions that would cap out-quarter unit volumes for the whole accelerator and memory chain; a clean appearance removes a discount currently embedded in the multiple. It lands the same week as Marvell earnings and payrolls, concentrating event risk.",
-      "source": "Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMTAzQ1N2QWlMSk5RNmdzMlpQQVA4ZTFvcl9tNVo0V3F6cWkxYW41WDB5Rk4xZVhSRmVmN25hUW00blJhZ0RPTkUyMm85MFJhcWtFZVJvaFBuMkpONnItLXF5c01iMHBwXzBzSzdTUGRXTGppeHNsSnlRRkF2ekltN0N1RFdjYmJNVGxqck92ekk3NHI5Z08ybjFiazBHY0pSM2JUOFRIcXdockhaUlQzMkhVcU1zOXJkYTZZZlROV19jakxaYk9J?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261127-mrvl-q3-fy27-print-dec-1-custom-silicon-read",
-      "time": "2026-11-27T12:00:00Z",
-      "headline": "Marvell reports Q3 FY2027 after the close on Dec 1 against its own $3.15bn +/-5% guide",
-      "impact": 5,
-      "direction": "uncertain",
-      "scope": "sector",
-      "tickers": [
-        "MRVL",
-        "AVGO",
-        "NVDA",
-        "TSM",
-        "ANET",
-        "AMD"
-      ],
-      "why": "Marvell is the cleanest near-term read on whether hyperscaler custom-ASIC and optical-interconnect budgets are still expanding after the export-control shock froze Asian data centre projects, so the guide matters more than the quarter. An upside January guide validates the merchant-plus-custom silicon spend assumption embedded in Broadcom and Arista multiples; a soft guide would be read as the first evidence that AI capex is being redirected rather than growing. Foundry and networking names take the read-through either way.",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeDhGR1RySEJmODh2RVkxMHJOUFNvQXhqNWUyekFMQWlmaFhjUlM4TE1GMWlETVdBQ0JhRnJEQkJkb1JZRkcxUWRHMkllaU5LcFFHbGNaTnE1NkFPekdJVGZ1RFhTS0wtcXEyRzc3a0tKRkpFdVV3NWxfNUpFTTNtWkIwb1NYbllNeGFHR19jSlNNSVgyT1E?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261127-mu-trendforce-dram-2028-price-decline-risk",
-      "time": "2026-11-27T12:00:00Z",
-      "headline": "TrendForce flags rising risk of conventional DRAM contract price declines starting 2028 as bit supply builds and demand visibility fades",
-      "impact": 6,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "MU",
-        "SMCI",
-        "NVDA",
-        "AMD",
-        "MSFT",
-        "AMZN",
-        "META"
-      ],
-      "why": "Memory is a price-driven P&L: the entire earnings uplift in the current cycle comes from contract price escalation, not volume, so a credible research call that prices plateau in 2H27 and decline across all categories from 1Q28 caps the terminal-year earnings investors are willing to capitalize \u2014 it compresses the multiple more than the near-term estimates. The base case (slower price increases through 2027, declines in 2028) collides with the bull framing that 75% of 2027 supply is pre-sold under take-or-pay contracts with $32B of customer cash, because those contracts reset prices annually inside bands rather than locking them, so the committed volume does not insulate realized ASPs. For server OEMs and hyperscalers the read-through is the mirror image: a 2028 DRAM/HBM cost roll-over relieves the memory BOM inflation that has been squeezing AI server gross margins.",
-      "source": "Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10NFRvRDJQTW9iRS1hYURNV1QteVVjTVZuNnIwUU9WNmVHSkp2QWdTa0NHMnRhUlpJZGltTV9YSk1ONURBdlQzNnpKdFVsNXE0dnkzenBVOEloUHEtUFpmTEphcFpBYnJScmNKV1BHbVdZd0NUWHR1ag?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261127-macro-november-payrolls-dec-fomc-setup",
-      "time": "2026-11-27T11:02:00Z",
-      "headline": "November payrolls on deck as next test for battered equities ahead of Dec 8-9 FOMC; economists see +90k jobs, 4.1% unemployment",
-      "impact": 7,
-      "direction": "uncertain",
-      "scope": "macro",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "NVDA",
-        "AMD",
-        "MU",
-        "AVGO",
-        "TSM",
-        "PLTR",
-        "TSLA",
-        "JPM",
-        "GS",
-        "MSFT",
-        "AAPL"
-      ],
-      "why": "With a quarter-point December hike effectively fully discounted after hot core PCE, the payroll print is now the only data that can change the policy path before the Dec 8-9 meeting: a hot labor print pushes the terminal rate higher and compresses the discount-rate-sensitive multiple on long-duration AI and small-cap names, while a sharp miss is the one outcome that can stay the hike. Direction is genuinely two-sided because a weak print also undercuts the earnings growth leg supporting cyclicals and banks. The repricing channel here is the multiple, not near-term EPS.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWRTQ0tlUW54X0tjS2R6bWdzblVkUnZ5VnBCa2NjWkd5Q2xIWUh0MUFWVW4weVlRTTBpbDhFWTFsbmYwc2NqOERDdGxTZmpHTzdHRVk2b2o5U0RZYm1WMXZhaEJMRXFrQmxKaUViQXNNdE1XZ3RTT05VbmxqX3BYOXNONGFkMVFTU1VLVVRjTzdfUTloYnhJaVpsWS1YMV9FVGlmeUdYRmk0clkzM3FhQjZuUnRfYXdZRnVHdTE2Smo1V2M?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261127-sea-singapore-us-chip-access-negotiation",
-      "time": "2026-11-27T06:00:00Z",
-      "headline": "Singapore says it is negotiating with Washington to preserve advanced AI chip access under the new licensing regime",
-      "impact": 6,
-      "direction": "uncertain",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "SMCI",
-        "AMD",
-        "AVGO",
-        "TSM",
-        "MU",
-        "ANET",
-        "MRVL"
-      ],
-      "why": "The new licence requirement covering Singapore, Malaysia, Thailand, Indonesia and Brazil has frozen a region that had become a major destination for AI server bill-of-materials, so an intergovernmental carve-out or trusted-buyer framework would restore deferred revenue rather than destroy it. A negotiated outcome converts the current shipment halt from a demand loss into a timing shift across quarters for accelerators, HBM, networking and the ODM/server chain; failure makes the pause structural. Singapore also flagged its Megaspeed probe is still open, which keeps compliance overhang on approvals.",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQbFNScEczWGhSdTFsTmlGV3RqSlgtN0V3QTlXUHl3MEpGU1RFRVRuczFtcW41Y2psR1ktWXZiRUQtR3Z4dS1GWHZpYUpjRHhySmpQR3FEQVdzLTZWelliUUVKR0otR2dqYjNFQkZMRUgwMGwtVktGaGUySHU0SHliOENSR3dBb1d0emhOTzdlQy1tTTBmNHRxc2F1SjB2RUpJalNLQ21MWG5jb08yS1BXN25MaUxZaDJqOE0tWVFDRXRpeU5pVHNhYzZVR2xDSXNWdk9sNmQzbXJoSTg1c0g2bGpvYm50ZnpEaHNyVVVkdG1oUkIydVVpM1FWNWxjQTYwcjJaS3R3?oc=5",
       "alerted": false
     }
   ]
