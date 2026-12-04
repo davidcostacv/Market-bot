@@ -1,7 +1,144 @@
 {
-  "generated_at": "2026-12-03T08:02:36Z",
-  "session_date": "2026-12-03",
+  "generated_at": "2026-12-04T08:06:09Z",
+  "session_date": "2026-12-04",
   "items": [
+    {
+      "id": "20261204-nvda-trump-huang-support-wavering",
+      "time": "2026-12-04T13:00:00Z",
+      "headline": "Trump signals he could reverse his position on Nvidia's CEO, saying he wants the full picture on the China probe",
+      "impact": 6,
+      "direction": "bearish",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "TSM"
+      ],
+      "scope": "company",
+      "why": "Nvidia's licence-by-licence access to restricted markets has depended heavily on executive-branch goodwill, so a public hedge from the President raises the odds that pending and future approvals are slow-walked while the diversion inquiry runs. It also keeps key-man risk live at a company whose customer and sovereign relationships are unusually concentrated in one executive. This is a discount-rate event for NVDA and a modest relative positive for merchant and custom-silicon alternatives.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY1ZnbWV5b0R0MXBZUTRIMUoyMldCczJCU3llUXhhUnBSUndiem4yVkJscjJMTzFTYWRlSVM1TmdSam9uNWpjZ2tDbzVXSDN0bTRVbEdBZW92cFVYR2tqdm9YdUl5a0prZUlLRDhuUDBhcjN2cFRvME9uelMtRm5OT1JHWE45YXZrNWIxWE0zVGo3WUx5T3ZZ?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261204-mu-goldman-upgrade-memory-cycle-extension",
+      "time": "2026-12-04T12:15:00Z",
+      "headline": "Goldman Sachs upgrades Micron, argues the memory up-cycle runs longer than consensus assumes",
+      "impact": 7,
+      "direction": "bullish",
+      "tickers": [
+        "MU",
+        "LRCX",
+        "KLAC",
+        "AMAT",
+        "ASML"
+      ],
+      "scope": "sector",
+      "why": "A bulge-bracket upgrade on Micron is really a call on DRAM/HBM contract pricing holding through the next bit-supply additions, and memory earnings are almost pure price leverage \u2014 each point of contract price flows close to unlevered into gross margin. Extending the duration of the cycle also raises the probability that memory makers sustain elevated capex, which is the single largest swing factor in wafer-fab-equipment orders at LRCX, KLAC and AMAT. It additionally cuts against the 'peak memory, de-rate the cyclical' framing that has capped the group's multiple.",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPUzJnU0RvMVhTSi1EeGZ4WE5aVmdfQy1XX2U1Q3Z6M2FDSGozUlc4NVctVWVNc3pGcVlhQlFXcWVuM252RTNqUDBUSXJEN3VGRlZhdUF4ZDhBb2FFTC1GeEVBeE5VRl9FOTBQR1pHUXI3ZUk0ZmxZ?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261204-ai-chain-openai-sales-shortfall-selloff",
+      "time": "2026-12-04T11:30:00Z",
+      "headline": "AI complex sells off after report says OpenAI is trailing its internal sales target",
+      "impact": 8,
+      "direction": "bearish",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "ORCL",
+        "MU",
+        "TSM",
+        "SMCI",
+        "ANET",
+        "MSFT"
+      ],
+      "scope": "sector",
+      "why": "OpenAI's booked revenue is the collateral underpinning the multi-year compute commitments that sit inside Oracle's RPO, Nvidia's and AMD's forward order books, and the ODM/networking backlog at SMCI and ANET. If internal sales run below plan, the financing assumptions behind those contracted buildouts get re-underwritten, which pushes out delivery schedules rather than cancelling them outright. The hit is to the duration and certainty of the backlog \u2014 i.e. the multiple investors pay for 2027-28 AI capex \u2014 more than to current-quarter EPS.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTzlvNG1YZ21mTkJGdHdtUnBHRTVkZzJpRndQemdaVVUxQmF4cjNkcWN5Vnp1Y3N2MGNEcDRWSUREOS1qR1Rjb0VmLTJ1UHc5b3FqOERnb2tQYUJMLXk4Z1VoTmFJdFNybkNOUjdpdDE4SHFKeGtGYl8yZm4xcGdmSUxpM1prUmdWQ3F2UUVfVk9wdw?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261204-nvda-accelerated-vesting-retention-program",
+      "time": "2026-12-04T10:00:00Z",
+      "headline": "Nvidia introduces fast-vesting equity grants to lock in staff during the Huang investigation",
+      "impact": 5,
+      "direction": "uncertain",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "MRVL"
+      ],
+      "scope": "company",
+      "why": "Accelerating vesting schedules pulls stock-based compensation expense forward and increases near-term dilution, a real if second-order drag on GAAP operating margin at a company already carrying a large SBC load. More importantly it is management's own signal that attrition risk in the architecture and systems teams is high enough to pay for, and engineer departures are the main channel through which rivals like AMD, Broadcom and Marvell close roadmap gaps. Small earnings effect, meaningful information content.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTHRaSmZIWExNSlg0cEl5TXFwc0VjMlZHQ0MzUS05MFlvQ1JZb3BoNy1pXzdRQ1owMXpGclM4aDhGSVJ5aGJfOHRZdHBVd2FjRGpBdlI4dkRKTGFtQUNITVgxVWRuOVFLcGlha3dGZnhsRGx1TXBMdXhPcGF1X3lpRG1xTEw4WHpFTE5JVFdUbko3MkhidmNFT1dBc1dpSVpmQkFr?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261204-intc-foundry-backup-supply-talks",
+      "time": "2026-12-04T09:20:00Z",
+      "headline": "Intel in discussions to serve as backup foundry capacity for leading-edge customers",
+      "impact": 5,
+      "direction": "uncertain",
+      "tickers": [
+        "INTC",
+        "TSM",
+        "NVDA",
+        "AMD",
+        "AMAT",
+        "LRCX"
+      ],
+      "scope": "company",
+      "why": "Second-source qualification is the only path by which Intel Foundry converts sunk fab spending into external revenue and stops being a pure margin drag on the consolidated P&L, so even preliminary talks change the option value investors assign to the segment. For TSMC the risk is not volume loss near term but the erosion of pricing power that comes from customers having a credible alternate leading-edge supplier. Treat as optionality, not booked business, until a named tape-out exists.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZml3Z0tUcU1GUlY1SF94YmFHam15MUNwaTZzVVU0LXltU0NsR0F4QjZCcjVHcGVxYzRkVDFzRWRSV1lldnZZOURfLUhlRXptZW5jV3NULThiZFJPR2lFaTZwQnVQVXN4SEZaSHVpNndzejl5SDRHa3RKZ3Q1eUxUZWlkSzVncS1kQ3hzMDJQbTBqTlpJWFE?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261204-asml-netherlands-opposes-allied-equipment-curbs",
+      "time": "2026-12-04T08:45:00Z",
+      "headline": "Netherlands pushes back on US effort to tighten allied chip-equipment export rules for China",
+      "impact": 7,
+      "direction": "bullish",
+      "tickers": [
+        "ASML",
+        "AMAT",
+        "LRCX",
+        "KLAC",
+        "TSM"
+      ],
+      "scope": "sector",
+      "why": "ASML's China service and mature-node system revenue only disappears if The Hague actually transposes a tightened allied regime into Dutch licensing; open government-level opposition lowers the probability of the worst-case licence withdrawal that bears have been discounting. It also matters for the US toolmakers, because unilateral US-only restrictions without Dutch and Japanese alignment lose enforcement value and historically get softened. The effect is on the risk premium embedded in the WFE multiple rather than on near-term shipments.",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ1pxcVpjZHY2c0JmZXFEMFRYTWU5c0h1S3RoZUNmcWxfM3VudFlHdGtMaWdmejI2dGVpTklPOFA3S2UybWZBSHMtZkQzWFh0UFF0TkE3TkRXUVU2bVg4Tl9udEppXzBRM1VuVWtyOGFiRjdvT1lEV3N3MlgzR0hiMmFGMVVpaEtI0gGcAUFVX3lxTFByakVrRWh0RnNSZG1zY1dKUVl3VWFTQlZrdFIyLWNVMzNBX0g3NW85cHd2NW5rSkhNX0FnY25vWTVzcXRyVUpTS1NMd1pkWkptUWJnRnhLNTR5X2FrMjR4V24tNUc1MnpOeV9FSmhfOGtEYnpGQy1kb3hMcm1TLUZnNjNBZjJzZUVKMkxkcG03Q3JUSlhweFBSbUhXTA?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261204-nvda-china-hyperscalers-budget-shift-domestic",
+      "time": "2026-12-04T06:00:00Z",
+      "headline": "Reuters: Tencent, Alibaba and ByteDance reallocate Nvidia budgets toward domestic accelerators after US curbs",
+      "impact": 8,
+      "direction": "bearish",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "TSM",
+        "MU",
+        "ASML"
+      ],
+      "scope": "sector",
+      "why": "This converts an export-licence problem into a demand-destruction problem: once China's three largest buyers re-architect software stacks around domestic silicon, the volume does not return even if licences are later granted, so the China line in Nvidia's data-center model moves toward a structural zero rather than a deferred recovery. It also seeds a credible high-volume non-Nvidia merchant customer base that over time pressures pricing on AMD and Broadcom custom silicon, and shifts the associated wafer and HBM content away from TSM and MU. The read-through is to the terminal growth rate, not the next quarter.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeG10Z2lrM0hYR25tU2dLMW1FaEhxSHljR2llellXMDJYc25MTDRLVWhSMmttdERqX3hHTlFGaTZ2VXA1b0Q5Z2FkSFVDTnVvSlp4VlZ2Vnc5dFFza1dSb1hZYzZFWjJsUUtPZFVvU3ZUQ1d3anh4RDhLMFl1akVZOHVpZ1ZMLVdsdzhvakxPeHdEZjNVSzNaWWpkel8wQ0lHTFc1NV9uRVlibUg1RVhoZnZ5SEFuRHJnUmtyaHc5N0EwSWVlWlU4TFdla3NZTHotOFNB?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261203-nvda-senate-session-catalyst-day",
       "time": "2026-12-03T14:00:00Z",
@@ -663,146 +800,6 @@
       "why": "Google owning its own TPU stack and still shopping for third-party capacity is evidence that training and inference demand is running ahead of self-build supply, which supports merchant accelerator and networking volumes rather than displacing them. For Alphabet specifically it implies rented capacity at market rates on top of an already elevated capex line, pressuring the cost per token and free cash flow even as it protects Gemini roadmap timing. It is a stated interest, not a signed contract, so the earnings effect is directional rather than quantifiable.",
       "source": "The Hill",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tOXF2ZjZDWWRXWURWTUo2QWVaVGt6cFZmVnExYm5IZmxjWmlTd0trYzAxZmRnMTFhZXkyZkM1OEpNZkpISVQ0UG1YSVpETXpfRW1PLWpoVC1FV0RWMmRfdTNER1RaXzZRWGdsOHh0MWJoRVE0bndMRV9TRdIBe0FVX3lxTE9tOXF2ZjZDWWRXWURWTUo2QWVaVGt6cFZmVnExYm5IZmxjWmlTd0trYzAxZmRnMTFhZXkyZkM1OEpNZkpISVQ0UG1YSVpETXpfRW1PLWpoVC1FV0RWMmRfdTNER1RaXzZRWGdsOHh0MWJoRVE0bndMRV9TRQ?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261128-nvda-stonex-upgrade-sellside-target-cluster",
-      "time": "2026-11-28T14:30:00Z",
-      "headline": "StoneX upgrades Nvidia to Buy with a $270 target; Bernstein and Oppenheimer lift targets to $200 and $250 into the export-control overhang",
-      "impact": 6,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "AVGO",
-        "TSM",
-        "MU",
-        "AMD",
-        "SMCI"
-      ],
-      "why": "Three sell-side moves in the same direction after a 27% drawdown month signal the Street is separating the political/legal overhang from the demand curve, which is what re-rates a compressed multiple rather than the earnings line. The bull case rests on the stock trading near 10x forward earnings per the report, so the argument is multiple recovery, not estimate revision. The risk flagged in the same note is that tighter export rules would invalidate the terminal China assumption embedded in those targets.",
-      "source": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQcDRJaC1RbDJPMFd5Y3NQbE1oTVRCNHFNOFc2Y2NWWUtnSjRCS1FaRDJMRmZJdHRYcDhBVGVJZTlsQV83R0JxNWFJWUQ5Tnc3N2xVZXFETXZjVkVPdjMxaDRmVWlOa25ZWDZTTUtOZXYzRE84ZURpRWZMNGdZRlZ6WTI0SEpMWTBDbDB6emJVT2JJQ19CRVg5WDY4Ukw2Rll1QnlnWWw3RzBhQnlRZ1hPM1RNVzJjZlZ2Z1dqRXBPQTZ6NExqdTRFYW5KazhSOG5heEI2eEpZVWQwVTRDNjFWQk56WGFlVTNjM0N1OERYWUhOQVhYRmFFeWhfY19JX1NQYi1IV0d1VFMybkdxRnlrOWJhZFRMV3o2elprV05iSXpPTFZuU1E?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261128-nvda-blackwell-rack-found-shanghai",
-      "time": "2026-11-28T14:00:00Z",
-      "headline": "Restricted Blackwell GB300 NVL72 rack reportedly located at a Shanghai data center, undercutting Nvidia's 'too big to smuggle' defense",
-      "impact": 7,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "SMCI",
-        "AVGO",
-        "TSM",
-        "MU",
-        "ANET",
-        "MRVL"
-      ],
-      "why": "Physical proof that a full rack-scale system reached China removes the central argument Nvidia has used against licence-level controls on rack systems, so the policy tail shifts from 'chip-level rules' to shipment tracking, end-user attestation and possible suspension of approved sales channels. That raises the odds China datacenter revenue is written out of the model entirely and adds compliance friction for every box-builder and component supplier in the rack, not just Nvidia. It also hands hostile senators a concrete exhibit three days before Huang's Senate Banking appearance, raising headline risk around the testimony.",
-      "source": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQcDRJaC1RbDJPMFd5Y3NQbE1oTVRCNHFNOFc2Y2NWWUtnSjRCS1FaRDJMRmZJdHRYcDhBVGVJZTlsQV83R0JxNWFJWUQ5Tnc3N2xVZXFETXZjVkVPdjMxaDRmVWlOa25ZWDZTTUtOZXYzRE84ZURpRWZMNGdZRlZ6WTI0SEpMWTBDbDB6emJVT2JJQ19CRVg5WDY4Ukw2Rll1QnlnWWw3RzBhQnlRZ1hPM1RNVzJjZlZ2Z1dqRXBPQTZ6NExqdTRFYW5KazhSOG5heEI2eEpZVWQwVTRDNjFWQk56WGFlVTNjM0N1OERYWUhOQVhYRmFFeWhfY19JX1NQYi1IV0d1VFMybkdxRnlrOWJhZFRMV3o2elprV05iSXpPTFZuU1E?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261128-semis-lutnick-commerce-licensing-crackdown",
-      "time": "2026-11-28T12:00:00Z",
-      "headline": "Bipartisan senators turn on Commerce Secretary Lutnick over approved Nvidia chip sales to a Singapore buyer with China links",
-      "impact": 7,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "SMCI",
-        "TSM",
-        "MRVL"
-      ],
-      "why": "The target has moved from the company to the licensing authority itself, which is the variable that actually controls approved export volumes; if Commerce's discretion is curtailed by statute or by a chastened secretary, previously cleared sales to Southeast Asian intermediaries get re-reviewed or revoked. That converts a reputational story into a direct volume risk for the datacenter GPU and accelerator order book, and raises the cost of doing business for every US supplier shipping into Asian hosting resellers. Pressure from both parties means the restriction path survives regardless of White House support for Huang.",
-      "source": "The Hill",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXU0eGQ4RzVOeVNoR3owZXNLQ0hZZ05iVzJFRVVvOUNkQ0s2TnRmS1o3STdnWFBiMFNTNHNBWHBMNjdIVlhXc3hPbWM2SE5Ba2MwV3I0T1k1eWl0WGVZUFV2N3BlcnNKa05PQmRWZm5NeFc3N2FEOFZvUkFEVnE1UF85enFDT09kRzhV0gGQAUFVX3lxTE51Y25sN2t0bUZYNWFaQm5DTkZFclYzb2JVLWEwWEIwX1VFLWFSUjJ4eWRZTU9BU1lUd1J5Q3ZDNEpXajVPcU1aa3haRjZ1SUtJRXlEZlhVSHlPaUQwcGZBYnNra3NGM0dNYVhiMWVhR0MzMGhIeGFoemhmS2dyRUNUT2pISlU3MzY0a0VwdkJDcQ?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261128-mu-fq1-guidance-recirculated-conflicting-figures",
-      "time": "2026-11-28T10:00:00Z",
-      "headline": "Micron fiscal Q1 2027 revenue guide recirculates on the wires with conflicting figures ahead of the December print",
-      "impact": 5,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "MU",
-        "SMCI",
-        "NVDA",
-        "AMD",
-        "LRCX",
-        "KLAC",
-        "AMAT"
-      ],
-      "why": "The guide is the anchor for the whole memory complex because it sets the implied DRAM/HBM contract price trajectory that LRCX, KLAC and AMAT order books are levered to, and it frames the input-cost line for AI server builders. Note the wires conflict: one item carries a $61.5B revenue guide with slightly lower gross margin, another cites $50B, so the recirculated numbers are not internally consistent and the lower figure should not be treated as a cut. Margin guided slightly lower alongside higher revenue is the key detail, implying cost inflation is partially offsetting the pricing cycle.",
-      "source": "Pluang",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORnRZVDhRVmxXTW9GU2RRc2s5UF96WnYzWFM2YkNqWVNzeC1CTmVPd0NKbmNzZzFQZ2t4R2RQMTFpT0V6SVZUWEdXXzBpUi0wUVY4eXRrWHkydmUyUlV3Sk83a1F6NnNVRzZKZnhFRG1DNG1lRlNKcWZjblFvVU5xOEhSbnpYalI5ZENaUXNtb2phSjhKZmFGcEFJV3JGZlp5YTNB?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261128-amd-tensorwave-457mw-hardware-sizing",
-      "time": "2026-11-28T08:00:00Z",
-      "headline": "Analysts size OpenAI's 457 MW TensorWave commitment at $4.6B-$9.1B of AMD hardware, with revenue landing in 2027",
-      "impact": 6,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "AMD",
-        "MU",
-        "NVDA",
-        "AVGO"
-      ],
-      "why": "The contract itself was known; what is new is a dollar frame (IO Fund: roughly $4.6B-$9.1B of AMD hardware, derived from $10-20B per gigawatt deployment cost) that converts a megawatt headline into a modellable 2027 revenue line against consensus. It is also the first publicly named neocloud under OpenAI's six-gigawatt AMD commitment, which de-risks the assumption that those gigawatts find financed homes rather than staying as a letter of intent. Each MI455X rack carries heavy HBM content, so the same deployment schedule underwrites memory bookings, while every gigawatt placed on Instinct is a gigawatt not placed on Nvidia.",
-      "source": "Yahoo Finance / Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNGRqM2NVZ1N5V1hJY2lGNV80RGlqRk94Tl9fTkJJWUxUYWRzNkxqY0J3YkZieWZXV2YtOHNNbi1Kc296ZGRGOVNyX0RoQlRMQWM0MFcwUXBXblpxYjFvWWpmVHBmZnA0RnlqaUtjU1E0cmNIT3VZTzNxQ1JackdTSnh1RGhIaGxnS2FZZkxUaXUwUVV2T1h1Zg?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261128-mrvl-ubs-buy-reiterated-into-print",
-      "time": "2026-11-28T07:00:00Z",
-      "headline": "UBS reiterates Buy on Marvell with a $200 target heading into the fiscal Q3 report",
-      "impact": 5,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "MRVL",
-        "AVGO",
-        "TSM",
-        "ANET"
-      ],
-      "why": "A bulge-bracket reiteration right before the print signals the sell side is not cutting numbers despite a brutal month for the shares, which matters because the bear case has been order deferrals in custom silicon rather than optics demand. The target sits well below the published consensus average, so the practical effect is to compress the dispersion of estimates and anchor expectations lower into the event rather than to re-rate the stock outright. The read-through is to the whole merchant-versus-custom ASIC debate: confirmation of Marvell's attach rates supports the custom-accelerator thesis that also drives Broadcom and the foundry that builds both.",
-      "source": "The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV212Nm1lQ1Zpa2JZZGZybE9TUzEyMDdNUEVZYXVCZThIOHNwN3BELXQzbHIyYlBFeGhTMEJORFZGYzZOZnNzUVA5bnB5NTJVZDMzYmV2Wmk1VkVTZm1GN3YxYkRWcWFhamEwekhBc25IMmxhVVVSQUVyZmthX2cxWHh3U0tLbE5zWXk3MGhLSGFQVnB6cDJTM05KeDBLOUVXSkU3ai1xbEtrMWV1LWxENWgtSHBXS19LcHRoUFZySDduSVNmNy1xdGZ4ZlBZTmhNU0pr?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261128-tsm-taiwan-gdp-ai-demand-confirmation",
-      "time": "2026-11-28T06:00:00Z",
-      "headline": "Taiwan growth tracking its fastest in nearly five decades on AI hardware exports",
-      "impact": 5,
-      "direction": "bullish",
-      "scope": "sector",
-      "tickers": [
-        "TSM",
-        "NVDA",
-        "AMAT",
-        "LRCX",
-        "KLAC",
-        "ASML",
-        "AVGO"
-      ],
-      "why": "Taiwan's national accounts are effectively a high-frequency proxy for AI server and foundry shipments, so an upgrade of this magnitude is hard evidence that units actually left the island in the quarter rather than sitting as backlog. That directly contradicts the demand-air-pocket narrative that has been compressing semi multiples through November, and it supports the capex plans that drive the equipment names. The caveat is that export strength is a lagging confirmation of orders already placed and says nothing about 2027 bookings.",
-      "source": "The420",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDJ5UUdEWDZMM3FFWEN5VWJpeTlKemw4NVFEbllXMWE3U3JpZFFpMUFqUi02MDR6Y2pzS3VGbkgwMlBHYmJ5STV6NDV1c0JXNEtBa1o5ZmRSSWVVeHNnUk1nU1BubUVBSU9ncXdVc1YybzZKdjNueE9YM0NQcXFhUkdCbVA3OC03ajUwaGlrV1lRdHc?oc=5",
       "alerted": false
     }
   ]
