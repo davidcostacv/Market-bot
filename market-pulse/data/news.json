@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T21:05:54Z",
-  "session_date": "2026-12-04",
+  "generated_at": "2026-12-05T08:15:24Z",
+  "session_date": "2026-12-05",
   "items": [
     {
       "id": "20261204-amzn-trainium4-10x-target",
@@ -43,6 +43,26 @@
       "why": "A missed statutory filing deadline is not a disclosure detail \u2014 it signals unresolved accounting, internal-control or legal-contingency questions that auditors and counsel could not sign off on, and it directly contradicts CFO commentary days earlier that the filing was on track. Until the 10-Q lands, investors must discount the reported quarter and apply a governance/litigation risk premium, which compresses the multiple independent of demand. Because Nvidia's order book is the demand proxy for the entire accelerator chain, the uncertainty flows straight through to foundry, memory, networking and system suppliers.",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261204-mu-solidigm-cancels-ny-nand-fab",
+      "time": "2026-12-04T13:40:00Z",
+      "headline": "SK hynix unit Solidigm cancels $45B Marcy, New York NAND fab as Dalian export licences stall; Micron slides",
+      "impact": 7,
+      "direction": "uncertain",
+      "scope": "sector",
+      "tickers": [
+        "MU",
+        "LRCX",
+        "AMAT",
+        "KLAC",
+        "ASML",
+        "INTC"
+      ],
+      "why": "Removing a two-plant, ~$45B NAND build-out permanently withdraws a large block of future bit supply, which is structurally supportive of memory ASPs into 2028 and therefore of Micron's through-cycle earnings power. The offsetting read is why it was pulled: NAND demand is too soft to underwrite the capex and the project was contingent on US approval tied to SK hynix's Dalian China operations, so it also prices in a higher political/permitting discount on Micron's own New York DRAM megafab subsidies. For the WFE names it is a straight loss of a multi-billion-dollar equipment order pipeline. Sources conflict on the move: FinanceFeeds puts Friday's close down 4.47%, while other outlets cite roughly 5.8% intraday.",
+      "source": "FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTnduTU90V3JqTUZuSVhNa1I0Nmx0aTQ1YkxpdkFDTnNwcnA5QzVhMFc0cXR3d0pwYWNQai13NkZiVlpoVTRhU21OcWFFNmZuZFBfazhTdU1oblFLelU0TjFSd3N1YzF1c2dVLVZseTVUY3J2UlBtNnQ2VVc4b2JiRWR5VDU5SUhFcHd6WEtXTnlWLUUyWktBbGdiaTQ4UmtLNU1nLVdyQXNsN2pTdGxReDhzdTEweTA?oc=5",
       "alerted": false
     },
     {
@@ -123,6 +143,26 @@
       "alerted": false
     },
     {
+      "id": "20261204-wfe-goldman-capex-growth-forecast-reshuffle",
+      "time": "2026-12-04T12:00:00Z",
+      "headline": "Goldman Sachs resets semi coverage around a 40%/40%/30% 2026-28 wafer-fab-equipment growth forecast, cutting analog and storage names",
+      "impact": 6,
+      "direction": "bullish",
+      "scope": "sector",
+      "tickers": [
+        "AMAT",
+        "LRCX",
+        "KLAC",
+        "ASML",
+        "MU",
+        "TSM"
+      ],
+      "why": "A three-year compounding WFE assumption of that magnitude is a direct input into the equipment makers' revenue models and justifies a higher mid-cycle earnings base rather than the usual peak-multiple discount applied to capex-levered names. The simultaneous downgrades of analog, storage and legacy-node exposure make it a rotation call: capital is being redirected toward leading-edge logic and HBM-driven memory capacity and away from the broader cyclical recovery trade. For Micron and TSMC it validates that the spending they are guiding to is being underwritten by the sell side rather than treated as overbuild.",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4679137-goldman-upgrades-micron-texas-instruments-mks-nxp-seagate-on-semi-cut",
+      "alerted": false
+    },
+    {
       "id": "20261204-ai-chain-openai-sales-shortfall-selloff",
       "time": "2026-12-04T11:30:00Z",
       "headline": "AI complex sells off after report says OpenAI is trailing its internal sales target",
@@ -161,6 +201,29 @@
       "why": "Accelerating vesting schedules pulls stock-based compensation expense forward and increases near-term dilution, a real if second-order drag on GAAP operating margin at a company already carrying a large SBC load. More importantly it is management's own signal that attrition risk in the architecture and systems teams is high enough to pay for, and engineer departures are the main channel through which rivals like AMD, Broadcom and Marvell close roadmap gaps. Small earnings effect, meaningful information content.",
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTHRaSmZIWExNSlg0cEl5TXFwc0VjMlZHQ0MzUS05MFlvQ1JZb3BoNy1pXzdRQ1owMXpGclM4aDhGSVJ5aGJfOHRZdHBVd2FjRGpBdlI4dkRKTGFtQUNITVgxVWRuOVFLcGlha3dGZnhsRGx1TXBMdXhPcGF1X3lpRG1xTEw4WHpFTE5JVFdUbko3MkhidmNFT1dBc1dpSVpmQkFr?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261204-semis-asia-ai-datacenter-loan-syndication-freeze",
+      "time": "2026-12-04T10:00:00Z",
+      "headline": "New US chip export rules trigger tighter bank diligence and delayed loan syndications for Asian AI data-centre builders",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "ANET",
+        "SMCI",
+        "TSM",
+        "MU",
+        "MRVL",
+        "ORCL"
+      ],
+      "why": "AI capacity outside the US hyperscalers is debt-financed, so lenders refusing to close syndications until licence outcomes are known converts an export-control question into a working-capital blockage at the customer, not just a legal one. Orders that cannot reach financial close get pushed out of the backlog conversion window rather than cancelled, which flattens the near-term revenue slope for accelerator, networking and server vendors with heavy Asia exposure. It also lengthens the cash-conversion cycle for the memory and foundry suppliers sitting behind those system builds.",
+      "source": "ET CIO",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQTdOMmd3c1NzczlQNEh2WXBkaEtJTElkMkIzbGNNZ190S2owa2s3NDZtRnRNX3NiTXVPZ3pxR05HLUZNdXNUdExfNjFIaEZENU9fbm1SSnUxakZvN09FeFBXQnNEbjY1TWYydk1wTk1LdEgyQjVwNmVYc3VTVFl6bXVGSHctRWU0UGlLcXp4UnB5LXF6SHNhVDI1TmNJMk5ZM1RqR1JjbS1HWUZJS3E0aGdGTEE3VTh3UzZxaU1nb2Vwa3NzZHVOc1EwZnBiLVpINWVrQXoybEhQSzd1RkhKY0JrcmRXY29WLTR6ZHN6YTLSAfYBQVVfeXFMTWNFNHlzM1E0cURSTTk0SzlGck10eHF4aWhlMU9ZMjU0YmEwdWgxbkk2S0tnXzZZMVFOYkZ0QUVtZ2JiMUVRMmxRRXl6aE9SOVNheXVrWTdGajg2NERBZDJhdEVtdk90c2hnVGd6czd3ckdieFRwWUdRcXVzc2NJWGVFakh5SUdZSTdoNWdWanhYSmE3YnJuNEYyMUJ6cTFDUE9oMGlhZ3I0Ykp2aDBjckg3LXdlSTBHaV93LXpJTkFQTEpJdHlEVm1pT29EQnBEMW1oT2NxYVBXc0twc1V0MTNhdGwxZVZ5Y1lIMWNBR21xZUxwVUpn?oc=5",
       "alerted": false
     },
     {
@@ -730,72 +793,6 @@
       "why": "The cut is a de-rating of the multiple, not a cut to estimates \u2014 the bank reportedly left forecasts intact \u2014 which signals the Street is now unwilling to capitalise custom-silicon growth at prior AI-cycle multiples and raises the bar for tonight's guidance to re-anchor the stock. Arriving the day of the print, it compresses the sell-side target band into the event and makes any in-line Q4 guide a negative catalyst. Read-through is direct to Broadcom's ASIC franchise, since the same discount-rate logic applies to the whole custom-accelerator complex.",
       "source": "Coinpedia",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkVNTDVfb0hnY3lrQ0lWdHlMd1NJbzQzNm0xR2U0SEdDZ0dLejc2UnJDbUlLckxEMElmajgxUVQwd2xrNkZMZ1EwQy1ZUTJ2SjhjNjEyaUpYOHh3RUNzWlhmeTd4SzlKbmh0UnBQY05Na1Z2dmt5cGJEa1hoRm5zVGhkMGtiTTlHcDVhazBHMXNoMXpnQ1U5bTBuTjk0eDlhdGp3S3o1a9IBrAFBVV95cUxPVmc4cktMN21XdWRZT19BdHl6VmVydm9XXy1ETWQ2cEkyd1AwQlJCTDVNb1Q5S0UwMVI2am1sY1ZVbmpSY1l6ek9mNFF3ODFHRGlEM3FIX25PQzQzTUs2YUQycFI1dDJxOXJlS2dwazZ2VTRLdzJBZlJhMzFoaGhfeVNybUhNbzc3Q0xKdXJtbjZYRnhCN0dOMVJ6a3hxcEcwWmlZbkI1M2dqSkhr?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261130-tsla-spacex-all-stock-merger-near-agreement",
-      "time": "2026-11-30T12:00:00Z",
-      "headline": "SpaceX and Tesla reported close to an all-stock merger, deal possible before year-end",
-      "impact": 9,
-      "direction": "uncertain",
-      "scope": "company",
-      "tickers": [
-        "TSLA",
-        "SPY",
-        "QQQ",
-        "IWM"
-      ],
-      "why": "An all-stock combination replaces Tesla's standalone auto/robotaxi earnings stream with a blended claim on launch, Starlink and satellite cash flows, which resets both the earnings base and the multiple investors apply to TSLA. The unresolved exchange ratio is the entire value transfer: Tesla holders are reported to be pushing for a premium, so the stock trades on deal-terms headlines rather than fundamentals until terms are struck. Because TSLA is a top-10 index weight, a re-rating or a merger-arb unwind also moves SPY and QQQ mechanically.",
-      "source": "Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261130-macro-fed-blackout-three-hikes-priced",
-      "time": "2026-11-30T06:00:00Z",
-      "headline": "Fed enters pre-December blackout with traders now pricing three further hikes beyond a fully-priced December move",
-      "impact": 7,
-      "direction": "bearish",
-      "scope": "macro",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "NVDA",
-        "AMD",
-        "PLTR",
-        "TSLA",
-        "MSFT",
-        "GOOGL",
-        "AMZN",
-        "META",
-        "JPM",
-        "GS"
-      ],
-      "why": "The priced terminal rate, not the next meeting, sets the discount rate on long-duration cash flows; extending the path from roughly two to three additional hikes raises the hurdle rate applied to the AI and megacap growth complex and compresses multiples independent of earnings. With officials silent until the December decision, positioning has to be adjusted solely off incoming data, so the labour print later this week carries outsized repricing risk. Higher-for-longer front-end rates also squeeze small-cap refinancing costs, which is why IWM is more exposed than the index.",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kZnB3R3o5ZTktSkJDMmFfRlVtZEJWcDB2SHdVUU9OcnRmQ0ktVU1jSjNjWk1Bb194UHp1dzdaREdSb3pnbEI3Ny1ONWJsejFUV2kxTVI4a1RVMXZ1d1Qtb1dTaEcycWdlM0NvS1FfZE1MZERYVXc?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261130-asml-jpmorgan-overweight-match-act-limited-impact",
-      "time": "2026-11-30T02:38:00Z",
-      "headline": "JPMorgan reiterates Overweight on ASML with \u20ac2,100 target, arguing MATCH Act exposure is immaterial to earnings",
-      "impact": 6,
-      "direction": "bullish",
-      "scope": "sector",
-      "tickers": [
-        "ASML",
-        "LRCX",
-        "KLAC",
-        "AMAT",
-        "TSM",
-        "INTC",
-        "MU"
-      ],
-      "why": "The bear case on ASML has been that US trade legislation extends American licensing reach over non-US toolmakers and strands part of the backlog; a major bank quantifying that exposure as limited removes a discount embedded in the multiple rather than changing near-term orders. It also reads across to the US wafer-fab equipment names, since the same legislative mechanism is what hangs over their China service and spares revenue. Confirmation of sustained AI-driven litho demand supports the 2027 order book that underpins the whole semicap group.",
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa1FibUY5MG5ETTlWdnlwOXVsMHBVT1N5Y1dZUjVfczF2LVgwRUx0X0tvb3ktamxHM1V4Z3Q0S3FEMV9xek02SFBpckd5ell2cUxkUzN4aDg2TU9veGd2bVpQUF9YWGVkdmctT2t4ZHZMRGpsMUEtVnpDNmNZclppdTY1Q3pLNU14cUxqVVpqU096SzFpdDJPY2h4WjJmTDgtWVBScUpVR3FnTTJ1R0dlcEh4dVhTVHhaX011VEVINXh1TkxoTmx4bVVB?oc=5",
       "alerted": false
     }
   ]
