@@ -1,7 +1,46 @@
 {
-  "generated_at": "2026-12-05T20:48:35Z",
-  "session_date": "2026-12-05",
+  "generated_at": "2026-12-06T07:59:52Z",
+  "session_date": "2026-12-06",
   "items": [
+    {
+      "id": "20261205-nvda-trump-public-backing-huang",
+      "time": "2026-12-05T18:30:00Z",
+      "headline": "Trump publicly defends Nvidia's CEO after the congressional grilling while touting domestic chipmaking",
+      "impact": 6,
+      "direction": "bullish",
+      "scope": "company",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "AVGO",
+        "AMD",
+        "MU"
+      ],
+      "why": "The stock is carrying a governance/leadership discount tied to prediction-market odds of a forced CEO departure and to the export-control probe; explicit White House backing lowers the odds of an administration-driven management change and of the harshest licensing outcome, which is a multiple input rather than a near-term earnings input. It also signals the administration still wants Nvidia inside its domestic-manufacturing push, supporting the read-through to US-fab partners. Offsetting this, political cover does not resolve the SEC/accounting and smuggling investigations, so the discount compresses rather than disappears.",
+      "source": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWXZrcl9jQ2RaeHZsc1ZobkNxTlRnNlNfQ2FDNU5rVUtyX3hwbUhZZmhXREVjTUhkaWpaSHNuVVcyc0JVT05tZDRVZjBOc3U5aXFZMEVqZm9JZzNodzQ0MWpHOWt4SXhGdWtQbHEyd1NiQTZEX0NVLUF3ME1pd1ltcE9iOHVneUlUcTJXemFraGZHREx5SHNEY09YdzZPZTVlcDNjYTJsdGJPWGswTUJZ?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261205-mrvl-ualink-switch-cancellation-ethernet-shift",
+      "time": "2026-12-05T14:00:00Z",
+      "headline": "Marvell halts native UALink switch development as lead AI customers standardize scale-up fabrics on Ethernet",
+      "impact": 7,
+      "direction": "uncertain",
+      "scope": "sector",
+      "tickers": [
+        "MRVL",
+        "ANET",
+        "AVGO",
+        "AMD",
+        "NVDA",
+        "ALAB"
+      ],
+      "why": "Scale-up accelerator interconnect is the fastest-growing attach dollar per GPU, and customers collapsing onto Ethernet-based scale-up redirects that spend toward merchant Ethernet switch silicon and systems (AVGO Tomahawk/Jericho, ANET boxes) rather than a dedicated UALink ASIC market. For Marvell it removes an R&D line and a future revenue pool but concentrates its custom-silicon narrative; for AMD, the UALink open-standard counterweight to NVLink loses merchant switch supply, which protects Nvidia's proprietary scale-up moat. Astera Labs is left as the lone independent UALink switch vendor, a stranded-investment risk now that the lead vendor says the dedicated market is gone.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcnpJRy1uNmF4bWRnN3hVdVJZY0FsTHk1eFUyb0FVXzdNQ2g1VTBZeGlpMG5WdF9tSzB4NXkwN19SaXQ2QnhCWElJZWVKSlRYeUNqMUdFLXFSeFZoWnFLUE5TalNPcC1acE1PQTVQTU9aZHNGTXNmSVZxRW8yV3lyUThMeldVdExwS0tIOFY4S0t4WVg3WnZ1eTJSUDF2Ym03NFE?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261205-macro-fed-hike-despite-weak-jobs",
       "time": "2026-12-05T13:00:00Z",
@@ -41,6 +80,46 @@
       "why": "Quantifying the cheque needed for a meaningful holding reframes the idea from political rhetoric into a question of how it would be funded, and the plausible mechanisms (discounted issuance, warrants, or export-licence-linked revenue share) all transfer value away from existing holders. Conversely, a state shareholder would make punitive export enforcement against the company less likely, so the net effect on the multiple is genuinely two-sided. No formal proposal or negotiation exists, and published estimates of the cost differ depending on the stake size assumed.",
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGFtQ3F0Z01pV3ZtUFpzb0pjbVNiemd0LWNjeWZjLUVCYXQxbi10WUtsZG90c3pEcnhBdF8yQWoyMlN0MVlURGlrX1lKa0gzeDJlYlk0SUhVWjF5LTBaaVVjR2lIUVRtWFlVeDFEc0FXRkZfaDBJdm90emdLM1dielozT3NuWEV5U3h1ZDRaZU1HNjR6SXRQSFVib0JJU1JUcDhzQjBmV2VERFVFbkxsYV9fRUY4Y2tvSXFhZUh3ZDF4RmRKTWhDYUk1MFZhb2pwNFpONg?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261205-amd-gpu-aib-share-gain-q3-shipment-drop",
+      "time": "2026-12-05T12:00:00Z",
+      "headline": "Add-in-board GPU shipments fell 9.9% in Q3 2026, a seasonally up quarter, with AMD taking share from Nvidia",
+      "impact": 5,
+      "direction": "uncertain",
+      "scope": "company",
+      "tickers": [
+        "AMD",
+        "NVDA",
+        "TSM",
+        "MU"
+      ],
+      "why": "A decline in a quarter that normally grows double digits points to consumer GPU demand being crowded out by memory cost inflation and by wafer/HBM allocation shifting to data-center parts, which compresses gaming segment revenue for both vendors. AMD taking share is mildly accretive to its client mix but the absolute pool is shrinking, so the share gain is worth less than it reads. For Nvidia, gaming is now a small share of earnings, so the bigger signal is that leading-edge supply is being deliberately starved from consumer SKUs.",
+      "source": "TweakTown",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMGZGcUR4S0hqc01ESzIwRVV5RUplYUhXajh4Y081OTB0WVJQVWtxOWROdU1NaGhpWlBsLU9mZXZ4YjdPbEdzeHRyQjlHcFFYSFk4VzdFZmtoYm5ZRG14UkM3UGQzY2p3cU9OazFPSnFTZ0lXMVFXLXZkQ1NFdDlDWEs0Xy1iYlN3MHRLZlV0UFRBandxbXM2SlRTb1JRZXRYMmVJMFpFRUNZZ1dHOXNuMmtKdVJIcW9qbnFXZnBYbmhLZm9rSlRUQVJqeEpZQm1URkJYUA?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261205-semis-malaysia-government-impact-review-chip-curbs",
+      "time": "2026-12-05T09:00:00Z",
+      "headline": "Malaysia orders formal impact assessment of US AI-chip curbs and courts non-US investors for its packaging base",
+      "impact": 5,
+      "direction": "uncertain",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "MU",
+        "INTC",
+        "AVGO",
+        "TSM",
+        "AMAT",
+        "LRCX"
+      ],
+      "why": "Malaysia is a concentrated node for back-end assembly, test and substrate work plus a fast-growing AI data-center build, so a government-level review and investor diversification push raises the odds of friction, re-export licensing and duplicated capacity in that step of the supply chain. The cost shows up as packaging/test lead-time and overhead inflation for accelerator vendors rather than lost demand, and it adds tail risk that Southeast Asian capacity gets routed to non-US customers. Size is modest versus front-end wafer capacity, which caps the earnings effect.",
+      "source": "Free Malaysia Today / Newswav / scoop.my",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVUpjWC1oMlNVbzBPQzk5WFVRdURLWWFNZENjSEgtSFB5bGdkMHZDM1dKNmZ1dFNfZ3ZrOXowdkVOanYtN1c3NTNXOW1TWmk4ZzRndzdYLURvTFdiU21wQXl5Z0k1cC1RNVNhVFNha1FsdnpBOEpsb0ZUZG8wd1N0cmQyMVRLV3ZtcksybXh6WDY3UU0?oc=5",
       "alerted": false
     },
     {
@@ -715,88 +794,6 @@
       "why": "Self-policing of end customers is an admission that diversion risk is real, and it adds contractual friction, KYC overhead and shipment delay to offshore channel revenue that had been the swing factor in 2027 estimates. Each layer of buyer vetting shrinks the addressable non-US cloud and neocloud base and pushes backlog conversion to the right, which hits revenue recognition timing rather than demand. A major model developer lobbying for harder controls also removes the industry-unified-front argument Nvidia has used with policymakers, raising the odds the voluntary regime is later codified at a stricter level for all accelerator vendors.",
       "source": "NBC News",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlJqemhJZmU5M3BDNW0zTGFONmdWaVNraHh3T0o4bzhETUl4Wng4NTJ0Z2ZqeFZReUVfQjRYWHdIelBnX2I4ZDZnQUt0ZFFUZ0drLU1rVWh3a19keFdNTE5SbDE5Q2JpV1hrQ3JKNWZocGQzVTNRbG9ZMGJ2ZWE5dVhKWjVQZnJ0eVM3dkhkblpfS3VvN2RBWGxOaWt6YXhCYU1IQmdBZDdZWkRJamcw?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261202-nvda-drops-ndaa-export-lobbying",
-      "time": "2026-12-02T01:00:00Z",
-      "headline": "Nvidia stands down from lobbying against chip export restrictions attached to the annual defense bill; CEO says he is open to US limits on China AI chip sales",
-      "impact": 7,
-      "direction": "bearish",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "MU",
-        "LRCX",
-        "KLAC",
-        "AMAT",
-        "QCOM"
-      ],
-      "scope": "sector",
-      "why": "Nvidia's lobbying machine was the main reason location-verification and license-tightening language kept getting stripped out of must-pass vehicles; withdrawing that opposition materially raises the probability the provisions become statute rather than discretionary Commerce policy. Statutory controls are far harder to unwind than licence-by-licence decisions, so this converts a negotiable risk into a structural cap on the China/offshore revenue line for every US accelerator and equipment vendor. The CEO conceding the policy point in testimony signals the company has already written that revenue out of its own plan, which is why estimate risk sits in the out-quarters, not the current one.",
-      "source": "CASRAI",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW0wUjFpZ1JfOGM3TGh2UE52S3BIaE1kR19SWFgzT1A5cEM2Z2FrTW1JS052bkU2cHIwS0oteUpvZndWREVfNm9ERTlZUGNrY3FXR0x4OGJTVlhHUHRMd0VZbGl2dWE4blRwcVd5eUNRNW1vSVNLdDB5bVd0Q1B1enMtRkdlaTFqMDNROHpVNVdnOFE?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261201-mrvl-fq3-beat-guide-below-bar",
-      "time": "2026-12-01T21:30:00Z",
-      "headline": "Marvell FQ3 revenue $3.16B and EPS $1.11 only narrowly top consensus; forward guide fails to clear elevated AI expectations and shares fall after hours",
-      "impact": 8,
-      "direction": "bearish",
-      "tickers": [
-        "MRVL",
-        "AVGO",
-        "NVDA",
-        "TSM",
-        "ANET",
-        "AMD"
-      ],
-      "scope": "sector",
-      "why": "Marvell is the cleanest second-source read on custom AI silicon (XPUs and optical DSP), so a print that lands roughly in line against a stock that had run into the event resets the implied ramp slope for 2027 attach programs even though management lifted the FY27 revenue frame to about $12B and the FY28 target to more than $22B. The problem is mix and timing: inventory up sharply sequentially and a guide at the bar rather than above it implies custom-ASIC share gains are being underwritten later than the buyside modeled. That trims the 'anyone-but-Nvidia' ASIC premium and transfers it toward Broadcom, while leaving Nvidia's merchant GPU position relatively intact. Sources quote revenue as both $3.155B and $3.16B; the difference is rounding, not a discrepancy in results.",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdlkyeG5wMU5yV1c1dXZ4a0RzdUhhZUVONFFrT1NyVnlEUFRFZEZnNlpEUjhfQlhDOFMwdk84enlkSnVlcVJzSFNub0pLaEh0a3FuTFdYTHRqckhMcG9MakptZzhVMWRWYlBSTm1qTXFOa1E0c3I5SlBRTk1CN2dWNXMtbFJIMUlxMlNMQWVJeG1iV3lxVzRkV3pJdUkxdlRyZU9ZemJvb0FMelBSeThaTFo0bV8zQQ?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261201-amd-waymo-multiyear-embedded-win",
-      "time": "2026-12-01T15:00:00Z",
-      "headline": "Waymo signs multiyear deal to use AMD embedded x86 processors in its autonomous driving compute stack",
-      "impact": 7,
-      "direction": "bullish",
-      "tickers": [
-        "AMD",
-        "INTC",
-        "GOOGL",
-        "NVDA",
-        "TSLA"
-      ],
-      "scope": "company",
-      "why": "Embedded is AMD's lowest-growth segment (roughly a tenth of revenue) and a design win inside a shipping robotaxi fleet converts it into a multi-year, high-attach volume annuity rather than a cyclical comms/industrial business. Neither party disclosed value, so near-term EPS moves little; the repricing is in the multiple, since it validates AMD outside the GPU narrative in 'physical AI'. The read-through is negative for Intel, whose Mobileye unit and legacy chips supplied Waymo's earlier platforms, and it marks a credible non-Nvidia alternative for in-vehicle inference silicon.",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXpJV05zLTE4WUNSQWFfSGpNTHdhN1k1cXhIZnRYM1dXNVBaY0xHTlFSR3lFUlZQZjZFR3pReFUxbWlqOEQ2SW9zVmFCYm5CaWxDNDZKLVlJVW5WM3lNWmxYc2MtUmRiZEFaSjNhMWFDcW1uVkJobXhHZmp1QzR1TE9DUTEtVnZfZ1FfTEJfTHhXcWZGOGZ0YU16X2dTWFFMR2lVR3NR?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261201-nvda-huang-testimony-day-one-export-probe",
-      "time": "2026-12-01T05:00:00Z",
-      "headline": "Huang begins multi-committee congressional testimony on China chip sales as Nvidia overhauls export compliance",
-      "impact": 6,
-      "direction": "uncertain",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "AVGO",
-        "AMD",
-        "TSM",
-        "MU",
-        "SMCI",
-        "ANET"
-      ],
-      "why": "The hearings are the forcing event that determines whether Congress attaches binding export-control language to the defence bill, which would convert a discretionary licensing regime into statute and permanently remove a China revenue option Nvidia currently carries at near zero in consensus. A credible compliance overhaul and no new disclosure of diversion would lift the governance discount; any admission of licence breaches opens penalty and restriction risk. The resolution sets sentiment for the whole AI hardware complex, since export policy is now the dominant swing factor over demand.",
-      "source": "\ud5e4\ub7f4\ub4dc\uacbd\uc81c",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxX0VvX2x4RldpcGFMSG1tQ3NjTG5aaGJNZVpUcWdVWTQ4QXllMEViUkxEakpfOUJ6cVZJVUVXamFqU3lDMDF6VVFOb3J2d08zSG14VExJQQ?oc=5",
       "alerted": false
     }
   ]
