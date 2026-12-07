@@ -1,7 +1,115 @@
 {
-  "generated_at": "2026-12-06T20:49:45Z",
-  "session_date": "2026-12-06",
+  "generated_at": "2026-12-07T08:47:42Z",
+  "session_date": "2026-12-07",
   "items": [
+    {
+      "id": "20261207-nvda-goldman-buy-reiteration-regulatory-overhang",
+      "time": "2026-12-07T08:00:00Z",
+      "headline": "Goldman Sachs keeps Nvidia at Buy, framing the subpoena and filing-delay overhang as multiple risk rather than earnings risk",
+      "impact": 5,
+      "direction": "bullish",
+      "scope": "company",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "TSM",
+        "MU",
+        "SMCI",
+        "ANET"
+      ],
+      "why": "The current drawdown is being driven by governance and export-enforcement headlines rather than any change to bookings, so a bulge-bracket desk explicitly separating the legal overhang from the demand model gives institutional holders cover not to de-risk into the Broadcom print. That matters mechanically because much of the selling pressure is multiple compression on uncertainty, not estimate cuts; if estimates hold, the de-rating is self-limiting. The read-through supports the wider AI supply chain, which has been trading as a high-beta proxy for Nvidia sentiment.",
+      "source": "Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkpZVDN1eTgzMVlRejBfSEJtay1KODYwN2tKd3ZqU1pKemVtM01FR2NIS2ZyRjFtT29jRjNQYlM2ZHZRY0lld1Q1Q1U1Q2c2c0JNMFd2dm9EU1FxbXpjV0g4Y1RhVWJaeEc0NjNNSVFmVzFsQ3ZGMWZHQ3BuYmtWRDdhai1ZY2NhVWpmbXA5LVFyRHc?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261207-semis-bis-license-expansion-taiwan-alignment",
+      "time": "2026-12-07T06:00:00Z",
+      "headline": "Commerce/BIS widens advanced-chip licensing to additional third countries including Brazil and Indonesia, with Taiwan weighing alignment",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "TSM",
+        "SMCI",
+        "MU",
+        "ASML",
+        "AMAT",
+        "LRCX",
+        "KLAC",
+        "MRVL"
+      ],
+      "why": "Extending licence requirements past China to transshipment geographies converts a bounded China revenue haircut into a global permissioning regime: every accelerator shipment into emerging-market data centers now carries approval latency and deal-slippage risk, which pushes revenue recognition right rather than cancelling it outright. The bigger swing factor is Taiwan aligning its own export rules, because that would place TSMC-origin and Taiwan-assembled product under a second, independent licence gate that Nvidia and AMD cannot engineer around with US-parent exemptions. Tighter supply into the rental market also raises GPU hosting costs, which compresses margins for the neocloud layer buying the chips.",
+      "source": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb1l5YTRhNldsaUY0cE44eElQLVhUQWUzRDZvSnRPYkUyNV9EbXAyd253OUxGTzFNTlMyVzFFRTR4NTNRZ0YyREU0TmRjdEZXN2NpNEtUSXZZdnc3b09kak1haExzVDNyWXBKOU5UeUxlMWdGaC1UcWI1alZTWHR6bWg1anBiNWlSanBHdWUyTmxRZkxocFd2Si1yY0MtMmZpdEE?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261207-nvda-spacex-orbital-compute-demand-channel",
+      "time": "2026-12-07T05:00:00Z",
+      "headline": "SpaceX orbital compute ambitions open a new non-hyperscaler demand channel for Nvidia accelerators",
+      "impact": 5,
+      "direction": "bullish",
+      "scope": "company",
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "TSM",
+        "MRVL"
+      ],
+      "view": "",
+      "why": "Space-based data centers are a demand pool that sits entirely outside the four hyperscalers whose capex guidance currently dictates Nvidia's terminal-value debate, so even a small committed programme changes the narrative that AI compute demand is concentrated in a handful of concentrated, cancellable customers. Radiation-hardened, power-constrained deployments also skew toward premium parts and bespoke networking, which is accretive to blended ASPs. The valuation effect runs through duration of the demand curve rather than near-term revenue.",
+      "source": "Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUzZFMnd0WTFLZm84VlRwVDZweklfUUwtSkZITEt5Zm1DT1dYYVQ4TWR0UnYyTkNwVWFfZ1JHaWFvZ0VwRXRjcTJ4QXdLLU54ajZ3ZFVpdGI5ZXJKekM4bWtlQlNpMlFjUE1LcnREa3U5N3JKdW1QUFA0QXhheXpkVzdYeWEwcHdnYlM3NThoV0kwTHdhVnc?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261207-nvda-gpu-driver-exploit-korea-cloud-breach",
+      "time": "2026-12-07T04:00:00Z",
+      "headline": "NHN Cloud confirms attackers breached its Gwangju national AI data center by exploiting an Nvidia GPU driver vulnerability",
+      "impact": 6,
+      "direction": "bearish",
+      "scope": "company",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "SMCI",
+        "MSFT",
+        "AMZN",
+        "GOOGL",
+        "ORCL"
+      ],
+      "why": "A driver-level exploit that lets an attacker escape into a multi-tenant container environment attacks the core assumption that rented GPU capacity is securely partitioned. If sovereign and enterprise AI buyers have to add isolation layers or hold back multi-tenant deployments pending patch validation, it slows the GPU-cloud buildout that underwrites Nvidia's forward order book and the neocloud/hyperscaler capex cycle. It also hands Congress a concrete technical hook during an already hostile hearing cycle, raising the odds of prescriptive security mandates on exported accelerators.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcTJ5NUo0Z0tYZUxYbGhGS2JGSFFaU285UHdYZGhyY1YyX29UNXlUTldnaGJCOWhiTDRpWnM0T2d4WkNJeHhCdHdrbk96Q1FpX19rLVJjRkRCd2RJaUdDOUN4ZWpTZHhfRGFqa2VOdkI3SGx5dHpoVW0wTDgzcWJ4cGVmWlVKOUMwaVJKa184S3dQbnJfWW5xVmdB?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261207-mu-korea-chip-export-record-won-strength",
+      "time": "2026-12-07T02:00:00Z",
+      "headline": "Won hits 26-month high as Korean semiconductor exports set a record, confirming memory demand is still accelerating",
+      "impact": 5,
+      "direction": "bullish",
+      "scope": "sector",
+      "tickers": [
+        "MU",
+        "NVDA",
+        "AVGO",
+        "TSM",
+        "AMAT",
+        "LRCX",
+        "KLAC",
+        "ASML"
+      ],
+      "why": "Korean customs chip data is the highest-frequency read on HBM and conventional DRAM shipment value, so a record print says the memory up-cycle is extending through the AI-capex scare rather than rolling over \u2014 directly supporting Micron's pricing assumptions into its December quarter report. Won appreciation simultaneously inflates the dollar cost base of Samsung and SK Hynix, marginally improving Micron's relative margin position as a dollar-cost producer. This cuts against the bear case that AI order digestion is already showing up in the physical supply chain.",
+      "source": "EBC Financial Group",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYlFDSE9MYi1rS2dPTzVGUk9DMFRUUDNmZU5rNVlaOHhsemI4OFBuZFlKblV1a0dyVFdPdGlKOTZ2c0EwekFRcUFLdTNxeHVaeDMyVl8yT3FNZld0QkdCaVhBQlFSbk1sYjcyX0ZycmhWUWJqRHFLd3RfWEo5OG5ESHNZa011ZnpwRDhZakxrRjduUGhyLWhGWlZVUEdWZFUxaWtN?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261206-markets-overnight-session-launch",
       "time": "2026-12-06T22:00:00Z",
@@ -20,6 +128,27 @@
       "why": "Headline risk that previously gapped prices at the open can now be absorbed continuously, but overnight books are thin, so single-name news in high-retail names is likely to print wider spreads and larger intraday ranges before liquidity arrives. Practically this changes execution risk and realised volatility measurement rather than fundamentals, and it matters most for the AI names currently trading on overnight policy headlines.",
       "source": "Investor's Business Daily",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261207-asml-us-pressure-eu-alignment-equipment-controls",
+      "time": "2026-12-06T18:00:00Z",
+      "headline": "Washington escalates pressure on Europe to fold ASML into allied export-control architecture",
+      "impact": 6,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "ASML",
+        "AMAT",
+        "LRCX",
+        "KLAC",
+        "TSM",
+        "INTC",
+        "MU"
+      ],
+      "why": "ASML's installed-base service and DUV shipment streams are the predictable half of its earnings, and they are precisely what an allied control regime would ring-fence; a licence layer over servicing and spares turns recurring, high-margin revenue into permission-dependent revenue that the market capitalises at a lower multiple. The read-through runs to US toolmakers because any EU-level framework is typically reciprocated with harmonised restrictions, broadening the addressable-market cut across the whole WFE complex. Offsetting this, constrained equipment supply tightens leading-edge and DRAM capacity, which supports pricing for incumbent fabs.",
+      "source": "Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjROWDdWN3pOS1laMlUtTERBT0NwQ214enljem1DRURwdWE4d0RqYlNuejU2LTBPRFdWY2lvYVFIVFh6NG15TGZXcEh5U2p6VmlSQ3A0WVl5aV9IY0U2SlJxR3NVcE90YUwwOTN0czNoM3hLMWpHdkR5UldnejVBd1l2SnFMcUlCZEoyRUVYNUY1SlotaEIzeA?oc=5",
       "alerted": false
     },
     {
@@ -690,125 +819,6 @@
       "why": "An on-the-record acknowledgment by the CEO reverses years of denial and hands lawmakers and enforcement agencies the factual predicate for subpoenas, penalties and mandatory tracking requirements \u2014 it shifts the issue from allegation to admitted fact. That raises the probability of the legislated curbs now moving through Congress and creates a direct contingent-liability and compliance-cost line that was not previously in estimates. It also feeds the governance discount already weighing on the multiple alongside the delayed filing, and extends to system integrators and resellers in the diversion chain.",
       "source": "BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lSHpKRVlNWGpXRERtbm5kWUhEUTZTMzdRNFB4TExiYTVsUFVyVnRyWjlWS1d1WC1qQ2NIVzJkUWVZbXRIWEg0bzBiOGN0RU5TQjh0VkpMczlwYTFJVWlKa3VFU1ZTTW8zOEFjdFR4My1qNGQzd1E?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261204-semis-three-chip-bills-attached-ndaa",
-      "time": "2026-12-04T01:00:00Z",
-      "headline": "Senate Banking chair clears three China chip-restriction bills for attachment to the must-pass defense authorization",
-      "impact": 8,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "ASML",
-        "AMAT",
-        "LRCX",
-        "KLAC",
-        "TSM",
-        "INTC",
-        "MU",
-        "AVGO"
-      ],
-      "why": "Attaching export measures to the annual defense bill converts a stalled legislative threat into a probable statute, removing the executive-branch discretion that has let licensed China sales continue; reported provisions would bar Blackwell-class sales and mandate chip location tracking. Codification turns an addressable-market question into a permanent revenue haircut for accelerator vendors and pulls in equipment makers, since tool-level restrictions on allied suppliers cut China service and systems revenue that currently carries high margin. Taiwan-listed suppliers already sold off on the read-through.",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObHF0LVBzY0NUZGlXVTQyS3g0TS03UzE5bFdFNmdmSnRlZjZjRTg2NG9DUEtqZUR5SjR0U3BpNmUybzFqcTdrOWRBblItUUV1eEEySEtNV0t5a2MybmtRcWdDc1ZyR1RteGpyZlIzdk9sNk1aUVZMRURPOHdzeElmX0cwRlFxUG1Ic2ZuNVdpaGhaVVVmdjJXSkd2UG1XeElPX21QTjdsNm9vLWdJeldsNDRR?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261203-nvda-senate-session-catalyst-day",
-      "time": "2026-12-03T14:00:00Z",
-      "headline": "Nvidia's export-control hearings move to the Senate today, the largest single dated risk event for the stock this week",
-      "impact": 6,
-      "direction": "uncertain",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "AVGO",
-        "AMD",
-        "TSM",
-        "SMCI",
-        "ANET",
-        "MRVL"
-      ],
-      "why": "Nvidia alone carries enough index weight that a policy signal from this session reprices SPY and QQQ mechanically, and the stock was already the largest single drag on the S&P 500 in the prior session, closing at $151.71, down about 3%. The substance that moves numbers is whether lawmakers push for codified licence denial versus case-by-case Commerce review, because the former permanently removes a revenue line from consensus models rather than deferring it. Supply-chain names are correlated through the same order book even though none are parties to the inquiry.",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbWd5b3pVZ2tVLTZKTnhpbzBsWnNmdHR1cGprUkVzekdMSk5WMG1ZSElYeWp1TnVRYlJwQk1udV90TUpzRXNhUERRWnVITExnMnNkYWNaNkg0NjVpZW54aTNDekRQZllIaEV0MDR2WGIxNm1lVlQ3dGpLdHpaVGxsN21ocFBVLXZvSEhTR2RoaUNxTlA3ZzRPWnk2amozdDUwVnVsUlJfQ0RtYURObWxqR196bE9yc1Y1QzBnUG9R?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261202-nvda-teter-lobbying-campaign-disclosure",
-      "time": "2026-12-02T23:00:00Z",
-      "headline": "Reporting details a $10 million Nvidia lobbying campaign for China chip sales that overrode internal national-security objections",
-      "impact": 5,
-      "direction": "bearish",
-      "scope": "company",
-      "tickers": [
-        "NVDA"
-      ],
-      "why": "Documented spending to loosen export rules against internal security advice gives committees a factual basis for compliance-focused legislation and raises the odds of an enforcement action rather than a policy debate that fades. For valuation, the issue is governance discount: investors who had treated China access as a free option now have to price legal and remediation costs plus a higher chance of a permanent ban. It does not change near-term shipments, which is why this ranks below the testimony contradiction itself.",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvVWRvOHV2UnJ4cUJWNk5EZ0g3aUdQQjhPUkFaRkR0MTV2U3g4ZHMzdlg1NTNOR2RqTjBTSmNFejdLRnQ3X2NXbE1uamtJZ3dOdHZGLU5CWEd3eEM1OXIyanZoUmktaFJLQVE0VThOUWxZcUNmWWxTbnQzNVo?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261202-nvda-counsel-contradicts-huang-testimony",
-      "time": "2026-12-02T22:00:00Z",
-      "headline": "Nvidia general counsel's closed-door testimony contradicts Jensen Huang's account of China chip diversion",
-      "impact": 7,
-      "direction": "bearish",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "AVGO",
-        "AMD",
-        "TSM",
-        "MU"
-      ],
-      "why": "An inconsistency between the CEO's and the general counsel's sworn accounts converts a policy argument into a credibility and potential enforcement problem, which raises the probability of licence conditions, penalties or statutory export language rather than discretionary Commerce approvals. That matters to the earnings path because China-facing data-centre revenue is currently carried as optional upside; a codified restriction removes it and also caps the grey-market demand that has supported pricing. Peer accelerator, foundry and memory names carry the same policy beta even though they are not the subject of the probe.",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM3dQMDBCaFpKd2wwRXg0NlRMcEhTaENNN2xnNjg5bmdRaUF4TEp2YWF5OWsyXzVxNWlYQmo2VlFIUE9OdDRiVFZveTZtMUlwS0ZLRlppdlBaWF9ZRTJvRFpDM0lyZVBoeGVCMTBFOHAyOG56RG9PLXg4WmtaVjlFSUFIN1BTbzBTNHJUMjQwQ2dkVjF5VHg1TTVQNWoxaWpGWUNtdXlfRGFPQUJ6d3o3eHFTeWNJbF9Qc1NqWUlOTWdwcGxnVHl4Ri0wS2VESlhFVmpuWEdoQ19yTjBrR0pmNg?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261202-crm-q4-guidance-miss-selloff",
-      "time": "2026-12-02T21:16:00Z",
-      "headline": "Salesforce beats on FQ3 but guides FQ4 below consensus; shares drop ~10% after hours",
-      "impact": 8,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "CRM",
-        "MSFT",
-        "ORCL",
-        "GOOGL"
-      ],
-      "why": "The quarter itself was fine \u2014 revenue $11.63B up 13% and adjusted EPS $4.14 versus $3.45 consensus \u2014 but the FQ4 adjusted EPS guide of $3.39-$3.41 against $3.56 expected resets the forward earnings base that the multiple is applied to, and cRPO of $33.6B up 14% frames decelerating booked demand. The mechanism that matters for the group is seat-based software monetisation: if agentic AI is deflating seat counts rather than adding upsell, the terminal growth assumption for all subscription software compresses, which is why the read-through hits other enterprise-license models. Sources differ on the size of the after-hours move (roughly 10% to 11%).",
-      "source": "Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWRyQk9CZlZlMHJpLUlmT0Y2U19UWkhnbWJNd3hzNk0zT0pZbVNJeVNBNk1CdC1VUWV6UXhYb3U5R2djNHAtM193SXF0LWxTdFlrVGljRmpMd3BfWVA1RUFUa0h0ZXQya2QxbS1KR2J4bjkyczA3OGdhRQ?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261203-semis-lutnick-subpoena-public-hearing-dec17",
-      "time": "2026-12-02T20:00:00Z",
-      "headline": "Commerce Secretary faces Senate subpoena threat over Nvidia China exports, then pushes for a public 17 December hearing",
-      "impact": 6,
-      "direction": "uncertain",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "TSM",
-        "ASML",
-        "AMAT",
-        "LRCX",
-        "KLAC"
-      ],
-      "why": "Escalation from a closed briefing to a televised Senate Banking session, with subpoena authority floated, raises the chance that licensing practice gets rewritten in statute rather than left to Commerce discretion \u2014 that is the difference between a recoverable China revenue line and a structurally zeroed one for accelerator and equipment vendors. A public hearing also creates a dated, binary headline risk inside the December options and earnings window. Direction is genuinely two-sided because an open airing could equally clear the overhang if no new diversion evidence surfaces.",
-      "source": "Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOFI0dWRxZnpHbFczbmpMdHJBQkNYMHh3d1pvOVVNaWk5b05vMGRudWV0SXhNaFFGUzZtZFJwcURPeTFXV0VuLWk5RkFWREVPb3lFc2p2emV3YmJ5S2tieEZmbUNnekVMcjZYUG9RNkxQOGlWSTl0emZ3MG5Pb3gzT3JSejZpTkZZTkFhUEw2MzB3LWJrX0d6UzdmTVM1dWlUWHFmUjBMWnFvUWZ2SnFUaHgxcV92R21IOXN6NXBFQTViaDE2aXl6ZzZWLXdGa1R4MGFfOXFkUdIB3AFBVV95cUxQbjFUZlVNV3Zib3AxZTJ3d19zRWVORUVqbllrcWM3T3MwZUx1dWJ1TDlHejExQUd5YnZlMklwWktYR2hDRHpwOTc1UHVMMXl4RWhLZExpcld6S0pQR2d5M0s5enl2LTgzdnRUZDA2UWZhb3F5NHdZS1UtamxPNjFoYkFiSVMxeW5KNjNsY0FybkZFM05qSW13RVhPXzJ0VkstMTZaVVdyZm5kOXlLWGQ1aGhzZl9ndHh4bEE5dDNFV1daOTBVU3B6UEhEYmpTSHU5dWRYajlZNm9KQ2li?oc=5",
       "alerted": false
     }
   ]
