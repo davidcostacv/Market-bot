@@ -1,7 +1,96 @@
 {
-  "generated_at": "2026-12-08T18:56:36Z",
-  "session_date": "2026-12-08",
+  "generated_at": "2026-12-09T11:52:16Z",
+  "session_date": "2026-12-09",
   "items": [
+    {
+      "id": "20261209-avgo-q4-print-fy27-ai-guide-today",
+      "time": "2026-12-09T13:00:00Z",
+      "headline": "Broadcom reports fiscal Q4 after today's close with the forward AI revenue guide as the swing factor",
+      "impact": 7,
+      "direction": "uncertain",
+      "scope": "sector",
+      "tickers": [
+        "AVGO",
+        "NVDA",
+        "MRVL",
+        "TSM",
+        "MU",
+        "ANET",
+        "AMD",
+        "GOOGL",
+        "META"
+      ],
+      "why": "Broadcom's custom-accelerator backlog is the cleanest disclosed proxy for hyperscaler ASIC commitments, so the forward AI guide directly resets how much of 2027 capex the market assigns to merchant GPUs versus in-house silicon \u2014 an upside guide pressures Nvidia's share assumptions while validating aggregate capex, and a soft guide hits the whole complex's volume math. Networking commentary feeds straight into Arista and Marvell estimates, and wafer and HBM content assumptions flow to TSMC and Micron. The print comes into a tape where AI names have been sold for several sessions, so positioning amplifies either outcome.",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHhOX19yV2pHLUZ0eTVucnFqUmthb0tCa2s3ejRuajJ0QUx5WGpESUFkVVVJdm4zQkJOa0NCaEx2ZUQ1djVrcGZlamVOT1c5Ui1PN0tKNVdhZjZiX0dvakRka25jM25sYXRmVjZEOVVON25SQ3RiRm9URkxSc1lnSk96TkJONWNUS09ieG1CSFgyNU1yc1UxdEpuOTJhdzJ3TlFldW0tem4?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261209-asml-equipment-perimeter-match-act-timing",
+      "time": "2026-12-09T08:00:00Z",
+      "headline": "Chip-equipment export perimeter widens as allied-alignment provisions advance; implementation timing disputed",
+      "impact": 6,
+      "direction": "uncertain",
+      "scope": "sector",
+      "tickers": [
+        "ASML",
+        "AMAT",
+        "LRCX",
+        "KLAC",
+        "TSM",
+        "INTC"
+      ],
+      "why": "Extending US curbs to allied toolmakers' immersion DUV class equipment would strip out China service and systems revenue that still funds a meaningful share of litho and WFE backlog, and Chinese customers pre-ordering ahead of any deadline creates a pull-forward that flatters current bookings and starves the following year. Reports conflict on timing \u2014 some indicate the implementing statute slips into 2027 while the legislative text is moving now \u2014 so the stocks are trading the ambiguity rather than a settled rule. The offset is that restricted Chinese capacity reduces future low-end supply competition for Western fabs.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0RMVW85T25TT2htTER5VG4zN0ZHb2hscFFOaVdfYVk5dWlWMGREYm1DTUZQMUFWdEd6N0lzZnVUVFZFbnd6VndOUEFyVks0ZWVyeng4MGVQR1lEVHVCSlFjZTFHZmlWV3hzZVQ3R3puRUpOcXYzaHNfempzNFpzU2tzNjQ4TlR1UFk0RnJZX3hKUQ?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261209-tsm-ndaa-foreign-owned-fab-exemption",
+      "time": "2026-12-09T02:00:00Z",
+      "headline": "Defense bill carves out foreign-owned fabs in China from the new export restrictions",
+      "impact": 6,
+      "direction": "bullish",
+      "scope": "sector",
+      "tickers": [
+        "TSM",
+        "MU",
+        "INTC",
+        "AMAT",
+        "LRCX",
+        "KLAC"
+      ],
+      "why": "The carve-out preserves tool and component flow to Taiwanese and Korean-owned plants operating inside China, which removes a tail risk that had been discounted into foundry and memory estimates \u2014 those lines would otherwise have faced forced write-downs or idle capacity. For Micron and the US equipment vendors it also means the installed-base service revenue tied to those fabs stays intact. Relative positioning improves for TSMC versus US-domiciled chip designers, who absorb the restrictive side of the same bill.",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2JudUUxeEZZMTkzRnN6Y3JyMGhTMHctRnNLcWlEN0RIdnM5WXpvYkhYLUo0Q054VUd6a0J1MS0tQldHTFBUODBuSjJJNnVNTW5TTHF4SWl1TTZGam5QTEpEaFQ1TFlJTUExT2JOb090cEZ2UGFWQmdnRnVZcDBfMDU1NFJTRU5LWWtUQV9XYkcxWTdMNFpxdl9LV23SAZwBQVVfeXFMTldibnVFMXhGWTE5M0ZzemNycjBoUzB3LUZzS3FpRDdESHZzOVl6b2JIWC1KNENOeFVHemtCdTEtLUJXR0xQVDgwbkoySTZ1TU1uU0xxeElpdU02RmpuUExKRGhUNUxZSU1BMU9iTm9PdHBGdlBhVkJnZ0Z1WXAwXzA1NTRSU0VOS1lrVEFfV2JHMVk3TDRacXZfS1dt?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261209-semis-ndaa-text-released-china-chip-curbs",
+      "time": "2026-12-08T23:10:00Z",
+      "headline": "House releases 4,000-page FY2027 NDAA text codifying tighter China AI-chip access rules; floor consideration set",
+      "impact": 8,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "INTC",
+        "AVGO",
+        "MRVL",
+        "QCOM",
+        "MU",
+        "TSM",
+        "ASML",
+        "AMAT",
+        "LRCX",
+        "KLAC"
+      ],
+      "why": "Moving curbs from BIS discretion into statute removes the licence-by-licence flexibility that has let Nvidia and AMD keep partial China revenue alive; once written into law, a future administration cannot trade relief away in a negotiation, so the China line in accelerator models goes to a structurally lower run-rate rather than a cyclical trough. Equipment names are exposed through the companion provisions that pull allied toolmakers into the same perimeter, while domestic-substitution acceleration in China permanently shrinks the serviceable market for US logic and memory. The earnings hit is modest near-term but the multiple takes the damage because it caps the terminal TAM investors have been underwriting.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261208-nvda-doj-megaspeed-criminal-indictment",
       "time": "2026-12-08T16:00:00Z",
@@ -747,86 +836,6 @@
       "why": "Quantifying the cheque needed for a meaningful holding reframes the idea from political rhetoric into a question of how it would be funded, and the plausible mechanisms (discounted issuance, warrants, or export-licence-linked revenue share) all transfer value away from existing holders. Conversely, a state shareholder would make punitive export enforcement against the company less likely, so the net effect on the multiple is genuinely two-sided. No formal proposal or negotiation exists, and published estimates of the cost differ depending on the stake size assumed.",
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGFtQ3F0Z01pV3ZtUFpzb0pjbVNiemd0LWNjeWZjLUVCYXQxbi10WUtsZG90c3pEcnhBdF8yQWoyMlN0MVlURGlrX1lKa0gzeDJlYlk0SUhVWjF5LTBaaVVjR2lIUVRtWFlVeDFEc0FXRkZfaDBJdm90emdLM1dielozT3NuWEV5U3h1ZDRaZU1HNjR6SXRQSFVib0JJU1JUcDhzQjBmV2VERFVFbkxsYV9fRUY4Y2tvSXFhZUh3ZDF4RmRKTWhDYUk1MFZhb2pwNFpONg?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261205-amd-gpu-aib-share-gain-q3-shipment-drop",
-      "time": "2026-12-05T12:00:00Z",
-      "headline": "Add-in-board GPU shipments fell 9.9% in Q3 2026, a seasonally up quarter, with AMD taking share from Nvidia",
-      "impact": 5,
-      "direction": "uncertain",
-      "scope": "company",
-      "tickers": [
-        "AMD",
-        "NVDA",
-        "TSM",
-        "MU"
-      ],
-      "why": "A decline in a quarter that normally grows double digits points to consumer GPU demand being crowded out by memory cost inflation and by wafer/HBM allocation shifting to data-center parts, which compresses gaming segment revenue for both vendors. AMD taking share is mildly accretive to its client mix but the absolute pool is shrinking, so the share gain is worth less than it reads. For Nvidia, gaming is now a small share of earnings, so the bigger signal is that leading-edge supply is being deliberately starved from consumer SKUs.",
-      "source": "TweakTown",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMGZGcUR4S0hqc01ESzIwRVV5RUplYUhXajh4Y081OTB0WVJQVWtxOWROdU1NaGhpWlBsLU9mZXZ4YjdPbEdzeHRyQjlHcFFYSFk4VzdFZmtoYm5ZRG14UkM3UGQzY2p3cU9OazFPSnFTZ0lXMVFXLXZkQ1NFdDlDWEs0Xy1iYlN3MHRLZlV0UFRBandxbXM2SlRTb1JRZXRYMmVJMFpFRUNZZ1dHOXNuMmtKdVJIcW9qbnFXZnBYbmhLZm9rSlRUQVJqeEpZQm1URkJYUA?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261205-semis-malaysia-government-impact-review-chip-curbs",
-      "time": "2026-12-05T09:00:00Z",
-      "headline": "Malaysia orders formal impact assessment of US AI-chip curbs and courts non-US investors for its packaging base",
-      "impact": 5,
-      "direction": "uncertain",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "MU",
-        "INTC",
-        "AVGO",
-        "TSM",
-        "AMAT",
-        "LRCX"
-      ],
-      "why": "Malaysia is a concentrated node for back-end assembly, test and substrate work plus a fast-growing AI data-center build, so a government-level review and investor diversification push raises the odds of friction, re-export licensing and duplicated capacity in that step of the supply chain. The cost shows up as packaging/test lead-time and overhead inflation for accelerator vendors rather than lost demand, and it adds tail risk that Southeast Asian capacity gets routed to non-US customers. Size is modest versus front-end wafer capacity, which caps the earnings effect.",
-      "source": "Free Malaysia Today / Newswav / scoop.my",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVUpjWC1oMlNVbzBPQzk5WFVRdURLWWFNZENjSEgtSFB5bGdkMHZDM1dKNmZ1dFNfZ3ZrOXowdkVOanYtN1c3NTNXOW1TWmk4ZzRndzdYLURvTFdiU21wQXl5Z0k1cC1RNVNhVFNha1FsdnpBOEpsb0ZUZG8wd1N0cmQyMVRLV3ZtcksybXh6WDY3UU0?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261205-nvda-huang-exit-odds-succession-risk",
-      "time": "2026-12-05T08:00:00Z",
-      "headline": "Prediction-market odds of another Jensen Huang departure jump after the Senate hearing",
-      "impact": 6,
-      "direction": "bearish",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "AVGO",
-        "AMD",
-        "TSM",
-        "SMCI"
-      ],
-      "why": "Nvidia's premium rests heavily on one executive's roadmap credibility and customer relationships, so a materially higher implied probability of his exit directly widens the distribution of outcomes investors price. It also unwinds the re-rating the shares received when he was reinstated, and it pressures the board to pre-empt with governance concessions that could slow decision-making on allocation and China strategy. Quoted odds differ sharply across trackers (roughly 40% to 51% for an exit by end-2027), so the level is unreliable even if the direction of travel is not.",
-      "source": "Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZXBsZGprRUJIWkNyMDJhdmJKWFJ5bWdUYXlSSmhKRmc5eDJrdW4wamlEOEFaTldEcWEzUF9vM3ZZR2YxVFhkZ2tSZG9WbW9tZ1EtcERiYld2cW5ncVJKZExzdWVreTdOUzRXelhNcTRpVmZvWFdXc1hYR0Jza29NQng1VHhiWUFUZ2RjYXFJZDJCR1pXSGRMQnpwWG5tNzBtTVdMT2hPRzBxMHI1dkVSRk1NLUhVSmFTUmE0SzhxUmxNbnBTV3k0aW5NNFRDdw?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261205-mu-buyback-activation-ahead-of-q1",
-      "time": "2026-12-05T06:00:00Z",
-      "headline": "Micron's enlarged repurchase authorisation becomes usable as CHIPS Act restrictions lapse, days before the 17 December print",
-      "impact": 6,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "MU",
-        "SMCI",
-        "NVDA",
-        "AMD",
-        "LRCX",
-        "AMAT",
-        "KLAC"
-      ],
-      "why": "The CHIPS funding covenants were the binding constraint on returning cash; once they lapse the company can convert record operating cash flow into share count reduction, which mechanically lifts EPS and puts a bid under the stock into a volatile print. A mid-single-digit forward multiple implies the market is pricing a near-term cycle peak, so a large authorisation becoming live is management signalling the opposite about HBM pricing durability. Read-through is to memory-levered equipment names and to AI server builders whose bill of materials is dominated by DRAM cost.",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91U0l2R25NYU1xREJaR0RNdGZ2MF9wNkVxT01mYzg4Z3NxTnVuZUtwSWF1X1RLWmZ6QnR4TDBKVWJIdmtQOF96OWpYNVNoYzkxa20wT090R3RPaDBjbTJ4bjJvRmJBT0YxMlBkVkdEcGVMX0I2Z3c?oc=5",
       "alerted": false
     }
   ]
