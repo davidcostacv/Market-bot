@@ -1,7 +1,116 @@
 {
-  "generated_at": "2026-12-10T03:29:11Z",
+  "generated_at": "2026-12-10T23:20:15Z",
   "session_date": "2026-12-10",
   "items": [
+    {
+      "id": "20261210-semis-ndaa-chip-curbs-fail-house-vote",
+      "time": "2026-12-10T21:30:00Z",
+      "headline": "House fails to advance defense authorization carrying AI chip export controls, stalling China curbs",
+      "impact": 8,
+      "direction": "bullish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "INTC",
+        "AVGO",
+        "TSM",
+        "ASML",
+        "AMAT",
+        "LRCX",
+        "KLAC",
+        "MU",
+        "QCOM",
+        "SMCI"
+      ],
+      "why": "The procedural failure on the rule removes, at least into year-end, the statutory location-verification and equipment-perimeter mandates that would have hard-capped addressable China revenue for US accelerator vendors and pulled ASML/AMAT/LRCX/KLAC service and tool revenue inside a US-defined perimeter. Export restrictions written into law are far harder to license around than BIS rules, so a stall preserves optionality on a revenue line the sell-side has been zeroing out. The offset is duration risk: the same text can ride a later vehicle, so this is a delay in the overhang rather than its removal.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnZpRk95X0NfakEzUGFxMHRveGVVSW92bkhuSTdGTkNLbTBDUEJUZGxvVDlHMGhIM284YUwyeGl3Uk15TmRhWWQ1dmRwbmJmeEU0aV9ISHlXTkZHR0dCOExPeVc0LW9yYURwdnVmbnlYbUs2d1lJREE1MlB4bE1wS1RpWExuZ0xhNzBMY1NOSmpuRUkydkRmU1NWWU1jamtJSjJZaGJvRFIwZU3SAbABQVVfeXFMUEtFMmRnTUdDV2E5eW5UVlIzRkZ0MlJqMGZBaEgwRG4zTE45WUVEbnl6SGVVeEt0NEV4TmRlM3I5YXBlV181cjRYMFo3bXNoZEN5TkliaW10LWtTSWc2WEhmeXBFbXVFc1RJM3FwcGpWMGVjVTJuYnZjNUFFYjgyOWpicDhIUFlfZ0JxaldacHZFUlFSTzlxOU0xZ3BqRW04WFBETUNTbkxMNGtrSzRfVmk?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261210-nvda-retain-ownership-vera-rubin-systems",
+      "time": "2026-12-10T20:10:00Z",
+      "headline": "Nvidia to retain ownership of complete AI systems shipped to regional cloud providers",
+      "impact": 7,
+      "direction": "uncertain",
+      "scope": "company",
+      "tickers": [
+        "NVDA",
+        "SMCI",
+        "TSM",
+        "AVGO",
+        "MRVL"
+      ],
+      "why": "Shifting from outright sale to retained-title placement changes the accounting and capital profile: revenue recognition can stretch over a usage period instead of landing at shipment, and Nvidia absorbs residual-value and counterparty risk on hardware it still owns. That pressures near-term reported revenue quality and balance-sheet intensity even as it reduces diversion liability ahead of further congressional scrutiny. System integrators such as Supermicro lose share of the economics if Nvidia controls the full rack relationship.",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZXY3V0kyRmlnN0RuQVducnlfa0VDM2ljQjl3UHFnOTgwTGxUYWx5VXBSOUxDcnVwcEJEOUNlX0NwTTQ3Xy1sOF9pOUNBdzc5cnpKMHZhYnZFcTZVYS1hdUtfc1ZQZ0FhV05GajBaNEFaZmF1YTY3NE9OZm44X3RmNnBSX1JVRlV5SDhZc2lvVWVnb0ljdXhOcXQwYTBDdGRta1lqWjhIZXVxb1J5MlI5S1RPSXR6MUdQUVlXOXM5T3NST01MZG5iQnk5REdmZ1FPUnBMM0c2Y2dBUzJSLW5HTUxfdXhzVGs4MWdXaFBSdG9PQ3RPTkhMaFRVeWZYVjIwLUVHWldTU2JSU0dFSlNEZHVlZlVrdkh2T1hZ?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261210-amd-wedbush-target-raise-vs-tape",
+      "time": "2026-12-10T18:00:00Z",
+      "headline": "Wedbush lifts AMD target to $600 while the shares fall with the AI complex",
+      "impact": 5,
+      "direction": "uncertain",
+      "scope": "company",
+      "tickers": [
+        "AMD",
+        "NVDA",
+        "TSM",
+        "MU"
+      ],
+      "why": "The target raise rests on MI-series datacenter attach assumptions that depend on the same neocloud financing pipeline now showing stress, so the gap between sell-side models and the tape is an argument about funding availability rather than about silicon competitiveness. Until buyers show they can finance deployments, estimate raises carry little multiple support.",
+      "source": "WEEX",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOFRzOW9yUndCdzNHbHk2Vl9VaG5SODVvNFA1Sm5xcEsza3dDTm5ObVZuM2lsYnFabGhUSElOUFVzQ21EVWxnZzI1ZjNBV2N4SU5wNVQ4SjlVYzJ5TWJlaEpzU2NpY3o1TmRsd29qNml5RlVjaVd4Rm5la0tXczFxaHc0aVhubDNHcEZqLTZLcXlYSWxCT3hlNnNkZEZsQVJzTnozWFlFOThTQ3BMdk8zazNKTTVuamlleHNwV1ZfR1J3ekd5OGRuYjFJR3JwLWR3Wjdra3NmTGh1TThtX1ZvU283M0E?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261210-semis-senate-banking-export-control-review",
+      "time": "2026-12-10T16:00:00Z",
+      "headline": "Senate Banking Committee sets examination of export controls as standalone bills advance",
+      "impact": 5,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "ASML",
+        "AMAT",
+        "LRCX",
+        "KLAC",
+        "INTC",
+        "MU"
+      ],
+      "why": "With the defense-bill route stalled, the committee of jurisdiction becomes the live path for codifying chip controls, meaning the overhang migrates rather than clears. Standalone legislation is slower but can be narrower and harder to license around, keeping a discount on China-exposed revenue lines in 2027 models.",
+      "source": "Legis1",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tU1VfcmVGZGczVjltRzVhMU1wOFZXbV9Jak5vZFcxMTUtdmU0ckJUNFN5VWtwUjI3YXFjT1pLLTZnM3R6N0x4Z0tmRXJJYUU5TDB1UGVONW0tcFdCdWw4Zld5UEU1YmRsUWQ2X3A3NnRQQWJZZ0Jv?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261210-semis-nscale-datacenter-pause-ai-capex-crack",
+      "time": "2026-12-10T15:00:00Z",
+      "headline": "Nscale halts construction on the campus behind its Anthropic compute contract, triggering AI complex selloff",
+      "impact": 8,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "MU",
+        "TSM",
+        "AMD",
+        "ANET",
+        "MRVL",
+        "SMCI",
+        "ORCL",
+        "MSFT"
+      ],
+      "why": "Neocloud buildouts are debt-financed against take-or-pay compute contracts, so a stopped campus is the first visible evidence that the financing chain \u2014 not end demand \u2014 is the binding constraint on GPU shipment timing. If lenders reprice risk on the tier-two cloud cohort, order visibility for accelerators, HBM, optics and networking slips out quarters rather than being cancelled, which compresses the growth multiple investors pay for the whole AI supply chain. It also puts the market's implied 2027 unit assumptions for Nvidia and its memory and foundry suppliers in play ahead of Micron's print.",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ3pQZjExRk9ZRXV4RkNMMkp0ME1zYU1DWU9ZM1kzTFpZOFQxSXpiNFI0X3RyZGdEUnVubHdqM2JiTGFXMEJ4S3VnS0FrdzV2YW9kLWFBRFBYdnVaQllFSnNUTGtKUGs5emZYVVZiQWZlQmFSdEl0RU8wdnpOMWZwY0tXR0RCUkVEdE1jUFFaODM?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261210-mu-buyback-restriction-expiry",
       "time": "2026-12-10T14:30:00Z",
@@ -18,6 +127,22 @@
       "why": "A lapsed repurchase restriction adds a price-insensitive marginal buyer at a point when the shares sit far below their highs, and buyback capacity deployed near trough sentiment is directly accretive to EPS through share count. It also signals management confidence in the memory cycle into the print, since boards rarely lean into repurchases ahead of a guidance disappointment. The offset is that it is a capital-allocation event, not a demand event, so it does not change DRAM or HBM pricing.",
       "source": "TradingView",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaHM0WWlCQks1dndmUE1MNDZPbGZHRDZra3U2aEpvOHlXc3REbGx1aXJmRXNEeE9nZ2Z4eG0zbmZWb1pkWkJiZlFfamFfbF9sMHlVUXFFUlFUNkZZX2RtdkV3N0dxWER6OWRVZEpaMzJnd0JzSThEeU1jVFA5NFhuaFd6TDRBY1pKWS1qQktpbWIxcFZTYjZwTm9kSWtyNEpKWGZ6YldlbjFrTTJsMklFWjVxVmZfX1lNZ0dFYXRhNWxRejhOU2hGc1BycG5Pdw?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261210-smci-whistleblower-suit-china-chip-deal",
+      "time": "2026-12-10T14:00:00Z",
+      "headline": "Supermicro sued by former sales director alleging retaliation over flagged China chip transaction",
+      "impact": 6,
+      "direction": "bearish",
+      "scope": "company",
+      "tickers": [
+        "SMCI",
+        "NVDA"
+      ],
+      "why": "A whistleblower complaint alleging internal warnings about an export-controlled transaction creates discovery risk that can feed the existing federal scrutiny of diversion channels, and Supermicro's prior accounting and filing history means any new compliance allegation carries an outsized governance discount. The practical cost is not the damages claim but the possibility of hyperscaler and government customers slowing orders while the record is litigated.",
+      "source": "The Tech Buzz",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLVA0aVhxTy04WEhXZmFXTmVVWlgwc2JnVmM0WEc2N3JoOUpyOC13LXM0LUN6X1p3U2hkRk9GWGNram5iVW5aTVFnR0dlaDFKSl9uVXJsLW0xaUR2by1CNEVNaW1RVk5lQlh1c1JCNURjTm4xWXlCYW9sQVBLbnFXRC12Sm9xcGRpNEtGZHBmU25iVjQ?oc=5",
       "alerted": false
     },
     {
@@ -38,6 +163,31 @@
       "why": "A lapse in appropriations delays the statistical releases the Fed and the market need to judge the inflation path, which widens the uncertainty band around rate expectations precisely when the policy signal has turned hawkish. It also slows federal contract awards and payments, a direct revenue-timing issue for government-exposed software and hardware vendors.",
       "source": "Investor's Business Daily",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPblQ4MWl5MGpQOHRfLUNSeFR3ODNLZ0hZVnhyeWt0WmxhV0RmYUl3MWdXQnpzREFIVVhxSU9YbFJVY194YzlwR2Zrd2F1b185NC1xWjF3TENXX1d1YmlfcHhvT1RPblNsVEoyQ3NyVDFrd29nYUFvMEhuQ1F5RkktYlUxTmhrWVFDU0xtNm40VzhlOTRwSXFKX3oyMV8xcXJyRUJubXkxSTd2eUtmZHk0OVVmNlJLUXM?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261210-macro-november-cpi-print-sticky-core",
+      "time": "2026-12-10T13:30:00Z",
+      "headline": "November CPI lands with headline relief but sticky core, hitting index futures",
+      "impact": 8,
+      "direction": "bearish",
+      "scope": "macro",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "AMZN",
+        "META",
+        "TSLA",
+        "JPM",
+        "GS"
+      ],
+      "why": "Energy-driven headline softness with core still running hot is the worst mix for equity multiples: it validates the Fed's hawkish dot plot without giving the committee cover to stop tightening, so the discount rate on long-duration tech cash flows stays elevated. Sources frame the annual rate as easing from October while describing the underlying trend as unchanged, so the print cuts against the dip-buying case rather than for it. Rate-sensitive small caps and unprofitable AI-adjacent names carry the largest sensitivity.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM3Ffemo1a0tSeXBTU1M5WFlLWkZTNDFfX2Ffd1ZFS1F4NWtHRTJoaGd0dGxGRk1kcUZCRU54eTY2T0F6UDJsNzlYMlhDVXVJMmkwSi1laTR6TmlLMTdkU2tpQ0VUMkJTT2ZPRWdEWktOd1FYSi1PWEVuS0pHVXhTMEVPMGNLLVhPVm1ocWtWbVROQ2dNd2dlVnRFRjNHQQ?oc=5",
       "alerted": false
     },
     {
@@ -123,6 +273,32 @@
       "why": "A major-bank scenario in which policy tightens further than the market has priced targets the multiple rather than earnings, and high-beta AI and momentum names carry the largest duration and therefore the largest de-rating. Published bank frameworks of this type shape institutional hedging and equity allocation, so they influence flows even when the underlying earnings outlook is unchanged.",
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYm9GVzlzRmdldVlvTVVDSDkxZU51Y3d5bEFKaE1rNFNFakFjLXhxRWY1R3ktMzBlYUZ2SmFaZlloVnBEcC0tcG1DNUF5cXhzVHg1c2U3akJLZGlnZTlYU21zV1EwY1AyMkRUcXBFU3RSa1VVbU1xbENYZzlUSjRUMHlCZ2JYWkszR0tTMXNrYjROSTE2eEI2eXYtdGlDaklfWjJVZHNvZXBEUUhoQ29KQTZyOGhsQlotRVRXMjFTeUZsTUdHR2kyNnByY2xULUgySWpqQnRPdlg?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261210-semis-china-countermeasures-threat",
+      "time": "2026-12-10T10:00:00Z",
+      "headline": "Beijing warns of countermeasures if US enacts sweeping new tech controls",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "ASML",
+        "AMAT",
+        "LRCX",
+        "KLAC",
+        "QCOM",
+        "TSM",
+        "MU",
+        "INTC",
+        "AAPL",
+        "TSLA"
+      ],
+      "why": "The threatened response channel is not chips but the inputs and end-markets China controls \u2014 rare earths, customs clearance and procurement guidance against US-branded hardware \u2014 which hits companies with mainland revenue exposure regardless of whether they ship restricted products. Qualcomm, Apple and Tesla carry direct demand risk while equipment names risk installed-base service revenue. The escalation path is now partly contingent on whether the stalled House bill finds another legislative vehicle.",
+      "source": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ2JFS0dTT3ltOE9HTFEyWWNQX2gxX2EtQU53OHhPdDZ4XzVLZHY3NDFpOFB4ZFFLaU40TmRiZ1lvd2lsNkstT1prc0l1WkFaSTRPeWxxN3dmai1uWDNFYUY4X0pOZ1JtOXNTb0FBTVNPSzY0blNZbjlxU1E4NnZaZG1LMlV6S1U5dlJvcUVSUVpsR2o1VmJETDhjQ3R0SzZWaDVmdDdqRFVZNVplZEtwRjltTDdZUmVVREEwWUFpWVdTWlJEQ204aENn0gHKAUFVX3lxTE93cTNWdFlEbkk5VW50M3hMc1VaTW4yWjdTTVBFSjQ1OWc1UXdkZFlUNDNXcEZkQmxBUUwtWi0weE80SnNMaFFja1hzM090dG02WFVPWFozS3AyQnZoWndUckpuR1ZnNTNHamI4MUY5YUNiVktyWGFRLUZtaXhZQnpIRTdONFRQZ3NNMFdsYW1MZWxUVHd0UEVNYXcyd3FybWFQU0hjTW9UZTBYdzQ1VjR6ZW01NURHM0pEaUZPWF9jOUVvb0l4aDhfRkE?oc=5",
       "alerted": false
     },
     {
@@ -678,175 +854,6 @@
       "why": "The current drawdown is being driven by governance and export-enforcement headlines rather than any change to bookings, so a bulge-bracket desk explicitly separating the legal overhang from the demand model gives institutional holders cover not to de-risk into the Broadcom print. That matters mechanically because much of the selling pressure is multiple compression on uncertainty, not estimate cuts; if estimates hold, the de-rating is self-limiting. The read-through supports the wider AI supply chain, which has been trading as a high-beta proxy for Nvidia sentiment.",
       "source": "Beinsure",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkpZVDN1eTgzMVlRejBfSEJtay1KODYwN2tKd3ZqU1pKemVtM01FR2NIS2ZyRjFtT29jRjNQYlM2ZHZRY0lld1Q1Q1U1Q2c2c0JNMFd2dm9EU1FxbXpjV0g4Y1RhVWJaeEc0NjNNSVFmVzFsQ3ZGMWZHQ3BuYmtWRDdhai1ZY2NhVWpmbXA5LVFyRHc?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261207-semis-bis-license-expansion-taiwan-alignment",
-      "time": "2026-12-07T06:00:00Z",
-      "headline": "Commerce/BIS widens advanced-chip licensing to additional third countries including Brazil and Indonesia, with Taiwan weighing alignment",
-      "impact": 7,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "TSM",
-        "SMCI",
-        "MU",
-        "ASML",
-        "AMAT",
-        "LRCX",
-        "KLAC",
-        "MRVL"
-      ],
-      "why": "Extending licence requirements past China to transshipment geographies converts a bounded China revenue haircut into a global permissioning regime: every accelerator shipment into emerging-market data centers now carries approval latency and deal-slippage risk, which pushes revenue recognition right rather than cancelling it outright. The bigger swing factor is Taiwan aligning its own export rules, because that would place TSMC-origin and Taiwan-assembled product under a second, independent licence gate that Nvidia and AMD cannot engineer around with US-parent exemptions. Tighter supply into the rental market also raises GPU hosting costs, which compresses margins for the neocloud layer buying the chips.",
-      "source": "Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb1l5YTRhNldsaUY0cE44eElQLVhUQWUzRDZvSnRPYkUyNV9EbXAyd253OUxGTzFNTlMyVzFFRTR4NTNRZ0YyREU0TmRjdEZXN2NpNEtUSXZZdnc3b09kak1haExzVDNyWXBKOU5UeUxlMWdGaC1UcWI1alZTWHR6bWg1anBiNWlSanBHdWUyTmxRZkxocFd2Si1yY0MtMmZpdEE?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261207-nvda-spacex-orbital-compute-demand-channel",
-      "time": "2026-12-07T05:00:00Z",
-      "headline": "SpaceX orbital compute ambitions open a new non-hyperscaler demand channel for Nvidia accelerators",
-      "impact": 5,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "AVGO",
-        "TSM",
-        "MRVL"
-      ],
-      "view": "",
-      "why": "Space-based data centers are a demand pool that sits entirely outside the four hyperscalers whose capex guidance currently dictates Nvidia's terminal-value debate, so even a small committed programme changes the narrative that AI compute demand is concentrated in a handful of concentrated, cancellable customers. Radiation-hardened, power-constrained deployments also skew toward premium parts and bespoke networking, which is accretive to blended ASPs. The valuation effect runs through duration of the demand curve rather than near-term revenue.",
-      "source": "Barchart.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUzZFMnd0WTFLZm84VlRwVDZweklfUUwtSkZITEt5Zm1DT1dYYVQ4TWR0UnYyTkNwVWFfZ1JHaWFvZ0VwRXRjcTJ4QXdLLU54ajZ3ZFVpdGI5ZXJKekM4bWtlQlNpMlFjUE1LcnREa3U5N3JKdW1QUFA0QXhheXpkVzdYeWEwcHdnYlM3NThoV0kwTHdhVnc?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261207-nvda-gpu-driver-exploit-korea-cloud-breach",
-      "time": "2026-12-07T04:00:00Z",
-      "headline": "NHN Cloud confirms attackers breached its Gwangju national AI data center by exploiting an Nvidia GPU driver vulnerability",
-      "impact": 6,
-      "direction": "bearish",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "SMCI",
-        "MSFT",
-        "AMZN",
-        "GOOGL",
-        "ORCL"
-      ],
-      "why": "A driver-level exploit that lets an attacker escape into a multi-tenant container environment attacks the core assumption that rented GPU capacity is securely partitioned. If sovereign and enterprise AI buyers have to add isolation layers or hold back multi-tenant deployments pending patch validation, it slows the GPU-cloud buildout that underwrites Nvidia's forward order book and the neocloud/hyperscaler capex cycle. It also hands Congress a concrete technical hook during an already hostile hearing cycle, raising the odds of prescriptive security mandates on exported accelerators.",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcTJ5NUo0Z0tYZUxYbGhGS2JGSFFaU285UHdYZGhyY1YyX29UNXlUTldnaGJCOWhiTDRpWnM0T2d4WkNJeHhCdHdrbk96Q1FpX19rLVJjRkRCd2RJaUdDOUN4ZWpTZHhfRGFqa2VOdkI3SGx5dHpoVW0wTDgzcWJ4cGVmWlVKOUMwaVJKa184S3dQbnJfWW5xVmdB?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261207-mu-korea-chip-export-record-won-strength",
-      "time": "2026-12-07T02:00:00Z",
-      "headline": "Won hits 26-month high as Korean semiconductor exports set a record, confirming memory demand is still accelerating",
-      "impact": 5,
-      "direction": "bullish",
-      "scope": "sector",
-      "tickers": [
-        "MU",
-        "NVDA",
-        "AVGO",
-        "TSM",
-        "AMAT",
-        "LRCX",
-        "KLAC",
-        "ASML"
-      ],
-      "why": "Korean customs chip data is the highest-frequency read on HBM and conventional DRAM shipment value, so a record print says the memory up-cycle is extending through the AI-capex scare rather than rolling over \u2014 directly supporting Micron's pricing assumptions into its December quarter report. Won appreciation simultaneously inflates the dollar cost base of Samsung and SK Hynix, marginally improving Micron's relative margin position as a dollar-cost producer. This cuts against the bear case that AI order digestion is already showing up in the physical supply chain.",
-      "source": "EBC Financial Group",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYlFDSE9MYi1rS2dPTzVGUk9DMFRUUDNmZU5rNVlaOHhsemI4OFBuZFlKblV1a0dyVFdPdGlKOTZ2c0EwekFRcUFLdTNxeHVaeDMyVl8yT3FNZld0QkdCaVhBQlFSbk1sYjcyX0ZycmhWUWJqRHFLd3RfWEo5OG5ESHNZa011ZnpwRDhZakxrRjduUGhyLWhGWlZVUEdWZFUxaWtN?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261206-markets-overnight-session-launch",
-      "time": "2026-12-06T22:00:00Z",
-      "headline": "US exchanges begin overnight trading session, extending the cash equity day",
-      "impact": 5,
-      "direction": "uncertain",
-      "scope": "macro",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "NVDA",
-        "TSLA",
-        "PLTR"
-      ],
-      "why": "Headline risk that previously gapped prices at the open can now be absorbed continuously, but overnight books are thin, so single-name news in high-retail names is likely to print wider spreads and larger intraday ranges before liquidity arrives. Practically this changes execution risk and realised volatility measurement rather than fundamentals, and it matters most for the AI names currently trading on overnight policy headlines.",
-      "source": "Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261207-asml-us-pressure-eu-alignment-equipment-controls",
-      "time": "2026-12-06T18:00:00Z",
-      "headline": "Washington escalates pressure on Europe to fold ASML into allied export-control architecture",
-      "impact": 6,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "ASML",
-        "AMAT",
-        "LRCX",
-        "KLAC",
-        "TSM",
-        "INTC",
-        "MU"
-      ],
-      "why": "ASML's installed-base service and DUV shipment streams are the predictable half of its earnings, and they are precisely what an allied control regime would ring-fence; a licence layer over servicing and spares turns recurring, high-margin revenue into permission-dependent revenue that the market capitalises at a lower multiple. The read-through runs to US toolmakers because any EU-level framework is typically reciprocated with harmonised restrictions, broadening the addressable-market cut across the whole WFE complex. Offsetting this, constrained equipment supply tightens leading-edge and DRAM capacity, which supports pricing for incumbent fabs.",
-      "source": "Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjROWDdWN3pOS1laMlUtTERBT0NwQ214enljem1DRURwdWE4d0RqYlNuejU2LTBPRFdWY2lvYVFIVFh6NG15TGZXcEh5U2p6VmlSQ3A0WVl5aV9IY0U2SlJxR3NVcE90YUwwOTN0czNoM3hLMWpHdkR5UldnejVBd1l2SnFMcUlCZEoyRUVYNUY1SlotaEIzeA?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261206-semis-kennedy-threat-strip-lutnick-export-authority",
-      "time": "2026-12-06T16:00:00Z",
-      "headline": "Senator Kennedy threatens to move export-control authority out of Commerce over China chip leakage",
-      "impact": 6,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "MU",
-        "ASML",
-        "AMAT",
-        "LRCX",
-        "KLAC"
-      ],
-      "why": "Commerce under Lutnick has been the licensing channel that kept some downgraded AI parts flowing to approved buyers; moving that authority to a more restrictive body, or legislating conditions on it, structurally lowers the addressable China and Southeast Asia volume for US chip and equipment vendors. The mechanism is licence throughput, not demand, so it compresses shipped units and raises the discount investors apply to any China-linked revenue line.",
-      "source": "Washington Examiner",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOXZZNVpuUG9mdWMzdHhCS2Jfanh1Y1NKamsyOUtxMVhJODEwcUFwek9lc2kza2xOemlRaTVPZWgxVlp5c1F5ZnNjb25uQm9IVGZyamRuaTBiT1FlWmc3eVNaOFA1bF9sdTNLSGxjb2NjckNrcDJPXzJidXZTaWhZRkNvWjROb2tGVTNKT1NNSXgyUFdtT0hiQWo3V1huNkpFM3h3d2hpWjNwZw?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261206-nvda-doj-no-evidence-of-crimes",
-      "time": "2026-12-06T15:00:00Z",
-      "headline": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang committed crimes amid chip-diversion probes",
-      "impact": 7,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "TSM",
-        "SMCI"
-      ],
-      "why": "The tail risk investors have been discounting in NVDA is not a fine but a criminal/export-license action that could force a halt in shipments or an officer indictment, which would hit the multiple far more than earnings. A sitting AG publicly stating there is no criminal evidence, and that the company is cooperating against other exporters, narrows that distribution toward civil/compliance remediation and takes some of the headline-risk discount out of the AI complex that trades off NVDA sentiment.",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTXp1YXdPaVJkV3JHMkdpZ0tVaEZJd1F0ZnBYVTM0aW9naG42bU9pY29nNUVNQmoxQmVIOC1sNS1YVUlDdmNBVUd0MkpSR1ZMYlU2VldRUEsxNm1UNUNfSGp6UUJ3ZTY5TFE0RFNUbVR3UWlRWWFWYzgzMk8wU3dBbUJJT01vSmJlTTJvWmhkcTBDSmVNRmR2N09mellVTnlRM2xKWTB4TkVYb0o5ejVNNDVYajcyLWFkNkFKZDFZMlBzOElTTlVidW1MN3hjTG9xcUlmVS1VSlZEWWpGaHU5dw?oc=5",
       "alerted": false
     }
   ]
