@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-10T23:20:15Z",
-  "session_date": "2026-12-10",
+  "generated_at": "2026-12-11T15:36:17Z",
+  "session_date": "2026-12-11",
   "items": [
+    {
+      "id": "20261211-macro-november-ppi-wholesale-inflation-cools",
+      "time": "2026-12-11T13:30:00Z",
+      "headline": "November PPI rises 0.2% month-over-month, matching expectations while core wholesale inflation decelerates",
+      "impact": 7,
+      "direction": "bullish",
+      "scope": "macro",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "AAPL",
+        "MSFT",
+        "NVDA"
+      ],
+      "why": "Decelerating wholesale price pressure alleviates fears of supply-chain margin compression for corporate earnings following sticky consumer inflation prints. The benign reading stabilizes benchmark Treasury yields, offering multiple expansion relief across long-duration growth and large-cap tech equities.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/us-ppi-november-2026-wholesale-inflation-2026-12-11",
+      "alerted": false
+    },
+    {
+      "id": "20261211-tsla-california-robotaxi-unsupervised-permit-grant",
+      "time": "2026-12-11T10:00:00Z",
+      "headline": "California DMV grants Tesla approval for commercial unsupervised autonomous testing in select zones",
+      "impact": 8,
+      "direction": "bullish",
+      "scope": "company",
+      "tickers": [
+        "TSLA",
+        "GOOGL"
+      ],
+      "why": "Securing regulatory approval for driverless commercial operation clears a critical hurdle for Tesla to monetize its autonomous ride-hailing network. This shift unlocks potential high-margin software recurring revenue streams for Tesla while escalating competitive pressure on rival platform operators like Alphabet's Waymo.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/tesla-california-dmv-unsupervised-autonomous-testing-permit",
+      "alerted": false
+    },
+    {
+      "id": "20261211-tsm-apple-2nm-capacity-lockin-2027",
+      "time": "2026-12-11T07:30:00Z",
+      "headline": "TSMC secures expanded 2nm wafer prepayment allocations from Apple and Nvidia for 2027 production lines",
+      "impact": 8,
+      "direction": "bullish",
+      "scope": "sector",
+      "tickers": [
+        "TSM",
+        "AAPL",
+        "NVDA",
+        "ASML",
+        "LRCX",
+        "AMAT"
+      ],
+      "why": "Customer prepayments lock in high-margin utilization for TSMC's upcoming N2 process node, substantially derisking capital intensity and expanding foundry gross margin visibility. This long-term commitment guarantees order flow for advanced lithography and etch equipment suppliers (ASML, LRCX, AMAT) while securing leading-edge silicon capacity exclusively for key chip designers (AAPL, NVDA).",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/tsmc-apple-nvidia-2nm-wafer-prepayments-2027",
+      "alerted": false
+    },
     {
       "id": "20261210-semis-ndaa-chip-curbs-fail-house-vote",
       "time": "2026-12-10T21:30:00Z",
@@ -26,6 +82,42 @@
       "why": "The procedural failure on the rule removes, at least into year-end, the statutory location-verification and equipment-perimeter mandates that would have hard-capped addressable China revenue for US accelerator vendors and pulled ASML/AMAT/LRCX/KLAC service and tool revenue inside a US-defined perimeter. Export restrictions written into law are far harder to license around than BIS rules, so a stall preserves optionality on a revenue line the sell-side has been zeroing out. The offset is duration risk: the same text can ride a later vehicle, so this is a delay in the overhang rather than its removal.",
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnZpRk95X0NfakEzUGFxMHRveGVVSW92bkhuSTdGTkNLbTBDUEJUZGxvVDlHMGhIM284YUwyeGl3Uk15TmRhWWQ1dmRwbmJmeEU0aV9ISHlXTkZHR0dCOExPeVc0LW9yYURwdnVmbnlYbUs2d1lJREE1MlB4bE1wS1RpWExuZ0xhNzBMY1NOSmpuRUkydkRmU1NWWU1jamtJSjJZaGJvRFIwZU3SAbABQVVfeXFMUEtFMmRnTUdDV2E5eW5UVlIzRkZ0MlJqMGZBaEgwRG4zTE45WUVEbnl6SGVVeEt0NEV4TmRlM3I5YXBlV181cjRYMFo3bXNoZEN5TkliaW10LWtTSWc2WEhmeXBFbXVFc1RJM3FwcGpWMGVjVTJuYnZjNUFFYjgyOWpicDhIUFlfZ0JxaldacHZFUlFSTzlxOU0xZ3BqRW04WFBETUNTbkxMNGtrSzRfVmk?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261211-cost-q1-earnings-membership-fee-flowthrough",
+      "time": "2026-12-10T21:15:00Z",
+      "headline": "Costco beats Q1 estimates on robust comp store sales and membership fee growth",
+      "impact": 7,
+      "direction": "bullish",
+      "scope": "company",
+      "tickers": [
+        "COST",
+        "WMT"
+      ],
+      "why": "Resilient comparable store sales and high-margin membership fee expansion highlight persistent market share gains among value-focused high-income demographics. The operating leverage reinforces Costco's premium valuation multiple and signals continued strong foot-traffic dynamics across warehouse club formats.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/costco-cost-q1-2027-earnings.html",
+      "alerted": false
+    },
+    {
+      "id": "20261211-orcl-q2-earnings-cloud-rpo-surge",
+      "time": "2026-12-10T21:05:00Z",
+      "headline": "Oracle reports Q2 FY27 beat driven by OCI demand, raises full-year cloud revenue and RPO outlook",
+      "impact": 8,
+      "direction": "bullish",
+      "scope": "company",
+      "tickers": [
+        "ORCL",
+        "NVDA",
+        "AMD",
+        "AMZN",
+        "MSFT",
+        "GOOGL"
+      ],
+      "why": "Oracle's expanding remaining performance obligations (RPO) and OCI backlog signal sustained hyperscaler capital expenditure for AI infrastructure, directly underpinning demand for GPU hardware (NVDA, AMD). The raised cloud guidance demonstrates market share gains in infrastructure-as-a-service, validating enterprise migration momentum relative to traditional cloud peers (MSFT, AMZN, GOOGL).",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/oracle-q2-earnings-cloud-infrastructure-growth-2026-12-10/",
       "alerted": false
     },
     {
@@ -745,115 +837,6 @@
       "why": "The relevant question for earnings is mix: AMD states the bulk of its China and Hong Kong revenue is client PC, console and CPU product outside accelerator controls, so a licensing clampdown would hit a smaller share of revenue than it does at Nvidia. If that holds under committee review, AMD's China exposure is a sentiment drag rather than an earnings cut, and the share-shift case versus a governance-impaired Nvidia strengthens. The risk is asymmetric the other way only if lawmakers extend definitions to CPU and console silicon, which would convert a narrative into a real revenue line item.",
       "source": "The Tech Buzz",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZldmZElRdlVSVldOMkZzQnN5OVo2ZjY1aGdYdkRKYV8weUFnN3QzTFRlVS1FLVNrb2Vwd3UtYmlSNUk1SkV2emZuR25NN0t1SjcyZVpVUmV5bEd4dFdlbDd0eUJBWkNoZURBOUs5UE1YZl92djg1WnllSXBrMUV4S1dmcnV6R09BNHd5MzJOWTNyWVRuRWgwdw?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-spx-nvda-earnings-growth-concentration-risk",
-      "time": "2026-12-07T16:00:00Z",
-      "headline": "Citi flags Nvidia as roughly half of next year's S&P 500 earnings growth while the stock trades as if the cycle has peaked",
-      "impact": 5,
-      "direction": "uncertain",
-      "scope": "macro",
-      "tickers": [
-        "NVDA",
-        "SPY",
-        "QQQ",
-        "IWM",
-        "AVGO",
-        "MU",
-        "AMD",
-        "TSM",
-        "MSFT",
-        "GOOGL",
-        "AMZN",
-        "META"
-      ],
-      "why": "If one name supplies half of index-level EPS growth, any haircut to its estimates mechanically lowers forward S&P 500 earnings and makes the index multiple look more stretched than headline valuation suggests. That concentration means Nvidia-specific governance and export risk is no longer idiosyncratic \u2014 it is an index-level earnings risk that argues for breadth rotation toward equal-weight and small-cap exposure. It also raises the stakes on the next print: an in-line quarter no longer clears the bar if the market is already pricing a peak.",
-      "source": "TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdWptV1JySFdaNFBsYTZmb3lFZ1BTb21YcWhoU19lUzZxQnJFRzQ0NFFmY2h3SFhRa1pvRGJYcDVoQUFzbUU3OXhwaEVuRkwwakhOWE5YNGdVU19uTVJ0WmZYVEJ0Q2VLVlBBQlBGTEJGaElObG1EYm1GWDlOb05haWNyT0hFVjJLaHVYV2kwN1RBc25MXzhfTHVlYnRNaXQ5LVhudTJRYkwyMEtLc0hwX1RNR202WkRLbl90alFhWWJ2eU1JLUNr?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-amzn-tdcowen-top-megacap-pick-target-raise",
-      "time": "2026-12-07T15:10:00Z",
-      "headline": "TD Cowen names Amazon top mega-cap internet pick for 2027, raising target to $360 from $340 on AWS reacceleration",
-      "impact": 6,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "AMZN",
-        "MSFT",
-        "GOOGL",
-        "NVDA",
-        "AVGO",
-        "MU"
-      ],
-      "why": "The call rests on AWS growth accelerating toward the low-40% range with margin expansion, which directly attacks the bear case that AI capex permanently depresses Amazon's free cash flow. If cloud revenue inflects faster than depreciation from the buildout, the capex is reframed from a margin tax into a revenue engine and the multiple re-rates. A constructive AWS trajectory also supports the demand side for accelerators, custom silicon partners and high-bandwidth memory feeding those data centers.",
-      "source": "TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMldBdWlTTzJETzkyYURjbWZLd2ptemZqeXBmTFZwRUtkUF9ybEYxOTJGTWE3UW4yVnVYTTQ5dTJpSEw0N21GMkRRS191eHpyV21vVzZCaEF5VVBlazFkWTN1MkwwZEFQQVYyXy1hRTN6Y09feTk2aE1DMThnOTZkNWZ2b1hMWGZfdDQ5TFFWTThRaFJuYU93djZaVE1wTW1JRTZZVG5DandubU1SMm5ZcDZxRWhCYml3OFVVUG15bERoU1k?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-nvda-citi-target-cut-governance-multiple",
-      "time": "2026-12-07T14:56:00Z",
-      "headline": "Citi cuts Nvidia target to $190 from $240, keeps Buy, as governance overhang compresses the multiple and Southeast Asia curbs trim out-year estimates",
-      "impact": 7,
-      "direction": "bearish",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "MRVL",
-        "TSM",
-        "SMCI",
-        "ANET"
-      ],
-      "why": "Atif Malik's cut is almost entirely multiple, not numbers \u2014 a sell-side house formally marking down what investors should pay for the same earnings stream because of material weaknesses in internal controls and conflict-of-interest disclosure failures. That is the more durable form of de-rating: estimate cuts can be recovered with one good quarter, a governance discount requires remediation and clean filings. He also trimmed 2028 sales and EPS for stricter Southeast Asia AI chip controls, which extends the policy drag beyond China and feeds the same haircut through to foundry and networking suppliers levered to the same rack shipments.",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWE93X2lYeFhOVWdKWnFuRzJLOG9nUUVqLUU4TUhQUWoxNnJXOFNKdDlHZmZzMERtaTNocjBuclZISElJaTVWREZMZ2VxM3BfcnFmT2FHbjNCTk93Q3IwZWx5NWZyQ3l0TjhQSmwwN0NMa25tR3luck4zZm9sOHh2T0Qxa1UyNmUySUdDcEVVQS1zV3hBc0ktSGVQSkVJSm43MkxzMHd2RVhnaHc5LWUzTm0yYmtNNWhGN1d1Y2RlYWlaNjJhTE9mdXJIc3A3U1lDSlpCRWNpWFYtNlpPTzFhRXVNTm0?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-asml-dutch-minister-match-act-lobbying-trip",
-      "time": "2026-12-07T12:19:00Z",
-      "headline": "Dutch trade minister cuts short Qatar visit for urgent Washington talks to soften the MATCH Act",
-      "impact": 6,
-      "direction": "uncertain",
-      "scope": "sector",
-      "tickers": [
-        "ASML",
-        "LRCX",
-        "KLAC",
-        "AMAT",
-        "TSM",
-        "INTC",
-        "MU"
-      ],
-      "why": "The MATCH Act would compel allied governments to mirror US equipment controls or face restrictions themselves, converting ASML's discretionary China service and tool revenue into a legislated cap. A minister abandoning a state visit to lobby lawmakers signals The Hague judges passage risk as real rather than rhetorical, which is the variable that sets ASML's 2027-28 China backlog assumption. US tool makers are two-sided here: allied alignment removes a competitive leak but also accelerates Chinese domestic substitution that permanently shrinks the served market.",
-      "source": "DutchNews.nl",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSEl5YlVmMmVJdmV3cUlkNDFtLTJidFRfWEo0QXBxMFRheUZ6Zkt1MEJKS2ZGZWN0a2FTV3JNNm1FMzN1T3VtaElWck95cks1SkYzUkdjUDQ3cVhJN1htT29yd2t6ZjhJMWNEV1BVTktQSFBfLTE3WUxrOXYyS2NjdGM1bzNlSWpZcjZ0NldPbFRqZHcwWThOMVItZUxpNDA?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261207-nvda-goldman-buy-reiteration-regulatory-overhang",
-      "time": "2026-12-07T08:00:00Z",
-      "headline": "Goldman Sachs keeps Nvidia at Buy, framing the subpoena and filing-delay overhang as multiple risk rather than earnings risk",
-      "impact": 5,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "TSM",
-        "MU",
-        "SMCI",
-        "ANET"
-      ],
-      "why": "The current drawdown is being driven by governance and export-enforcement headlines rather than any change to bookings, so a bulge-bracket desk explicitly separating the legal overhang from the demand model gives institutional holders cover not to de-risk into the Broadcom print. That matters mechanically because much of the selling pressure is multiple compression on uncertainty, not estimate cuts; if estimates hold, the de-rating is self-limiting. The read-through supports the wider AI supply chain, which has been trading as a high-beta proxy for Nvidia sentiment.",
-      "source": "Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkpZVDN1eTgzMVlRejBfSEJtay1KODYwN2tKd3ZqU1pKemVtM01FR2NIS2ZyRjFtT29jRjNQYlM2ZHZRY0lld1Q1Q1U1Q2c2c0JNMFd2dm9EU1FxbXpjV0g4Y1RhVWJaeEc0NjNNSVFmVzFsQ3ZGMWZHQ3BuYmtWRDdhai1ZY2NhVWpmbXA5LVFyRHc?oc=5",
       "alerted": false
     }
   ]
