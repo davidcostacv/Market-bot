@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-11T15:36:17Z",
-  "session_date": "2026-12-11",
+  "generated_at": "2026-12-12T09:51:35Z",
+  "session_date": "2026-12-12",
   "items": [
+    {
+      "id": "20261212-amd-fei-fei-li-world-labs-deal",
+      "time": "2026-12-12T00:00:00Z",
+      "headline": "Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup",
+      "impact": 8,
+      "direction": "bullish",
+      "scope": "company",
+      "tickers": [
+        "AMD",
+        "NVDA",
+        "TSM"
+      ],
+      "why": "AMD secured an $8.2 billion AI hardware infrastructure deal with Fei-Fei Li's spatial intelligence startup, World Labs. The multi-year supply commitment significantly boosts revenue visibility for AMD's Instinct accelerator roadmap, demonstrating enterprise validation as a key alternative to Nvidia while driving advanced packaging wafer demand at TSMC.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa1hNZmtmUlgzaXV1N21CdDhydmJQZ1laSEZPRkZhT3E2VEhJVkk5Zml6aFphRjlyM3ZYcFVFSEdwcWVXMFFPLTdvbkFaSFVUS3IzT1VUb3g4VHYzdnRvNFc3WExCYnV3TEpNNWJkd3pxM3FTTjhGZXZUWDVDWVppT0RMRDJlSGpyT2lGZ0VrQm9DWmdkQ1ZNMjFxYks?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261212-mu-deutsche-bank-target-cut",
+      "time": "2026-12-12T00:00:00Z",
+      "headline": "Deutsche Bank Cuts Micron Price Target by More Than 30% But Stays Bullish, Sees AI Raising the Earnings Floor",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "company",
+      "tickers": [
+        "MU",
+        "WDC",
+        "NVDA"
+      ],
+      "why": "Deutsche Bank slashed its price target on Micron Technology by over 30% just ahead of its December 17 earnings report. The sharp downward revision reflects near-term pricing pressure and margin compression in consumer DRAM/NAND markets, repricing near-term earnings expectations even as long-term AI-driven high-bandwidth memory (HBM) demand remains intact.",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE49bno2OGNob3E4NG0yQjFXMENCakdGdlVQLTktRWZJZVFmWGljOTlpbWtCYUdMRDBZcU9TNWNTTkZHSC1ic2ZVYVo4UGNfS2c4RFJtaXdPX05hclRZUlU0ZFVRNGtCd3hHR216VEN4a3EyRUVlTnc?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261211-macro-november-ppi-wholesale-inflation-cools",
       "time": "2026-12-11T13:30:00Z",
@@ -792,51 +826,6 @@
       "why": "Micron already guided fiscal Q1 revenue to $61.5bn plus or minus $1.5bn, so the stock no longer trades on the print itself but on whether management extends HBM and DRAM pricing visibility into the back half \u2014 the variable that decides if this is a cycle peak or a longer plateau. A confident guide validates the memory-supercycle earnings base now embedded in equipment and AI-server estimates; a cautious one marks the top for the whole chain. The share weakness into the event shows positioning is already hedging the second outcome.",
       "source": "TipRanks",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVXpSZ2d4UXR4dWQ4em13Zl9fTG8tODBmSURkOW9NMldjd1ZmZGc3X0QxTTJrNjVtSEh3bklybGVZdkF0V0tzSS1Pc2FxQmNERVJtLU5FemZiQ1drcHZrYVMyR2k3SG13aVI2aFlQbWFpNTVuVS03dVBKbE1lNm9qYnItaDJHODJ6eGtsV0pSWlRkbm9leUtXVXdVNmNnLUVZZUdPY014S1l6aU45a1VBa2doaVJ3NmZv?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-semis-vance-backs-congressional-export-control-tightening",
-      "time": "2026-12-07T18:00:00Z",
-      "headline": "Vance says Huang's testimony shows Congress should strengthen AI chip export controls",
-      "impact": 7,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "MRVL",
-        "TSM",
-        "ASML",
-        "LRCX",
-        "KLAC",
-        "AMAT",
-        "INTC",
-        "MU",
-        "QCOM"
-      ],
-      "why": "The administration had been the main brake on statutory chip controls; the Vice President siding with legislators removes the veto assumption that was holding the sector's China/Southeast Asia revenue in forecasts. Controls written into law are far harder to license around than BIS rules, so the market must now discount a structurally smaller addressable market rather than a negotiable one. This widens the hit from Nvidia-specific to the whole accelerator and equipment complex, since any statutory framework captures foundry, memory and tooling exposure alongside GPUs.",
-      "source": "The Tech Buzz",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ0VzZzZpakFCTGIzbC1NUXZVc3pxN2FXRE40aUx1UVRmb0l1X0VtaUNmUGhCaEluaHoyRnhZOEJrck9meUx2bllhbU1fQnNoUmZzTGk2WWNNdnAyci14YXJFUi1CTDJiaUtncl9BUHNkemFTbUIwSEZxRElHTHdGYUlwNEZYQnY1bGgyclFkY2dEb0taT1E?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-amd-china-revenue-mix-scrutiny-spillover",
-      "time": "2026-12-07T17:00:00Z",
-      "headline": "AMD's China revenue comes under Capitol Hill scrutiny as export probe spreads beyond Nvidia",
-      "impact": 6,
-      "direction": "uncertain",
-      "scope": "company",
-      "tickers": [
-        "AMD",
-        "NVDA",
-        "INTC",
-        "QCOM",
-        "TSM"
-      ],
-      "why": "The relevant question for earnings is mix: AMD states the bulk of its China and Hong Kong revenue is client PC, console and CPU product outside accelerator controls, so a licensing clampdown would hit a smaller share of revenue than it does at Nvidia. If that holds under committee review, AMD's China exposure is a sentiment drag rather than an earnings cut, and the share-shift case versus a governance-impaired Nvidia strengthens. The risk is asymmetric the other way only if lawmakers extend definitions to CPU and console silicon, which would convert a narrative into a real revenue line item.",
-      "source": "The Tech Buzz",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZldmZElRdlVSVldOMkZzQnN5OVo2ZjY1aGdYdkRKYV8weUFnN3QzTFRlVS1FLVNrb2Vwd3UtYmlSNUk1SkV2emZuR25NN0t1SjcyZVpVUmV5bEd4dFdlbDd0eUJBWkNoZURBOUs5UE1YZl92djg1WnllSXBrMUV4S1dmcnV6R09BNHd5MzJOWTNyWVRuRWgwdw?oc=5",
       "alerted": false
     }
   ]
