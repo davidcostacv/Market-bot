@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:48:42Z",
+  "generated_at": "2026-12-13T22:05:38Z",
   "session_date": "2026-12-13",
   "items": [
     {
@@ -53,6 +53,24 @@
       "why": "Dutch resistance against expanded US export controls preserves ASML's ability to continue shipping and servicing deep ultraviolet (DUV) lithography systems in China. If export curbs are delayed or softened, it protects high-margin recurring maintenance revenue and backlogs across European and US wafer fabrication equipment suppliers.",
       "source": "The Hill",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcUJsZkhYcDV4MWVkWUVyS2kzM2FrSFpUaUkzS241SzdsYTJpbG5XRGpMUEVSQmhJY0dRMVFENVB4ZENXMUlFMkpraTloU1BxRUFFYXpPbTZ4YTl1dkFlODJnYnhycmN5djJ1enBLMEZrMFRvVE9XSzhPMGZ2LUQ3ZXBR?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261213-dell-nvda-ai-server-leasing-disintermediation",
+      "time": "2026-12-13T00:00:00Z",
+      "headline": "Dell stock falls 9% as Nvidia shifts to AI server leasing",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "DELL",
+        "NVDA",
+        "SMCI",
+        "HPE"
+      ],
+      "why": "Nvidia's strategic expansion into direct AI server leasing disintermediates server OEMs, capturing system-level margins and disallocating hardware assembly and financing revenue. This structural disintermediation compresses long-term gross margin expectations and reduces enterprise server order visibility for hardware integrators such as Dell, Super Micro, and Hewlett Packard Enterprise.",
+      "source": "Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX1lfdk1rT3EzZnV0cEFYNEtlZmtzREs1SXQ3Y0hfdFlfVEVhTGlqLXhGRC04d0tpT05oTEE4RkVQZzZwWnExWER4Z1dtNHNtSE8wM3FkeGp1d2l6TXgtNE1sRk9oejZNUnNSck1keDg2VFhaWEE4VDZBanF0X19la29WSnFwNTNXdDFz?oc=5",
       "alerted": false
     },
     {
@@ -793,26 +811,6 @@
       "why": "Samsung and SK Hynix supply most of the world's HBM, so constraints on their China fabs and equipment servicing tighten effective memory supply at exactly the moment AI server demand is absorbing it. Tighter supply is price-positive for Micron as the US-domiciled alternative, but it also raises bill-of-materials cost for accelerator makers and could cap unit builds. Equipment vendors face the offsetting risk that restricted Korean-owned China capacity means fewer tool shipments.",
       "source": "Hankyoreh",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jLU1BbXdUUFVHVWY5VFMwQTZoZWVadmlNTmtXTWZfV2ZLa2U1aElSQzlYT1hDUmdyY3dvSDFnajdMLUNTQWhpMDZ0cjJrMkRaX1hDZ20zLU8tcjE5TnoxOWJRcDVxTmI5WExocDZzTXZGY0VMWWxVTGhoOA?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-nvda-taiwan-joint-transshipment-crackdown",
-      "time": "2026-12-08T03:00:00Z",
-      "headline": "Taiwan's economy ministry joins US authorities in a joint crackdown on AI server transshipment to China",
-      "impact": 6,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "TSM",
-        "SMCI",
-        "AVGO",
-        "MRVL",
-        "ANET"
-      ],
-      "why": "Taiwan sits at the assembly chokepoint for AI servers, so its participation gives US enforcement visibility into box-level shipments that Washington alone could not police. Tighter origin-to-destination tracking raises compliance friction and lead times for ODM output, and curtails a grey channel that had been quietly supporting order books. The read-through is a modest cut to shippable units across the server and networking chain, not just at Nvidia.",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSlRheEJUN2xUYVVyNEpBTG5Jdjc3d3RKdjRQVnVROFJkRU1iU2FMTW5hWlY3WnlsWVlkNElKRGZfNmtEWmZKV2pHSnRrVEw1enptM0hZRjN1a1VxcXBaWnRsUzNtV1NLN0tSQlpINmg4UEJ6NGNOWmx0TUhfdkhfNkxGVjkwMTVzdGFOeTZnNEJCNExya3lsY0VwZWhWUQ?oc=5",
       "alerted": false
     }
   ]
