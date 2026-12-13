@@ -1,7 +1,60 @@
 {
-  "generated_at": "2026-12-12T09:51:35Z",
-  "session_date": "2026-12-12",
+  "generated_at": "2026-12-13T04:48:42Z",
+  "session_date": "2026-12-13",
   "items": [
+    {
+      "id": "20261213-tech-us-quantum-computing-export-curbs",
+      "time": "2026-12-13T08:15:00Z",
+      "headline": "US to Impose Export Curbs on Technology in Quantum Computing - Bloomberg",
+      "impact": 5,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "IBM",
+        "GOOGL",
+        "MSFT",
+        "INTC"
+      ],
+      "why": "Targeted export curbs on quantum computing hardware, cryogenics, and related software limit cross-border commercialization and international research deployments. The controls restrict foreign cloud access and licensing opportunities for leading US tech conglomerates building out commercial quantum ecosystems.",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3R1d1FoNUhPVlZIZVRrUkgxLWEtbXlDbXFVNkZfQV8yZGpvOVh1bzhHNjRBY0JmbHpjWEY0SzBrLTB2X1B6OTlvY3FkTlUzcXhqWU9tcEVEejdJeFpGQ2l2YlBRMWwwX3lkRm9veGl2dTVmSHdfSUtvcndjSDc1WUFsOHRrdzREUlhUMUJRWGYzYWVtaFV2VTJjd0Qzb2dHN1o3NWtYcXdWMFRJbHN4cXBn?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261213-nvda-huawei-ascend-tenfold-shipment-surge",
+      "time": "2026-12-13T06:45:00Z",
+      "headline": "Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions - South China Morning Post",
+      "impact": 6,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "TSM"
+      ],
+      "why": "A projected tenfold volume increase for Huawei's Ascend processors indicates accelerating domestic substitution across mainland hyperscalers and state-backed datacenters. This transition permanently reduces the total addressable market for downgraded, export-compliant accelerator lines offered by Nvidia and AMD, capping long-term revenue recovery in the region.",
+      "source": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEFNVHNzS1dqejVndy0zOHM3WmppcFNTdzJybE5LTUQ0VnB2cG4yWHVpYk1DOVNibUkzX1FHWEd1OE5uWldMVzZlVEEwNkIta1dKMUF5Z2ZhSmR4azVPb0E4OGtwSF9Hcnk4YWFJWEgwWU5hYkxjRXM2aGhkZWZIQVlWbG0zRnAxclBHQmV3SHdUWENwd3lqV1oyTHNCdW5NWmI4NzVWZmlXUjA4TFVlZFQ3cjhkd0xrbkRzcGdvdzdxTHQ4LVhacVVfbXTSAcwBQVVfeXFMTk85YndrS2xKX2NoQ3k1bWFHY09HVzN2VGU5R0oxNlZUcEg2bjdHR3IwRElkbkYxUGRJaHJhTExSUU9rYkdCYXBFWmlIUmtTTkNfWmk2SUFXZFR0eGRad2hxejY5VF94ck1pMnB0bXJxbldsV0tkX0VQM2g5UlZtdGlvWlMtRHo0TWlYdnpQMVBIeXlqV3V2SkFRU2NadHVycUk1WkRaRVZ3MUNlS3ZzTVExMTBDUERDdFJnOHJhX01EV0xkOGVBTFRxUC1K?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261213-asml-netherlands-pushes-back-chip-tool-curbs",
+      "time": "2026-12-13T05:30:00Z",
+      "headline": "Netherlands makes final push to block new restrictions on chipmaking tools - The Hill",
+      "impact": 6,
+      "direction": "bullish",
+      "scope": "sector",
+      "tickers": [
+        "ASML",
+        "AMAT",
+        "LRCX",
+        "KLAC"
+      ],
+      "why": "Dutch resistance against expanded US export controls preserves ASML's ability to continue shipping and servicing deep ultraviolet (DUV) lithography systems in China. If export curbs are delayed or softened, it protects high-margin recurring maintenance revenue and backlogs across European and US wafer fabrication equipment suppliers.",
+      "source": "The Hill",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcUJsZkhYcDV4MWVkWUVyS2kzM2FrSFpUaUkzS241SzdsYTJpbG5XRGpMUEVSQmhJY0dRMVFENVB4ZENXMUlFMkpraTloU1BxRUFFYXpPbTZ4YTl1dkFlODJnYnhycmN5djJ1enBLMEZrMFRvVE9XSzhPMGZ2LUQ3ZXBR?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261212-amd-fei-fei-li-world-labs-deal",
       "time": "2026-12-12T00:00:00Z",
@@ -760,72 +813,6 @@
       "why": "Taiwan sits at the assembly chokepoint for AI servers, so its participation gives US enforcement visibility into box-level shipments that Washington alone could not police. Tighter origin-to-destination tracking raises compliance friction and lead times for ODM output, and curtails a grey channel that had been quietly supporting order books. The read-through is a modest cut to shippable units across the server and networking chain, not just at Nvidia.",
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSlRheEJUN2xUYVVyNEpBTG5Jdjc3d3RKdjRQVnVROFJkRU1iU2FMTW5hWlY3WnlsWVlkNElKRGZfNmtEWmZKV2pHSnRrVEw1enptM0hZRjN1a1VxcXBaWnRsUzNtV1NLN0tSQlpINmg4UEJ6NGNOWmx0TUhfdkhfNkxGVjkwMTVzdGFOeTZnNEJCNExya3lsY0VwZWhWUQ?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-semis-lutnick-hearing-tighter-controls-risk",
-      "time": "2026-12-08T02:35:00Z",
-      "headline": "Lawmakers prepare to press Lutnick on Nvidia export enforcement while weighing statutory tightening of chip controls",
-      "impact": 6,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "MU",
-        "TSM",
-        "ASML",
-        "LRCX",
-        "KLAC",
-        "AMAT"
-      ],
-      "why": "The live question is whether licensing discretion moves out of Commerce and into legislation, which would make the current case-by-case approvals that still allow some advanced accelerator shipments much harder to obtain or reverse. A codified regime removes the optionality investors have been assigning to an eventual China re-opening, so the addressable market shrinks in the models rather than merely being delayed. Equipment names are exposed through the same channel because tighter end-use rules cascade to tool servicing and fab customers abroad.",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM2FsZDAtTlBmOGtLQjJLUXJ4ZllqQzlSNTJkY3R1eDdySWNfZjMzU0FfWmg5Y21LSi1ZQkRXNFV5NXNhaHhPSzY2RFJRZ0JMX3lmUEhCdDlZMlVEUXcxZUt4Tm1kOGJqWDh6TnFPX19rTnhzTFRBVG9BSEZGaUdLa0E0Tm55TUIxNzU0UWJvWEpSRUpSZjRUSlNuUkl4cnVYeUJUZURkOGMtLWdXWkZzWFhQTGROTDh5WmZCbVgwMDRnZ1ZiQlRleHR4alRLVHVfR25RRFNPTGVRTzc3NnNQN2N1c0lxdw?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-nvda-mellanox-secret-china-deal-shareholder-suit",
-      "time": "2026-12-07T21:13:00Z",
-      "headline": "Nvidia hit by disclosure of undisclosed 2020 Mellanox-related commitments to Chinese regulators and shareholder suit over Huang's CEO reinstatement",
-      "impact": 8,
-      "direction": "bearish",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "AVGO",
-        "MRVL",
-        "ANET",
-        "AMD",
-        "TSM",
-        "SMCI"
-      ],
-      "why": "An undisclosed arrangement with Chinese antitrust regulators tied to the Mellanox deal hands the House Select Committee a concrete hook for subpoenas and potential licensing penalties, and a derivative suit over the board reinstating Huang institutionalizes the governance discount rather than letting it fade. Neither changes near-term shipment volumes, but both raise the probability of forced disclosure, remediation costs and restrictions on the China/networking franchise, which is exactly the part of the multiple investors had been paying a premium for. Read-through is negative for merchant networking and AI-supply names whose order books are indexed to Nvidia platform credibility; sources differ on Monday's decline (over 5% vs roughly 6.5%).",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVDd4SnJ0aTNMam5NVzlWMGlBM19vZFV5Ql80TnBnLUV6QW1vMUw5VkpzLUZxUnRuUUtFTnExNVVPTnpYbFVIUF9hTmlUeFlBRTg0ZDc1OEFPRGdlVXBUM2xGUERFLURWSkpFb1o3ZW5YNV8wSlVOUUZnaGthaXZIUHg0M1dkMHlIX1p1UzZDanE4WUtHRkxQa0g4WDlXRWtXT1pNcnhNNnZ5UGxmM1puT0xhTHM2OFZfR2dwbm1R?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-mu-analyst-reiteration-into-dec17-print",
-      "time": "2026-12-07T18:30:00Z",
-      "headline": "Micron slips into its Dec. 17 fiscal Q1 report as a top-rated analyst argues memory pricing holds despite oversupply fears",
-      "impact": 5,
-      "direction": "uncertain",
-      "scope": "company",
-      "tickers": [
-        "MU",
-        "NVDA",
-        "AVGO",
-        "SMCI",
-        "LRCX",
-        "KLAC",
-        "AMAT",
-        "TSM"
-      ],
-      "why": "Micron already guided fiscal Q1 revenue to $61.5bn plus or minus $1.5bn, so the stock no longer trades on the print itself but on whether management extends HBM and DRAM pricing visibility into the back half \u2014 the variable that decides if this is a cycle peak or a longer plateau. A confident guide validates the memory-supercycle earnings base now embedded in equipment and AI-server estimates; a cautious one marks the top for the whole chain. The share weakness into the event shows positioning is already hedging the second outcome.",
-      "source": "TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVXpSZ2d4UXR4dWQ4em13Zl9fTG8tODBmSURkOW9NMldjd1ZmZGc3X0QxTTJrNjVtSEh3bklybGVZdkF0V0tzSS1Pc2FxQmNERVJtLU5FemZiQ1drcHZrYVMyR2k3SG13aVI2aFlQbWFpNTVuVS03dVBKbE1lNm9qYnItaDJHODJ6eGtsV0pSWlRkbm9leUtXVXdVNmNnLUVZZUdPY014S1l6aU45a1VBa2doaVJ3NmZv?oc=5",
       "alerted": false
     }
   ]
