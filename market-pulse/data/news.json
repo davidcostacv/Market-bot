@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-13T22:05:38Z",
-  "session_date": "2026-12-13",
+  "generated_at": "2026-12-14T14:44:25Z",
+  "session_date": "2026-12-14",
   "items": [
+    {
+      "id": "20261214-nvda-evercore-bofa-target-cuts-neocloud",
+      "time": "2026-12-14T09:30:00Z",
+      "headline": "NVDA Stock Price Targets Cut By Evercore, BofA Amid Neocloud Funding Concerns, Rising Scrutiny",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "TSM",
+        "MU",
+        "SMCI"
+      ],
+      "why": "Dual price target reductions from Evercore and Bank of America reflect mounting pressure on second-tier 'neocloud' GPU aggregators facing tighter credit and financing conditions. Decelerating infrastructure commitments from these aggressive buyers threaten to compress Nvidia's forward multiple and trigger order adjustments across memory and server hardware suppliers.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlIyblRfaUFwU0xxYmYzVkhIRXM1ZHFPTlpQREUwZnlpU043MHpIS1pyME5IcUt2aDV4WklISHBBOWQxUnZ6NXZ0TTJCMnp1NlJyNEVqUGlOUEtjMno3bkdVMjlhalQzWldfelBuS2g4b1k4QlhSaXkwbm9iQnlPazdOTUFkcHZ2d0NOVTFJWk9lWnI3MlR3Nw?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261214-semis-us-backside-power-delivery-export-curbs",
+      "time": "2026-12-14T08:00:00Z",
+      "headline": "U.S. imposes worldwide export curbs on backside power delivery EDA tools and process node recipes \u2014 rules hit Intel's overseas fabs and TSMC A16 customers",
+      "impact": 8,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "INTC",
+        "TSM",
+        "AAPL",
+        "NVDA",
+        "AMD",
+        "QCOM"
+      ],
+      "why": "Restricting backside power delivery (BSPDN) electronic design automation tools and advanced node recipes globally limits foundries from deploying next-generation sub-2nm and A16 process tech outside cleared jurisdictions. This curbs Intel's international fab roadmap and creates supply chain bottlenecks for TSMC's lead customers planning 2027 deployments, driving up compliance and re-engineering costs across leading fabless chip designers.",
+      "source": "Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQZ19SZ1BUUURyQmYyckZDcDUzNjB0anMyRjhVbTlEZ1QxNW5PV3ZHemRsbjFzcWlVSWhpbFlxQ3E5YjJWd2F2S0t0bDJRdUx1V2ZBeThTdnQyV1VzVDU1OWxZS3JiWXdrcXB5YTdua2N0RjUxckNjSkVuZGl1c3lidllLaUJwdlk1NWNDSHZYVE4tMWdrNFN6dHpxTzhZcE1XZEs2S2lHZjlQNWNJUl91NHZDUHc5ZVc1UGZDR3E0Y3dLYlVBY2lIaTAxZDlCbHAwdFpUcmdaWGd4NlJhYWNfQzJRcGJjOWt4RFdsanFvRGRVMVlIS08zUzR0bTM4WjRsNmRKYUFWWDNxUDZzdG96T2ZMNG1heEt2MUVBdlpQWjBZMFprUTdfZFdpa3g5YzFZT1E?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261213-tech-us-quantum-computing-export-curbs",
       "time": "2026-12-13T08:15:00Z",
@@ -771,46 +811,6 @@
       "why": "If restricted China volume is genuinely re-absorbed by domestic hyperscaler and neocloud demand, the revenue hit from export curbs is a mix shift rather than a loss, and domestic pricing may even firm because supply tightens elsewhere. The offsetting risk is that US absorption depends on capex budgets already stretched by memory and power costs, so the substitution is not guaranteed one-for-one. This is the single variable that determines whether export-control headlines are an earnings event or only a sentiment event.",
       "source": "The Tech Buzz",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc1dhdDlMcDhnbF9yZG81VEVUNEs1ajE5bzNlcXBHWGU2TnZqTXRWeTYzOGsxeHV3dngzUm9JUGtZYmlVMEp4XzljUlZVWjd2V1FQZjRkcTd1OEFILWQ5U09qdFd5TEpLNnEteEM2T3drVmFIc1FMSUtOaFg3LXhOYkhrMFRlcU9vZ243OW4xdUpfeGNpb2tGU3ZONHA3ems?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-semis-asia-ai-datacenter-financing-scrutiny",
-      "time": "2026-12-08T08:00:00Z",
-      "headline": "Banks tighten diligence on Asian AI data-centre financing as US export rules widen",
-      "impact": 5,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "SMCI",
-        "TSM",
-        "AVGO",
-        "MU"
-      ],
-      "why": "A large share of non-hyperscaler GPU buying is debt-financed through regional sponsors, so lenders adding export-compliance conditions raises the cost of capital and slows loan closings for projects that were already ordered. Delayed financing translates directly into pushed-out accelerator and memory shipments in the back half of the build cycle. It is the quiet transmission channel by which policy becomes a revenue-timing problem for the supply chain.",
-      "source": "Spherical Insights",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT1hzQjdhXzl5WDJLYmFSQmhSM3huZGlnSXBCZVBrLTRuajRjUTI0eUM1SU5YNVB5Z19PekpPQ0tUcjZObE5nSnJRbmNpbGpDVG9lNjdrYXpDQmliZDE2SXF5VEViT0d2ZHRjNEpra2tPTlZfbVB2QUllTmV4cjJGSkpOYkpZX1l5MGlFYmltb0JVVS1zb2JHT0dtTDcyQjR2N2d6YnFSUWY0UkZRM3hMdWtoU0F6WUp6ZVE5RmZMc1RlX2J3cEZpMmFwUVA?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-semis-korea-memory-policy-pressure",
-      "time": "2026-12-08T07:00:00Z",
-      "headline": "US policy squeezes Korean chipmakers across tariffs, export licences and fab equipment rules",
-      "impact": 5,
-      "direction": "uncertain",
-      "scope": "sector",
-      "tickers": [
-        "MU",
-        "TSM",
-        "LRCX",
-        "KLAC",
-        "AMAT",
-        "NVDA"
-      ],
-      "why": "Samsung and SK Hynix supply most of the world's HBM, so constraints on their China fabs and equipment servicing tighten effective memory supply at exactly the moment AI server demand is absorbing it. Tighter supply is price-positive for Micron as the US-domiciled alternative, but it also raises bill-of-materials cost for accelerator makers and could cap unit builds. Equipment vendors face the offsetting risk that restricted Korean-owned China capacity means fewer tool shipments.",
-      "source": "Hankyoreh",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jLU1BbXdUUFVHVWY5VFMwQTZoZWVadmlNTmtXTWZfV2ZLa2U1aElSQzlYT1hDUmdyY3dvSDFnajdMLUNTQWhpMDZ0cjJrMkRaX1hDZ20zLU8tcjE5TnoxOWJRcDVxTmI5WExocDZzTXZGY0VMWWxVTGhoOA?oc=5",
       "alerted": false
     }
   ]
