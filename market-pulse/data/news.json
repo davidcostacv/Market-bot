@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-14T14:44:25Z",
-  "session_date": "2026-12-14",
+  "generated_at": "2026-12-15T14:18:17Z",
+  "session_date": "2026-12-15",
   "items": [
+    {
+      "id": "20261215-nvda-china-shipment-halt-export-compliant-chips",
+      "time": "2026-12-15T00:00:00Z",
+      "headline": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters",
+      "impact": 8,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "AMD",
+        "MU",
+        "AVGO"
+      ],
+      "why": "Nvidia has voluntarily suspended shipments to China of several AI processors engineered to meet current US export restrictions, including high-end workstation variants. The sudden halt threatens to cut off a key revenue stream from the Chinese market and increases regulatory compliance uncertainty across the global chip supply chain.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261215-macro-jpmorgan-jefferies-lower-sp500-targets",
+      "time": "2026-12-15T00:00:00Z",
+      "headline": "J.P.Morgan, Jefferies lower S&P 500 targets as market rally loses steam - Reuters",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "macro",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "DIA"
+      ],
+      "why": "Equity strategists at J.P. Morgan and Jefferies concurrently reduced their S&P 500 price targets, citing elevated tech valuations and broader macroeconomic risks tied to heavy AI capital expenditures. The simultaneous cuts by two primary Wall Street brokerages pressure index multiples and signal waning institutional enthusiasm for equities.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaFZWSGZtNk92bkZrQ1B2Ujk2aUxCT0d5S3VLZGJwU1MtVk5SaHFmdUFNVV9wdVpLOWNqSDNGQWhBOXk4c053WGJJYm9YZXdfWWFoMjVxdEdjVnJWa2tYNUd5dDFRMkNmSVJZSkVRRlFIdDlmMWVzVWo2bERkN1Z3MG9CQUdfbVpoc2xYR05fMUYyekdkSjZvTDhoakpnUQ?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261214-nvda-evercore-bofa-target-cuts-neocloud",
       "time": "2026-12-14T09:30:00Z",
@@ -768,49 +804,6 @@
       "why": "The gap between AMD and Nvidia in robotics is a software and simulation gap, not a silicon gap; buying digital-twin and hardware-in-the-loop tooling lets AMD attach developers to its compute before volumes exist. Tuck-ins like this do not change near-term earnings but they build the recurring-software layer that justifies a higher multiple on the accelerator franchise. It is also a modest competitive negative for Nvidia's Omniverse/Isaac moat.",
       "source": "24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNLVVNYTdVOUVGTW40UUZNU1l6Q2tIeVQtdlpGQ01HQnBMaG5ZaGI3REExb0JsVm05M1F1WVVyNVJvN1hxaEZJS2tFS1NHSTFweXd0ckhZTkl1cEZ2ZFJOUzBWd0c4RXpxN2wtRjE1dVh4a05QaDM5RWlQSXB1Zzc4eVM4S2FIb1p1cDVxa3ZTRF9JdWxnYUhxUWxfQS03RHhOb1NVcWZyd2dLNWEzbDNmUlB3NDkyY3ZXZzBmQkNINWFCZmxtWmxkZ3IwcVJ1bmFWNG5vaGxTWGJMRWpuOEpUQ0dSNnUzUTZJOE5mQjI5N0JTUHlHVmdFTGI1V3NuZw?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-macro-no-supersized-hike-december",
-      "time": "2026-12-08T12:00:00Z",
-      "headline": "Weak payrolls seen closing the door on a half-point Fed hike, leaving a quarter-point move as the base case",
-      "impact": 5,
-      "direction": "bullish",
-      "scope": "macro",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "JPM",
-        "GS"
-      ],
-      "why": "The tail risk into tomorrow's decision was a larger-than-priced hike that would have forced a rapid repricing of the front end and a further compression of long-duration equity multiples. Removing that scenario narrows the distribution of outcomes and shifts the market's attention to the 2027 dot plot, where the terminal path matters more than the single move. Rate-sensitive small caps and the high-multiple tech complex are the main beneficiaries of the narrower risk band.",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcWFra0thSTQwMWw5ZVk5bjBNM1BHRHBwclhybFBtVTVyVUJlamNZRVNIYkJObGIyd0FfZWFrTXVMQmpHVzlGQUpWTm5RSFhYQ2huci0zWHlIX2QzZnZOaFZUM29HN0NvMTMyRDBmNndLSG1jamlESkdvVS12MW9qcTlpUXhUdmpPaldhYzRjX1d0OXp0TEhkSTBsbUlXLUdtdDhpYXpLSFNqNmI0RHJxV2lBMFU1b05MR1hlbVhlSTZRMFRmLW91NzVmS1ZhLWNYRDBza09hTndBMHc0d0s5bFdUdmRFUEo0VkkxZEpiYWRkOE5EdERLUlBJci1KZ2FKNEJ4a3VkcEw?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-semis-demand-reallocation-to-us-datacenters",
-      "time": "2026-12-08T09:00:00Z",
-      "headline": "Nvidia channel partners redirect allocation toward US data centres as China restrictions bite",
-      "impact": 6,
-      "direction": "uncertain",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "SMCI",
-        "AVGO",
-        "MU",
-        "ANET",
-        "MRVL",
-        "ORCL",
-        "MSFT",
-        "AMZN",
-        "GOOGL"
-      ],
-      "why": "If restricted China volume is genuinely re-absorbed by domestic hyperscaler and neocloud demand, the revenue hit from export curbs is a mix shift rather than a loss, and domestic pricing may even firm because supply tightens elsewhere. The offsetting risk is that US absorption depends on capex budgets already stretched by memory and power costs, so the substitution is not guaranteed one-for-one. This is the single variable that determines whether export-control headlines are an earnings event or only a sentiment event.",
-      "source": "The Tech Buzz",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc1dhdDlMcDhnbF9yZG81VEVUNEs1ajE5bzNlcXBHWGU2TnZqTXRWeTYzOGsxeHV3dngzUm9JUGtZYmlVMEp4XzljUlZVWjd2V1FQZjRkcTd1OEFILWQ5U09qdFd5TEpLNnEteEM2T3drVmFIc1FMSUtOaFg3LXhOYkhrMFRlcU9vZ243OW4xdUpfeGNpb2tGU3ZONHA3ems?oc=5",
       "alerted": false
     }
   ]
