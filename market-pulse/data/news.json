@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-16T08:46:09Z",
+  "generated_at": "2026-12-16T21:19:38Z",
   "session_date": "2026-12-16",
   "items": [
+    {
+      "id": "20261216-mu-aapl-supply-deal",
+      "time": "2026-12-16T13:00:00Z",
+      "headline": "Apple Commits $8.5 Billion to Micron Memory Ahead of Q1 Earnings",
+      "impact": 8,
+      "direction": "bullish",
+      "scope": "company",
+      "tickers": [
+        "MU",
+        "AAPL",
+        "WDC"
+      ],
+      "why": "Apple has executed an expanded supply agreement valued at $8.5 billion with Micron Technology to secure high-density mobile DRAM and advanced memory components for upcoming hardware generations. The multi-year commitment de-risks Micron's memory capacity utilization and provides substantial revenue visibility ahead of its Q1 earnings, while protecting Apple against tightening global DRAM market supply.",
+      "source": "Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOckE5SWduUVZCcVRFX1RpZzBMem1uejlBU19BYTYyQUQ5XzBUeHdSWFk5b2MxRVZwdW9IdmFlam1RWWtwNzRHUnkzUzI5ZE45a1QtWmloLW14c0NBZXoyM1hPaVNwUG95N21vZ1ZJMlZManRKRmlrN2NJWWpmOEVjQ0dLd085UU45WHRZMWEzRlJJenRSN2g5dVY4NkxGVEVSc1hhMFd2c2kwLUhmWXZmY0FBQnVrMGdZRERYazVyb0duWmJ0ZGd1OXA0OXk4X3RqNHZPTlVxaGpYYWJtVUE?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261216-semis-us-china-trump-xi-chip-export-talks",
       "time": "2026-12-16T04:00:00Z",
@@ -793,21 +810,6 @@
       "why": "Criminal prosecution converts a compliance debate into enforced liability, which forces OEMs and cloud resellers to run far stricter end-customer diligence and effectively closes the Singapore/third-country channel that has been absorbing restricted accelerator volume. That removes a real, unmodeled slice of unit demand from Nvidia and its server/switch supply chain rather than just deferring it. It also hands Congress fresh evidence to argue Commerce under-enforced, raising the odds of statutory controls that compress the multiple on the whole AI hardware complex.",
       "source": "The Tech Buzz",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVndsaERCREdKVWppOWdhZ1ROTldpQk5rajJkTkFIQUppbTg1aGJDenhBenNBWlJZYnoyaWxEOXJ6WmREdDVRLVFBOFRyVWNZVkp0NHlLbHBsODl2ZFg0bGhJb2FNSEk3S3NBRTRvRmkzTU5LZWYzZm9odGpXTFE2eEFicV9faExVam5yZlFHYVJnWTBTemZyWXlzWmVBMEE?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-tsla-spacex-merger-collapse-unwind",
-      "time": "2026-12-08T14:30:00Z",
-      "headline": "Tesla slides as the SpaceX combination that drove its recent re-rating falls apart",
-      "impact": 8,
-      "direction": "bearish",
-      "scope": "company",
-      "tickers": [
-        "TSLA"
-      ],
-      "why": "The late-November advance was built on investors pricing a Musk-entity combination that would have bolted a high-growth private asset onto Tesla's valuation; with the talks dead, the stock has to be marked back against auto and robotaxi fundamentals alone, which are not improving. The unwind is mechanical rather than narrative \u2014 event-driven holders who bought the deal have no reason to stay. It also revives the governance discount around Musk's attention being split across separate vehicles.",
-      "source": "ChartMill",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcFdhZ3BuWjctNFNncFRVWDUzcVBYbEFYM0Z6T19WQUc5NVRVd3BjZkh2N25HaW9fUE51MElDa0w1SjhmQWx6MnJFbEJ0M2tnX0JDdGtjdExhMk1ETXpHUzdZMTJDR0hmVnU1c2twSEVJNVpFalZYLXl4SGJqNXphUTRyc2I4am5OSENkTTBBaXIyclZIZzlaZjFQZUVpem8zT2NtU2x5bGJybGF0Nl9qV0xKdGoteGJFZG5RUW1qV2JkN1RYVWRFdTdvc3ktZEM1?oc=5",
       "alerted": false
     }
   ]
