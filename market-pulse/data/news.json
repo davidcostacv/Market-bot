@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-15T14:18:17Z",
-  "session_date": "2026-12-15",
+  "generated_at": "2026-12-16T08:46:09Z",
+  "session_date": "2026-12-16",
   "items": [
+    {
+      "id": "20261216-semis-us-china-trump-xi-chip-export-talks",
+      "time": "2026-12-16T04:00:00Z",
+      "headline": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says - CNBC",
+      "impact": 8,
+      "direction": "bullish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "INTC",
+        "QCOM",
+        "TSM",
+        "AVGO"
+      ],
+      "why": "Reports indicating a U.S. willingness to expand semiconductor exports to China signal potential diplomatic flexibility surrounding current trade restrictions. If translated into policy, expanded export allowances would reopen high-margin revenue channels in China for American chip designers and manufacturing partners. This improves the multi-quarter addressable market outlook for top semiconductor firms facing tight geopolitical sales caps.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TNmpfYXR4d0hFeHdPS2lXSVZxM2FlcDE0WmRrUGRfRWJwVXcwVDZrdEJNbnFwY0N2dVF3TThzRFBPaTlTdUFXVXF5OERjQ21NblhId3BEV2JsdFF4UTVmUy1pQ2RhSF9aczFqX2U4aUPSAXZBVV95cUxNNFNlSk5MVzVlTkFyT2c0dVRLQkVLbE83ZnJxLWc1RnRQbmZaLTY0ZFBvb3NYNGMweDloOWZJQnV0dFhIcnpqeUtwSl84LTlWZEpIUHp2MzBLc0JXSGtHTFFsWXpTWTBkeGRSd1RiY0pOQndPeWxR?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261215-nvda-china-shipment-halt-export-compliant-chips",
       "time": "2026-12-15T00:00:00Z",
@@ -788,22 +808,6 @@
       "why": "The late-November advance was built on investors pricing a Musk-entity combination that would have bolted a high-growth private asset onto Tesla's valuation; with the talks dead, the stock has to be marked back against auto and robotaxi fundamentals alone, which are not improving. The unwind is mechanical rather than narrative \u2014 event-driven holders who bought the deal have no reason to stay. It also revives the governance discount around Musk's attention being split across separate vehicles.",
       "source": "ChartMill",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcFdhZ3BuWjctNFNncFRVWDUzcVBYbEFYM0Z6T19WQUc5NVRVd3BjZkh2N25HaW9fUE51MElDa0w1SjhmQWx6MnJFbEJ0M2tnX0JDdGtjdExhMk1ETXpHUzdZMTJDR0hmVnU1c2twSEVJNVpFalZYLXl4SGJqNXphUTRyc2I4am5OSENkTTBBaXIyclZIZzlaZjFQZUVpem8zT2NtU2x5bGJybGF0Nl9qV0xKdGoteGJFZG5RUW1qV2JkN1RYVWRFdTdvc3ktZEM1?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-amd-robotec-ai-acquisition",
-      "time": "2026-12-08T13:00:00Z",
-      "headline": "AMD acquires robotics and autonomous-vehicle simulation firm Robotec.ai in its second physical-AI deal",
-      "impact": 5,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "AMD",
-        "NVDA"
-      ],
-      "why": "The gap between AMD and Nvidia in robotics is a software and simulation gap, not a silicon gap; buying digital-twin and hardware-in-the-loop tooling lets AMD attach developers to its compute before volumes exist. Tuck-ins like this do not change near-term earnings but they build the recurring-software layer that justifies a higher multiple on the accelerator franchise. It is also a modest competitive negative for Nvidia's Omniverse/Isaac moat.",
-      "source": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNLVVNYTdVOUVGTW40UUZNU1l6Q2tIeVQtdlpGQ01HQnBMaG5ZaGI3REExb0JsVm05M1F1WVVyNVJvN1hxaEZJS2tFS1NHSTFweXd0ckhZTkl1cEZ2ZFJOUzBWd0c4RXpxN2wtRjE1dVh4a05QaDM5RWlQSXB1Zzc4eVM4S2FIb1p1cDVxa3ZTRF9JdWxnYUhxUWxfQS03RHhOb1NVcWZyd2dLNWEzbDNmUlB3NDkyY3ZXZzBmQkNINWFCZmxtWmxkZ3IwcVJ1bmFWNG5vaGxTWGJMRWpuOEpUQ0dSNnUzUTZJOE5mQjI5N0JTUHlHVmdFTGI1V3NuZw?oc=5",
       "alerted": false
     }
   ]
