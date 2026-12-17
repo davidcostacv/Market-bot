@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-17T13:38:56Z",
+  "generated_at": "2026-12-17T22:23:08Z",
   "session_date": "2026-12-17",
   "items": [
+    {
+      "id": "20261217-mu-q1-earnings-record-revenue-guidance",
+      "time": "2026-12-17T21:00:00Z",
+      "headline": "Micron Tops Q1 Earnings as Revenue Quadruples, But Shares Slip on High Expectations",
+      "impact": 8,
+      "direction": "uncertain",
+      "scope": "company",
+      "tickers": [
+        "MU",
+        "NVDA",
+        "AMD",
+        "TSM",
+        "AVGO",
+        "QQQ"
+      ],
+      "why": "Micron delivered strong fiscal Q1 results with revenue quadrupling year-over-year and EPS topping expectations by $1.49 due to robust High Bandwidth Memory (HBM) demand. However, the stock experienced volatility as forward guidance struggled to exceed exceptionally elevated market expectations following a sharp multi-week rally.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2UzVxZ2I0Znk5ZHVyR1ZMV3hHX1d4d3NWaWRLUVhZbEs2bVFhT0pFT1poMmJsenFwaUtHSjZCS0h1eDB2OXNITlZzZGpyQ2hTZUtEOFhLZzFaWnNneGdYTm92ZUJqUzBrVmhBejdzekpfcE54V0RNaUdB0gF_QVVfeXFMTTZzaG1qNlItenNsbjd6ZVBaU1dGRFBaNjViXzJwRlcyVTBjVjJRaUwtMkJzOXhYWVpyMERDaTdUa3Z3ajJMUkRoZG9pcURnTnE5X3hjMGZmRm5OMkpqSnJhSXFSR3I4Y0RLN2g4dzY0Q1ZCekExSmtlYjhjaDRvSQ?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261217-nvda-cloud-model-reignites-broad-tech-rally",
+      "time": "2026-12-17T20:30:00Z",
+      "headline": "Nvidia Jumps Nearly 12% on Cloud Business Model Shift, Powering $900 Billion Semiconductor Surge",
+      "impact": 9,
+      "direction": "bullish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "TSM",
+        "MU",
+        "SMCI",
+        "QQQ",
+        "SPY"
+      ],
+      "why": "Nvidia surged nearly 12% after updates regarding its cloud business strategy reignited buyer enthusiasm for AI hardware infrastructure. The move catalyzed a massive $900 billion single-day market value addition across the semiconductor complex and drove a broad technology sector breakout.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261217-semis-us-chip-export-policy-unchanged",
       "time": "2026-12-17T11:15:00Z",
@@ -760,46 +802,6 @@
       "why": "Broadcom's custom-accelerator backlog is the cleanest disclosed proxy for hyperscaler ASIC commitments, so the forward AI guide directly resets how much of 2027 capex the market assigns to merchant GPUs versus in-house silicon \u2014 an upside guide pressures Nvidia's share assumptions while validating aggregate capex, and a soft guide hits the whole complex's volume math. Networking commentary feeds straight into Arista and Marvell estimates, and wafer and HBM content assumptions flow to TSMC and Micron. The print comes into a tape where AI names have been sold for several sessions, so positioning amplifies either outcome.",
       "source": "Benzinga",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHhOX19yV2pHLUZ0eTVucnFqUmthb0tCa2s3ejRuajJ0QUx5WGpESUFkVVVJdm4zQkJOa0NCaEx2ZUQ1djVrcGZlamVOT1c5Ui1PN0tKNVdhZjZiX0dvakRka25jM25sYXRmVjZEOVVON25SQ3RiRm9URkxSc1lnSk96TkJONWNUS09ieG1CSFgyNU1yc1UxdEpuOTJhdzJ3TlFldW0tem4?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261209-asml-equipment-perimeter-match-act-timing",
-      "time": "2026-12-09T08:00:00Z",
-      "headline": "Chip-equipment export perimeter widens as allied-alignment provisions advance; implementation timing disputed",
-      "impact": 6,
-      "direction": "uncertain",
-      "scope": "sector",
-      "tickers": [
-        "ASML",
-        "AMAT",
-        "LRCX",
-        "KLAC",
-        "TSM",
-        "INTC"
-      ],
-      "why": "Extending US curbs to allied toolmakers' immersion DUV class equipment would strip out China service and systems revenue that still funds a meaningful share of litho and WFE backlog, and Chinese customers pre-ordering ahead of any deadline creates a pull-forward that flatters current bookings and starves the following year. Reports conflict on timing \u2014 some indicate the implementing statute slips into 2027 while the legislative text is moving now \u2014 so the stocks are trading the ambiguity rather than a settled rule. The offset is that restricted Chinese capacity reduces future low-end supply competition for Western fabs.",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0RMVW85T25TT2htTER5VG4zN0ZHb2hscFFOaVdfYVk5dWlWMGREYm1DTUZQMUFWdEd6N0lzZnVUVFZFbnd6VndOUEFyVks0ZWVyeng4MGVQR1lEVHVCSlFjZTFHZmlWV3hzZVQ3R3puRUpOcXYzaHNfempzNFpzU2tzNjQ4TlR1UFk0RnJZX3hKUQ?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261209-tsm-ndaa-foreign-owned-fab-exemption",
-      "time": "2026-12-09T02:00:00Z",
-      "headline": "Defense bill carves out foreign-owned fabs in China from the new export restrictions",
-      "impact": 6,
-      "direction": "bullish",
-      "scope": "sector",
-      "tickers": [
-        "TSM",
-        "MU",
-        "INTC",
-        "AMAT",
-        "LRCX",
-        "KLAC"
-      ],
-      "why": "The carve-out preserves tool and component flow to Taiwanese and Korean-owned plants operating inside China, which removes a tail risk that had been discounted into foundry and memory estimates \u2014 those lines would otherwise have faced forced write-downs or idle capacity. For Micron and the US equipment vendors it also means the installed-base service revenue tied to those fabs stays intact. Relative positioning improves for TSMC versus US-domiciled chip designers, who absorb the restrictive side of the same bill.",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2JudUUxeEZZMTkzRnN6Y3JyMGhTMHctRnNLcWlEN0RIdnM5WXpvYkhYLUo0Q054VUd6a0J1MS0tQldHTFBUODBuSjJJNnVNTW5TTHF4SWl1TTZGam5QTEpEaFQ1TFlJTUExT2JOb090cEZ2UGFWQmdnRnVZcDBfMDU1NFJTRU5LWWtUQV9XYkcxWTdMNFpxdl9LV23SAZwBQVVfeXFMTldibnVFMXhGWTE5M0ZzemNycjBoUzB3LUZzS3FpRDdESHZzOVl6b2JIWC1KNENOeFVHemtCdTEtLUJXR0xQVDgwbkoySTZ1TU1uU0xxeElpdU02RmpuUExKRGhUNUxZSU1BMU9iTm9PdHBGdlBhVkJnZ0Z1WXAwXzA1NTRSU0VOS1lrVEFfV2JHMVk3TDRacXZfS1dt?oc=5",
       "alerted": false
     }
   ]
