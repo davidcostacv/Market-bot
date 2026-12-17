@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-16T21:19:38Z",
-  "session_date": "2026-12-16",
+  "generated_at": "2026-12-17T06:24:42Z",
+  "session_date": "2026-12-17",
   "items": [
+    {
+      "id": "20261217-semis-us-chip-export-policy-unchanged",
+      "time": "2026-12-17T11:15:00Z",
+      "headline": "US Policy on Chip Exports, Taiwan Unchanged, Official Says",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "TSM",
+        "AVGO",
+        "ASML"
+      ],
+      "why": "Senior U.S. administration officials clarified that national security restrictions on advanced semiconductor exports to China remain fully in place, pushing back against reports of potential export control rollbacks following high-level bilateral talks. The clarification removes near-term expectations of unlocked Chinese hardware demand for major chipmakers.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRDdsc1NTNS0wOF83WTNZQlpteDNLQldWdWFtZ2thclR0THhRbFZ6VWowaTdXTGpfckctRkU1eHpOcDhQbmdkNVBoUUtMOThuOWI3dk5oaEhuc1M4NmhZckJKdEdrZzhsWWc0aHluQzFITDlaTTNwM0dlT1ZzMm9MWU4wRGVNSW5yUlZiT0tuZFVkcWlnTEsyOUFiNkF2c3ltTzZwMC1lVnFsM00?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261217-orcl-13bn-customer-contract-refund-export-rules",
+      "time": "2026-12-17T10:30:00Z",
+      "headline": "Oracle to refund $13.3 billion after new U.S. AI-chip export rules kill customer contracts",
+      "impact": 8,
+      "direction": "bearish",
+      "scope": "company",
+      "tickers": [
+        "ORCL",
+        "NVDA",
+        "AMD"
+      ],
+      "why": "Oracle is forced to refund $13.3 billion to international cloud customers after newly tightened U.S. export restrictions rendered those AI-compute contracts illegal to fulfill. The cash outflow directly reduces Oracle's remaining performance obligations (RPO) and highlights immediate revenue collateral damage for AI hyperscalers and GPU suppliers.",
+      "source": "CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbmYtaTVzbWVUd3JHbUZSaWo5YkptSHZqVDhXcWZZSm9aVlVMV3pyS29GN3FId0Y1UGd3VGY5WEZlLVg1LTRxRElCX3ZoaU0zTHl3RHY2VHlKZXk3YlppNklmU3VsTzVVSnlaNW83QktwTWU0QVhoNVhURTV6TWxjS1Z4QzhQTTRYLVVacm1EYkd0bm1Hclk4RG1rcDJZTnhIM3c?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261216-mu-aapl-supply-deal",
       "time": "2026-12-16T13:00:00Z",
@@ -764,52 +800,6 @@
       "why": "The carve-out preserves tool and component flow to Taiwanese and Korean-owned plants operating inside China, which removes a tail risk that had been discounted into foundry and memory estimates \u2014 those lines would otherwise have faced forced write-downs or idle capacity. For Micron and the US equipment vendors it also means the installed-base service revenue tied to those fabs stays intact. Relative positioning improves for TSMC versus US-domiciled chip designers, who absorb the restrictive side of the same bill.",
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2JudUUxeEZZMTkzRnN6Y3JyMGhTMHctRnNLcWlEN0RIdnM5WXpvYkhYLUo0Q054VUd6a0J1MS0tQldHTFBUODBuSjJJNnVNTW5TTHF4SWl1TTZGam5QTEpEaFQ1TFlJTUExT2JOb090cEZ2UGFWQmdnRnVZcDBfMDU1NFJTRU5LWWtUQV9XYkcxWTdMNFpxdl9LV23SAZwBQVVfeXFMTldibnVFMXhGWTE5M0ZzemNycjBoUzB3LUZzS3FpRDdESHZzOVl6b2JIWC1KNENOeFVHemtCdTEtLUJXR0xQVDgwbkoySTZ1TU1uU0xxeElpdU02RmpuUExKRGhUNUxZSU1BMU9iTm9PdHBGdlBhVkJnZ0Z1WXAwXzA1NTRSU0VOS1lrVEFfV2JHMVk3TDRacXZfS1dt?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261209-semis-ndaa-text-released-china-chip-curbs",
-      "time": "2026-12-08T23:10:00Z",
-      "headline": "House releases 4,000-page FY2027 NDAA text codifying tighter China AI-chip access rules; floor consideration set",
-      "impact": 8,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "INTC",
-        "AVGO",
-        "MRVL",
-        "QCOM",
-        "MU",
-        "TSM",
-        "ASML",
-        "AMAT",
-        "LRCX",
-        "KLAC"
-      ],
-      "why": "Moving curbs from BIS discretion into statute removes the licence-by-licence flexibility that has let Nvidia and AMD keep partial China revenue alive; once written into law, a future administration cannot trade relief away in a negotiation, so the China line in accelerator models goes to a structurally lower run-rate rather than a cyclical trough. Equipment names are exposed through the companion provisions that pull allied toolmakers into the same perimeter, while domestic-substitution acceleration in China permanently shrinks the serviceable market for US logic and memory. The earnings hit is modest near-term but the multiple takes the damage because it caps the terminal TAM investors have been underwriting.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261208-nvda-doj-megaspeed-criminal-indictment",
-      "time": "2026-12-08T16:00:00Z",
-      "headline": "DOJ unseals first criminal indictment over diversion of Nvidia-powered servers to China via Megaspeed",
-      "impact": 7,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "SMCI",
-        "AVGO",
-        "TSM",
-        "AMD",
-        "MRVL"
-      ],
-      "why": "Criminal prosecution converts a compliance debate into enforced liability, which forces OEMs and cloud resellers to run far stricter end-customer diligence and effectively closes the Singapore/third-country channel that has been absorbing restricted accelerator volume. That removes a real, unmodeled slice of unit demand from Nvidia and its server/switch supply chain rather than just deferring it. It also hands Congress fresh evidence to argue Commerce under-enforced, raising the odds of statutory controls that compress the multiple on the whole AI hardware complex.",
-      "source": "The Tech Buzz",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVndsaERCREdKVWppOWdhZ1ROTldpQk5rajJkTkFIQUppbTg1aGJDenhBenNBWlJZYnoyaWxEOXJ6WmREdDVRLVFBOFRyVWNZVkp0NHlLbHBsODl2ZFg0bGhJb2FNSEk3S3NBRTRvRmkzTU5LZWYzZm9odGpXTFE2eEFicV9faExVam5yZlFHYVJnWTBTemZyWXlzWmVBMEE?oc=5",
       "alerted": false
     }
   ]
