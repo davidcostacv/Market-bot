@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-18T05:46:13Z",
+  "generated_at": "2026-12-18T13:12:32Z",
   "session_date": "2026-12-18",
   "items": [
+    {
+      "id": "20261218-macro-boj-rate-hike",
+      "time": "2026-12-18T06:00:00Z",
+      "headline": "Bank of Japan Lifts Interest Rates as Global Central Banks Diverge",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "macro",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "IWM"
+      ],
+      "why": "The Bank of Japan raised its benchmark interest rate, continuing its policy normalization path. Higher Japanese yields incentivize domestic capital retention and raise borrowing costs for cross-border yen carry trades, tightening global liquidity conditions for equity markets.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY3E0U0c4cVEtRWxfWXphc09IZk9KUDJvcDY4bFYtczRRNDdIM0YyOTM5aTkxYkJmUXFiTjNZWTdpUV9ZT1RXaTVSeWFpNllDODBqT2g2MWtKN1hMV0pvRTRkeVVZMndBSjVrN0x3VnpZekl3WlNVbUhIbkZrNmlmTW41WFdUSUppT1dMUjRrcDNtU24yM1BuS2Z0ODE?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261217-mu-q1-earnings-record-revenue-guidance",
       "time": "2026-12-17T21:00:00Z",
@@ -779,29 +796,6 @@
       "why": "A higher terminal path raises the discount rate applied to long-duration tech cash flows and compresses the multiple investors will pay for 2027 AI earnings, independent of whether those earnings land. Small caps and leveraged balance sheets feel it through refinancing cost, while banks see a mixed effect from a steeper curve against weaker credit. The late-session recovery shows positioning, not conviction, so the repricing is unresolved until the inflation data confirms or refutes the dots.",
       "source": "Investor's Business Daily",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZnBsby10Vm5jaUFDOTFsX2NGN3NOaDBpMHJCeDBaMlY2eURXWS1aS3NyUmxMbDBUTXY2QkR4a09ocGZ1N2JYT0VYNnN4dHB0dmVBcWRlY29jTFQxWVVqVGhoSVhUc0NXeERjb2FYYjFkX0Jkb1VDWW9VcWV6cnhock1BTDlpUVRvSE93YllqeHFnTlZYd2piSERnd3h0ck1TdS1OZ00tU3Y?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261209-avgo-q4-print-fy27-ai-guide-today",
-      "time": "2026-12-09T13:00:00Z",
-      "headline": "Broadcom reports fiscal Q4 after today's close with the forward AI revenue guide as the swing factor",
-      "impact": 7,
-      "direction": "uncertain",
-      "scope": "sector",
-      "tickers": [
-        "AVGO",
-        "NVDA",
-        "MRVL",
-        "TSM",
-        "MU",
-        "ANET",
-        "AMD",
-        "GOOGL",
-        "META"
-      ],
-      "why": "Broadcom's custom-accelerator backlog is the cleanest disclosed proxy for hyperscaler ASIC commitments, so the forward AI guide directly resets how much of 2027 capex the market assigns to merchant GPUs versus in-house silicon \u2014 an upside guide pressures Nvidia's share assumptions while validating aggregate capex, and a soft guide hits the whole complex's volume math. Networking commentary feeds straight into Arista and Marvell estimates, and wafer and HBM content assumptions flow to TSMC and Micron. The print comes into a tape where AI names have been sold for several sessions, so positioning amplifies either outcome.",
-      "source": "Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHhOX19yV2pHLUZ0eTVucnFqUmthb0tCa2s3ejRuajJ0QUx5WGpESUFkVVVJdm4zQkJOa0NCaEx2ZUQ1djVrcGZlamVOT1c5Ui1PN0tKNVdhZjZiX0dvakRka25jM25sYXRmVjZEOVVON25SQ3RiRm9URkxSc1lnSk96TkJONWNUS09ieG1CSFgyNU1yc1UxdEpuOTJhdzJ3TlFldW0tem4?oc=5",
       "alerted": false
     }
   ]
