@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-19T12:39:33Z",
+  "generated_at": "2026-12-19T21:36:04Z",
   "session_date": "2026-12-19",
   "items": [
+    {
+      "id": "20261219-mu-chinese-hyperscalers-cut-memory-commitments",
+      "time": "2026-12-19T08:30:00Z",
+      "headline": "Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments \u2014 3D NAND and DRAM demand sinks due to tight US chip export restrictions",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "MU",
+        "WDC",
+        "NVDA",
+        "AMD",
+        "TSM",
+        "LRCX",
+        "AMAT"
+      ],
+      "why": "Strict US export controls restricting advanced accelerator shipments leave Chinese hyperscalers unable to deploy planned AI server clusters, creating severe downstream oversupply and reducing demand for paired DRAM and high-density 3D NAND. Attempts by Chinese cloud buyers to renegotiate or cut long-term volume purchase agreements threaten memory contract pricing, multi-quarter revenue visibility, and gross margins across leading memory producers and tool providers.",
+      "source": "Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPNi1icXFBMXNhRU9yTm90bzZRdzg5UDJCOV9PNjRtakhQYVVETzc4b0hyWGIySkxIV05zMURYOF9sRUdhSmJkSkN3TWdLYWl5Qno5N0swM3RVdnl4LWI1OVB3MDN4dVJYX2N4OThXZjV2bFgwaEJlNG9kYjFJVkFnS3lUMkc3ZWF4QlhWOFV4X1cwRVkyc2diNjcta1NkcDJUdWV1YXI5X2dCbFJiZGJVMUhMMTlucHBTVTlFNVlJQXU0bjRTaTQ4aXNyN1MtalhsRV9DOEVTTXJGTXFjeHY4aEg4dzBaV2EyRmtPN1F5OEVUMnVqNlNHbWtseVd2eU55X0tjRmVzOHJTY1Yza25uT25ldUxtTm1wNUU4ZVNHa3dYdU91SXpYQWdn?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261219-semis-lutnick-senate-testimony-chip-export-controls",
       "time": "2026-12-19T00:00:00Z",
@@ -764,31 +785,6 @@
       "why": "The quarterly filing is where contingent legal liabilities, customer concentration and receivables tied to AI-datacenter financing get itemized, and with a criminal matter and congressional scrutiny outstanding the risk-factor language carries more valuation weight than the income statement. Any expanded disclosure on China licensing or related-party financing forces investors to apply a governance discount to the multiple. Conversely, an unchanged risk section removes a tail worry that has been suppressing the stock.",
       "source": "Investor's Business Daily",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261210-avgo-q4-beat-ai-guide-delivered",
-      "time": "2026-12-09T21:30:00Z",
-      "headline": "Broadcom beats Q4 estimates and guides higher as AI semiconductor revenue grows 245%",
-      "impact": 9,
-      "direction": "bullish",
-      "scope": "sector",
-      "tickers": [
-        "AVGO",
-        "NVDA",
-        "TSM",
-        "MRVL",
-        "ANET",
-        "MU",
-        "AMD",
-        "SMCI",
-        "AMAT",
-        "LRCX",
-        "KLAC"
-      ],
-      "why": "The custom-ASIC order book is the cleanest read on hyperscaler capex actually converting into silicon shipments, and a triple-digit AI growth rate plus an above-consensus guide removes the 'digestion' argument that had been compressing the whole AI complex's multiple into this print. It also validates merchant-versus-custom coexistence rather than share loss, so the read-through lifts foundry, memory, networking and equipment earnings paths, not just AVGO's. Guidance raises forward EPS assumptions for multiple quarters rather than clearing a single quarter.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3UnN2VTZLeXRBVkY1MG5lRkRxUndVcEhsNjF0cU4xU25zaXBvTnVzQ0VCcFNieGQ5NmtGM1NscXR6OWNxQ3g1N05EUXlhYjJVZjFpY2I0UDFzWmdRV1FDQTBfeTdGOS0xcUhxRUxjWlVVaUtyR1lWTHVSQ1hPeE3SAYQBQVVfeXFMTTVncmRXZ3lFNDdBQndEb1llNEJMaXVwMmpaem9TU2VlZjlnc2ZaNVRQQ1pvaU1SZEdhbnN5NzRjRGoyWFdCcHpRcEdqZnpzYzU5dS0yZE1mLUZHZjJkN2luOU5qUDltR08yMVVyU3BWc25JX2Q3SFpuWXlSS25DYWlfdmNx?oc=5",
       "alerted": false
     }
   ]
