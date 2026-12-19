@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-18T22:18:37Z",
-  "session_date": "2026-12-18",
+  "generated_at": "2026-12-19T05:37:23Z",
+  "session_date": "2026-12-19",
   "items": [
+    {
+      "id": "20261219-semis-lutnick-senate-testimony-chip-export-controls",
+      "time": "2026-12-19T00:00:00Z",
+      "headline": "Commerce Secretary Lutnick Defends AI Chip Export Controls in Senate Hearing Amid Nvidia Oversight Scrutiny",
+      "impact": 7,
+      "direction": "uncertain",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "TSM",
+        "AVGO",
+        "MU",
+        "SMCI"
+      ],
+      "why": "Commerce Secretary Howard Lutnick defended the enforcement of semiconductor export restrictions during a Senate Banking Committee hearing, facing questions over delays in blacklisting proxy intermediaries like Singapore-based Megaspeed used to funnel restricted AI chips into China. Concurrently, U.S. officials affirmed that high-performance chip export controls remain fully intact, countering rumors of policy easing following recent bilateral executive meetings. Sustained legislative pressure and tight enforcement tighten addressable market limits for U.S. chipmakers in China while raising regulatory compliance costs.",
+      "source": "Nextgov/FCW",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnJrQVFfRG4tZGtueEQ4LV9mTVNaYzI4MkpoMkFkVXZwaEh6ZjhGX3psdHBseWRKX2ctZERoN1NvOFl1OFRfZXIwZmZpVFI1N1A0REJFX25kdlZVTFJQclRVM3pNVVdCQTVCTjZVVjAzWU5XREdZR1hENFZTWlNsVy10VmI3TUYwRF9EWUxySG1HMS1laktoa25lOEU4TnNhcTZhb2FEN281OV9vMER2QXdKemdfMlJBeE0yWGJFRkpnbmJEZmNJ?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261218-macro-boj-rate-hike",
       "time": "2026-12-18T06:00:00Z",
@@ -769,33 +789,6 @@
       "why": "The custom-ASIC order book is the cleanest read on hyperscaler capex actually converting into silicon shipments, and a triple-digit AI growth rate plus an above-consensus guide removes the 'digestion' argument that had been compressing the whole AI complex's multiple into this print. It also validates merchant-versus-custom coexistence rather than share loss, so the read-through lifts foundry, memory, networking and equipment earnings paths, not just AVGO's. Guidance raises forward EPS assumptions for multiple quarters rather than clearing a single quarter.",
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3UnN2VTZLeXRBVkY1MG5lRkRxUndVcEhsNjF0cU4xU25zaXBvTnVzQ0VCcFNieGQ5NmtGM1NscXR6OWNxQ3g1N05EUXlhYjJVZjFpY2I0UDFzWmdRV1FDQTBfeTdGOS0xcUhxRUxjWlVVaUtyR1lWTHVSQ1hPeE3SAYQBQVVfeXFMTTVncmRXZ3lFNDdBQndEb1llNEJMaXVwMmpaem9TU2VlZjlnc2ZaNVRQQ1pvaU1SZEdhbnN5NzRjRGoyWFdCcHpRcEdqZnpzYzU5dS0yZE1mLUZHZjJkN2luOU5qUDltR08yMVVyU3BWc25JX2Q3SFpuWXlSS25DYWlfdmNx?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261210-macro-fomc-hawkish-hike-equity-repricing",
-      "time": "2026-12-09T19:00:00Z",
-      "headline": "Fed delivers a hawkish hike and signals further tightening into 2027; equities recover an intraday slide",
-      "impact": 8,
-      "direction": "uncertain",
-      "scope": "macro",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "NVDA",
-        "MSFT",
-        "AAPL",
-        "AMZN",
-        "GOOGL",
-        "META",
-        "TSLA",
-        "JPM",
-        "GS",
-        "PLTR"
-      ],
-      "why": "A higher terminal path raises the discount rate applied to long-duration tech cash flows and compresses the multiple investors will pay for 2027 AI earnings, independent of whether those earnings land. Small caps and leveraged balance sheets feel it through refinancing cost, while banks see a mixed effect from a steeper curve against weaker credit. The late-session recovery shows positioning, not conviction, so the repricing is unresolved until the inflation data confirms or refutes the dots.",
-      "source": "Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZnBsby10Vm5jaUFDOTFsX2NGN3NOaDBpMHJCeDBaMlY2eURXWS1aS3NyUmxMbDBUTXY2QkR4a09ocGZ1N2JYT0VYNnN4dHB0dmVBcWRlY29jTFQxWVVqVGhoSVhUc0NXeERjb2FYYjFkX0Jkb1VDWW9VcWV6cnhock1BTDlpUVRvSE93YllqeHFnTlZYd2piSERnd3h0ck1TdS1OZ00tU3Y?oc=5",
       "alerted": false
     }
   ]
