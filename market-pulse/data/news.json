@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-20T05:30:11Z",
+  "generated_at": "2026-12-20T12:45:29Z",
   "session_date": "2026-12-20",
   "items": [
+    {
+      "id": "20261220-semis-commerce-blacklists-megaspeed-lutnick-hearing",
+      "time": "2026-12-20T11:30:00Z",
+      "headline": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "SMCI",
+        "TSM"
+      ],
+      "why": "Adding Singapore/Indonesia-linked Megaspeed and dozens of associated entities to the Entity List aggressively shuts down key Southeast Asian transshipment channels used to bypass export curbs. Constraining these third-party intermediary networks directly reduces gray-market off-the-books absorption of high-performance AI GPUs and server clusters.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUTJRZTBidWtPVTJtV2hwbDUxY0x0amNYdktCMGt2M09VT0daSGplcWdRWDVUckttTU1wZDc2TGRFOHE4ZDM2Z1JPR3A3V3llV0VSaTJCci1BOW1NYURZNVhYMXBGQ2NCbVNCYW9sXzJlREthdHhHd2w0UmU4TGdKSTV1RFFuZFHSAYwBQVVfeXFMTTdrQXBNclNoY0RMbU9zSlk5Mmo4ODBzM2NWZFA3VnYtWFVYS3padzR6VXp6NHMydkxPREJjMXBTR2VRWkwzRHBhd0NrQ1ozWTl1ZEhYc1VwT0VEcWdURlJRWGdLZ1BLdUl3VUk2VHR4SXJSYkFORHhUTVh6SE4xM2RvdGNqTHJuWmxfS3E?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261220-semis-commerce-remote-shutdown-mandate-china-ai-chips",
+      "time": "2026-12-20T08:15:00Z",
+      "headline": "U.S. Commerce Department Moves to Mandate Remote Shutdown of AI Chips Bound for China, Extending Controls Beyond Export to End-Use",
+      "impact": 8,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "TSM",
+        "AVGO"
+      ],
+      "why": "Mandating hardware or firmware-level remote shutdown capabilities extends export enforcement directly into silicon architecture and post-sale operation. This requirement introduces severe cybersecurity and sovereignty friction for Chinese and intermediary cloud buyers, threatening to destroy demand for legal modified U.S. chip variants and accelerating migration to domestic Chinese accelerators.",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXUm1KLXJ4VE95OU5meDczVXdNb0dhZnpyNmp6dHNkOFhNVEZNV2t0cHhYV0RBUGhWVTZrZXhsWUNvVlpMTkFIeU9EYVgzV09hTGZTd2hMQmNGSUNGZlVfMGE4WHhCdnhXSnRXblItRHQ4RnNyalE?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261219-mu-chinese-hyperscalers-cut-memory-commitments",
       "time": "2026-12-19T08:30:00Z",
@@ -745,46 +781,6 @@
       "why": "The threatened response channel is not chips but the inputs and end-markets China controls \u2014 rare earths, customs clearance and procurement guidance against US-branded hardware \u2014 which hits companies with mainland revenue exposure regardless of whether they ship restricted products. Qualcomm, Apple and Tesla carry direct demand risk while equipment names risk installed-base service revenue. The escalation path is now partly contingent on whether the stalled House bill finds another legislative vehicle.",
       "source": "South China Morning Post",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ2JFS0dTT3ltOE9HTFEyWWNQX2gxX2EtQU53OHhPdDZ4XzVLZHY3NDFpOFB4ZFFLaU40TmRiZ1lvd2lsNkstT1prc0l1WkFaSTRPeWxxN3dmai1uWDNFYUY4X0pOZ1JtOXNTb0FBTVNPSzY0blNZbjlxU1E4NnZaZG1LMlV6S1U5dlJvcUVSUVpsR2o1VmJETDhjQ3R0SzZWaDVmdDdqRFVZNVplZEtwRjltTDdZUmVVREEwWUFpWVdTWlJEQ204aENn0gHKAUFVX3lxTE93cTNWdFlEbkk5VW50M3hMc1VaTW4yWjdTTVBFSjQ1OWc1UXdkZFlUNDNXcEZkQmxBUUwtWi0weE80SnNMaFFja1hzM090dG02WFVPWFozS3AyQnZoWndUckpuR1ZnNTNHamI4MUY5YUNiVktyWGFRLUZtaXhZQnpIRTdONFRQZ3NNMFdsYW1MZWxUVHd0UEVNYXcyd3FybWFQU0hjTW9UZTBYdzQ1VjR6ZW01NURHM0pEaUZPWF9jOUVvb0l4aDhfRkE?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261210-asml-management-warns-china-revenue-exposure",
-      "time": "2026-12-10T09:30:00Z",
-      "headline": "ASML publicly warns the pending US legislation would curtail its China business",
-      "impact": 7,
-      "direction": "bearish",
-      "scope": "company",
-      "tickers": [
-        "ASML",
-        "AMAT",
-        "LRCX",
-        "KLAC",
-        "TSM",
-        "INTC"
-      ],
-      "why": "A warning sourced from the company itself, rather than from analysts, is an implicit pre-announcement that a known revenue bucket is at risk, which forces sell-side models to cut the China mix before the next guide instead of after it. ASML's China shipments have been front-loaded deliveries against an existing backlog, so legal restriction turns booked backlog into cancellable backlog and hits both revenue recognition and the high-margin service annuity. The same logic flows to US deposition, etch and metrology vendors whose China exposure sits in the same legislative perimeter.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1B4bXY1ZU5BWldaNzIwczUxSFdMMmxGMHpVckg0Z2tpQkRQWHpVNWtVNTdmUzRlZW1oY1VqTHVQV1EzSUFmT0liZGpRZV95ZGRzUHFzcnlGdDViZkF3MzdYS05Pc09tcmVnNHoxaFRZNzVQZWZjYmM4QUdDRmZaUGdvZXpHTktOQTVoR3ZWSTZnZEVoTDdFd0dTb0NZc3c?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261210-nvda-10q-filing-disclosure-risk",
-      "time": "2026-12-09T22:00:00Z",
-      "headline": "Nvidia files its 10-Q, putting legal and China-exposure disclosures in front of investors",
-      "impact": 6,
-      "direction": "uncertain",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "AVGO",
-        "AMD",
-        "TSM",
-        "SMCI",
-        "ANET"
-      ],
-      "why": "The quarterly filing is where contingent legal liabilities, customer concentration and receivables tied to AI-datacenter financing get itemized, and with a criminal matter and congressional scrutiny outstanding the risk-factor language carries more valuation weight than the income statement. Any expanded disclosure on China licensing or related-party financing forces investors to apply a governance discount to the multiple. Conversely, an unchanged risk section removes a tail worry that has been suppressing the stock.",
-      "source": "Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
       "alerted": false
     }
   ]
