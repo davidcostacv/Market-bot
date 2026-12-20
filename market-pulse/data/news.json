@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:45:29Z",
+  "generated_at": "2026-12-20T21:52:13Z",
   "session_date": "2026-12-20",
   "items": [
     {
@@ -36,6 +36,43 @@
       "why": "Mandating hardware or firmware-level remote shutdown capabilities extends export enforcement directly into silicon architecture and post-sale operation. This requirement introduces severe cybersecurity and sovereignty friction for Chinese and intermediary cloud buyers, threatening to destroy demand for legal modified U.S. chip variants and accelerating migration to domestic Chinese accelerators.",
       "source": "BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXUm1KLXJ4VE95OU5meDczVXdNb0dhZnpyNmp6dHNkOFhNVEZNV2t0cHhYV0RBUGhWVTZrZXhsWUNvVlpMTkFIeU9EYVgzV09hTGZTd2hMQmNGSUNGZlVfMGE4WHhCdnhXSnRXblItRHQ4RnNyalE?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261220-semis-senate-passes-ai-chip-export-bills",
+      "time": "2026-12-20T00:00:00Z",
+      "headline": "Senate approves AI chip export control bills, sending legislation to House vote",
+      "impact": 8,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "TSM",
+        "ASML",
+        "AVGO"
+      ],
+      "why": "The U.S. Senate passed three bills tightening restrictions on overseas AI chip sales and closing re-export routes, advancing the regulatory package to an expected House vote on Monday. Statutory export restrictions would codify stricter caps on high-performance accelerator shipments, threatening multi-quarter revenue paths for Nvidia and its key supply chain partners.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0DaOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261220-tsm-trump-calls-taiwan-chips-made-in-china",
+      "time": "2026-12-20T00:00:00Z",
+      "headline": "Trump classifies TSMC's Taiwan-fabricated chips as 'Made in China'",
+      "impact": 5,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "TSM",
+        "NVDA",
+        "AAPL",
+        "AMD"
+      ],
+      "why": "Comments categorizing Taiwanese semiconductor manufacturing as Chinese-origin introduce policy uncertainty regarding potential tariff applications or trade restrictions on Taiwan-based foundries under incoming executive leadership. Direct tariffs or trade barriers on TSMC fabrications would elevate cost structures and compress gross margins for major fabless chip designers, including Apple, Nvidia, and AMD.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcG9NNkJUeWNRQm1KNUhjZE9nRmJWX2dIa1FMUnVMQm5DM2twT1pjeU9kRzlLR0s0OWl3YndISjdPQV9BQ0dLYjRydlRXaHpETXVIWlRhUkdYMm56MEVhcG84ZGF2SXlRc3VtbEQ4QUNKS0h0d3E4R1llelhRLTVBNHh5NmhreTRXYVMzdVhEaUxxSFd1Y180OWtB?oc=5",
       "alerted": false
     },
     {
@@ -734,53 +771,6 @@
       "why": "Moving from draft text to near-certain enactment converts a lobbying risk into a statutory revenue perimeter, which strips the executive branch's discretion to license borderline China shipments that had been modeled into 2027 numbers. Codified controls are far harder to unwind than agency rules, so the market must haircut the China contribution permanently rather than treat it as a timing issue. Equipment vendors take the deepest cut because service and spares attach to an installed base that can no longer be expanded.",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261210-macro-barclays-tightening-equity-downside-call",
-      "time": "2026-12-10T10:00:00Z",
-      "headline": "Barclays flags deeper equity downside if the inflation fight forces more hikes",
-      "impact": 5,
-      "direction": "bearish",
-      "scope": "macro",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "NVDA",
-        "PLTR",
-        "TSLA",
-        "MSFT"
-      ],
-      "why": "A major-bank scenario in which policy tightens further than the market has priced targets the multiple rather than earnings, and high-beta AI and momentum names carry the largest duration and therefore the largest de-rating. Published bank frameworks of this type shape institutional hedging and equity allocation, so they influence flows even when the underlying earnings outlook is unchanged.",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYm9GVzlzRmdldVlvTVVDSDkxZU51Y3d5bEFKaE1rNFNFakFjLXhxRWY1R3ktMzBlYUZ2SmFaZlloVnBEcC0tcG1DNUF5cXhzVHg1c2U3akJLZGlnZTlYU21zV1EwY1AyMkRUcXBFU3RSa1VVbU1xbENYZzlUSjRUMHlCZ2JYWkszR0tTMXNrYjROSTE2eEI2eXYtdGlDaklfWjJVZHNvZXBEUUhoQ29KQTZyOGhsQlotRVRXMjFTeUZsTUdHR2kyNnByY2xULUgySWpqQnRPdlg?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261210-semis-china-countermeasures-threat",
-      "time": "2026-12-10T10:00:00Z",
-      "headline": "Beijing warns of countermeasures if US enacts sweeping new tech controls",
-      "impact": 7,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "ASML",
-        "AMAT",
-        "LRCX",
-        "KLAC",
-        "QCOM",
-        "TSM",
-        "MU",
-        "INTC",
-        "AAPL",
-        "TSLA"
-      ],
-      "why": "The threatened response channel is not chips but the inputs and end-markets China controls \u2014 rare earths, customs clearance and procurement guidance against US-branded hardware \u2014 which hits companies with mainland revenue exposure regardless of whether they ship restricted products. Qualcomm, Apple and Tesla carry direct demand risk while equipment names risk installed-base service revenue. The escalation path is now partly contingent on whether the stalled House bill finds another legislative vehicle.",
-      "source": "South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ2JFS0dTT3ltOE9HTFEyWWNQX2gxX2EtQU53OHhPdDZ4XzVLZHY3NDFpOFB4ZFFLaU40TmRiZ1lvd2lsNkstT1prc0l1WkFaSTRPeWxxN3dmai1uWDNFYUY4X0pOZ1JtOXNTb0FBTVNPSzY0blNZbjlxU1E4NnZaZG1LMlV6S1U5dlJvcUVSUVpsR2o1VmJETDhjQ3R0SzZWaDVmdDdqRFVZNVplZEtwRjltTDdZUmVVREEwWUFpWVdTWlJEQ204aENn0gHKAUFVX3lxTE93cTNWdFlEbkk5VW50M3hMc1VaTW4yWjdTTVBFSjQ1OWc1UXdkZFlUNDNXcEZkQmxBUUwtWi0weE80SnNMaFFja1hzM090dG02WFVPWFozS3AyQnZoWndUckpuR1ZnNTNHamI4MUY5YUNiVktyWGFRLUZtaXhZQnpIRTdONFRQZ3NNMFdsYW1MZWxUVHd0UEVNYXcyd3FybWFQU0hjTW9UZTBYdzQ1VjR6ZW01NURHM0pEaUZPWF9jOUVvb0l4aDhfRkE?oc=5",
       "alerted": false
     }
   ]
