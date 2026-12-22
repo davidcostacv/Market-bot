@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-21T06:04:31Z",
-  "session_date": "2026-12-21",
+  "generated_at": "2026-12-22T00:57:12Z",
+  "session_date": "2026-12-22",
   "items": [
+    {
+      "id": "20261222-semis-house-passes-chip-export-curbs-sends-to-trump",
+      "time": "2026-12-22T02:30:00Z",
+      "headline": "US House approves broad chips export-control legislation, sends bill to Trump",
+      "impact": 9,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "ASML",
+        "KLAC",
+        "AMAT",
+        "LRCX",
+        "TSM",
+        "AVGO",
+        "INTC",
+        "MRVL"
+      ],
+      "why": "Congressional approval by both chambers locks export controls into statute rather than administrative policy, permanently restricting China-bound shipments of advanced AI accelerators and DUV semiconductor manufacturing tools. This statutory codification reduces addressable revenue across AI silicon and wafer fabrication equipment makers while elevating risks of reciprocal retaliatory trade restrictions from Beijing. The loss of high-margin Chinese sales creates direct downward revisions to multi-quarter earnings trajectories and compresses sector valuation multiples.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261220-semis-commerce-blacklists-megaspeed-lutnick-hearing",
       "time": "2026-12-20T11:30:00Z",
@@ -747,30 +771,6 @@
       "why": "With the Fed having just signalled more tightening, the inflation print is the swing variable that either ratifies the higher terminal rate or opens room to fade it, so it sets the discount rate applied to every long-duration tech multiple. A hot core reading would validate the hawkish dots and extend multiple compression; a soft one would let the market price the hikes as insurance rather than a trend.",
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVGFpeHhzN01nM1dWeDN0RGdxN2ZvdmpVcDk0eThvaHIwWFdpQndFY2VOVEpUdVhMZWQxOXJKTXVlRlhkdDg4YUgwV05JX1daNFVEbjh0U0wwTGVZZkItSDE2aURDdUFuck9ISzFfZ1JDMjU3cVlhdU54VElLUzlDdnQ4a3FILVdUeHc0VU1UVnlZWDBzMnQyd2Y1T2RydUIwUVlwSWJteUR4dnRGMUNzTl8zdTBXSFlfdktHZEVwR3o3VldH?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261210-semis-china-export-curbs-set-to-pass-congress",
-      "time": "2026-12-10T11:00:00Z",
-      "headline": "Export curbs covering Nvidia accelerators and ASML tools now set to clear Congress in the defense package",
-      "impact": 8,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "ASML",
-        "AMD",
-        "AMAT",
-        "LRCX",
-        "KLAC",
-        "INTC",
-        "MU",
-        "TSM",
-        "QCOM"
-      ],
-      "why": "Moving from draft text to near-certain enactment converts a lobbying risk into a statutory revenue perimeter, which strips the executive branch's discretion to license borderline China shipments that had been modeled into 2027 numbers. Codified controls are far harder to unwind than agency rules, so the market must haircut the China contribution permanently rather than treat it as a timing issue. Equipment vendors take the deepest cut because service and spares attach to an installed base that can no longer be expanded.",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
       "alerted": false
     }
   ]
