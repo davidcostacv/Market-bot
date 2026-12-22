@@ -1,7 +1,44 @@
 {
-  "generated_at": "2026-12-22T14:29:18Z",
+  "generated_at": "2026-12-22T23:27:30Z",
   "session_date": "2026-12-22",
   "items": [
+    {
+      "id": "20261222-macro-us-december-consumer-confidence-falls",
+      "time": "2026-12-22T15:00:00Z",
+      "headline": "US consumer confidence falls in December as midterm elections euphoria fizzles",
+      "impact": 5,
+      "direction": "bearish",
+      "scope": "macro",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "WMT",
+        "AMZN"
+      ],
+      "why": "U.S. consumer confidence declined in December as post-election sentiment normalized and equity market chop weighed on household expectations. Deteriorating consumer confidence reduces broad market willingness to pay premium earnings multiples and signals potential softening in retail and discretionary spending heading into early 2027.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261222-amd-mizuho-target-raise-ai-servers-lrcx-smci-cuts",
+      "time": "2026-12-22T10:00:00Z",
+      "headline": "Mizuho Lifts AMD Stock Target to $620 as Congress Votes on Chip Exports",
+      "impact": 6,
+      "direction": "bullish",
+      "scope": "sector",
+      "tickers": [
+        "AMD",
+        "LRCX",
+        "SMCI",
+        "NVDA"
+      ],
+      "why": "Mizuho raised its price target on AMD to $620, citing expanding market share and sustained demand for high-margin enterprise AI server hardware. At the same time, the firm issued price target cuts for Lam Research and Super Micro Computer, highlighting investor rotation toward direct chip designers over equipment suppliers and server integrators facing margin compression.",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORm52NVMyU0Jlc09pUWFuN3RHRHc2M0w5N3VfaUZxSjNoOWY3MFdNbDQxR05nTUtuZ3QwOThuNHFYSnJ1X3YzMHZOQ2w4cVBWcVhBbU8xNTZ4TGVGXzhkSmZ3MDFZR1hBd1Jha1FXY3YxRl9zYlJiMGVKUG1ZaGpuZ051d1Z5X3dVN1ltOWdibmI0eFhKbEVIWWhTLU9Nc0x2RzdsaGEzWl83X3Eya2hJMXNUaEtmZFJhQkxQaGtwalpYMUR5TnRtMTJR?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261222-asml-eu-pushback-us-match-act-chip-curbs",
       "time": "2026-12-22T08:00:00Z",
@@ -721,51 +758,6 @@
       "why": "A whistleblower complaint alleging internal warnings about an export-controlled transaction creates discovery risk that can feed the existing federal scrutiny of diversion channels, and Supermicro's prior accounting and filing history means any new compliance allegation carries an outsized governance discount. The practical cost is not the damages claim but the possibility of hyperscaler and government customers slowing orders while the record is litigated.",
       "source": "The Tech Buzz",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLVA0aVhxTy04WEhXZmFXTmVVWlgwc2JnVmM0WEc2N3JoOUpyOC13LXM0LUN6X1p3U2hkRk9GWGNram5iVW5aTVFnR0dlaDFKSl9uVXJsLW0xaUR2by1CNEVNaW1RVk5lQlh1c1JCNURjTm4xWXlCYW9sQVBLbnFXRC12Sm9xcGRpNEtGZHBmU25iVjQ?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261210-macro-government-shutdown-risk-into-year-end",
-      "time": "2026-12-10T13:30:00Z",
-      "headline": "Federal shutdown risk builds as funding deadline approaches",
-      "impact": 5,
-      "direction": "uncertain",
-      "scope": "macro",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "PLTR",
-        "GE",
-        "IBM"
-      ],
-      "why": "A lapse in appropriations delays the statistical releases the Fed and the market need to judge the inflation path, which widens the uncertainty band around rate expectations precisely when the policy signal has turned hawkish. It also slows federal contract awards and payments, a direct revenue-timing issue for government-exposed software and hardware vendors.",
-      "source": "Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPblQ4MWl5MGpQOHRfLUNSeFR3ODNLZ0hZVnhyeWt0WmxhV0RmYUl3MWdXQnpzREFIVVhxSU9YbFJVY194YzlwR2Zrd2F1b185NC1xWjF3TENXX1d1YmlfcHhvT1RPblNsVEoyQ3NyVDFrd29nYUFvMEhuQ1F5RkktYlUxTmhrWVFDU0xtNm40VzhlOTRwSXFKX3oyMV8xcXJyRUJubXkxSTd2eUtmZHk0OVVmNlJLUXM?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261210-macro-november-cpi-print-sticky-core",
-      "time": "2026-12-10T13:30:00Z",
-      "headline": "November CPI lands with headline relief but sticky core, hitting index futures",
-      "impact": 8,
-      "direction": "bearish",
-      "scope": "macro",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "AMZN",
-        "META",
-        "TSLA",
-        "JPM",
-        "GS"
-      ],
-      "why": "Energy-driven headline softness with core still running hot is the worst mix for equity multiples: it validates the Fed's hawkish dot plot without giving the committee cover to stop tightening, so the discount rate on long-duration tech cash flows stays elevated. Sources frame the annual rate as easing from October while describing the underlying trend as unchanged, so the print cuts against the dip-buying case rather than for it. Rate-sensitive small caps and unprofitable AI-adjacent names carry the largest sensitivity.",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM3Ffemo1a0tSeXBTU1M5WFlLWkZTNDFfX2Ffd1ZFS1F4NWtHRTJoaGd0dGxGRk1kcUZCRU54eTY2T0F6UDJsNzlYMlhDVXVJMmkwSi1laTR6TmlLMTdkU2tpQ0VUMkJTT2ZPRWdEWktOd1FYSi1PWEVuS0pHVXhTMEVPMGNLLVhPVm1ocWtWbVROQ2dNd2dlVnRFRjNHQQ?oc=5",
       "alerted": false
     }
   ]
