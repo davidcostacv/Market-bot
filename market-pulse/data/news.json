@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-22T00:57:12Z",
+  "generated_at": "2026-12-22T14:29:18Z",
   "session_date": "2026-12-22",
   "items": [
+    {
+      "id": "20261222-asml-eu-pushback-us-match-act-chip-curbs",
+      "time": "2026-12-22T08:00:00Z",
+      "headline": "Von der Leyen Pushes Back as Match Act Sends ASML Stock Down 4.5%",
+      "impact": 7,
+      "direction": "uncertain",
+      "scope": "sector",
+      "tickers": [
+        "ASML",
+        "NVDA",
+        "TSM",
+        "LRCX",
+        "AMAT"
+      ],
+      "why": "European Commission President Ursula von der Leyen publicly pushed back against the U.S. MATCH Act over its extraterritorial restrictions on European semiconductor equipment makers like ASML. The diplomatic friction between Washington and Brussels introduces enforcement uncertainty around whether European authorities will cooperate with U.S. equipment export bans, directly threatening ASML's China revenue base.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbTFKeW5scXlzQWlPaVhCWDc4dWdjTzh4YVlxamk0QmwyRHF1RzA3RWlHeWd3RlBFTGFqTW1pby12SkhDSDFXZk5hM0wxSUNscVFxaGxuZ0lDSjlfa04tck1MVzlGREczQnBISnQ5YUlRazZsWm5GbmtlYWVnSUpFY0U0NnVDbUI1RE1uTVlCWQ?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261222-mu-jpmorgan-target-cut-nand-normalization",
+      "time": "2026-12-22T06:00:00Z",
+      "headline": "JPM Cuts Micron Technology, Inc. (MU.US) TP to USD1,075 as Strong DRAM/HBM Offsets Earlier-than-Expected NAND Normalization",
+      "impact": 6,
+      "direction": "bearish",
+      "scope": "company",
+      "tickers": [
+        "MU",
+        "WDC"
+      ],
+      "why": "JPMorgan trimmed its price target on Micron to $1,075, flagging an earlier-than-expected supply-demand normalization in the NAND flash memory market. While high-bandwidth memory (HBM) and DRAM demand remain structurally constrained, faster softening in NAND pricing threatens to compress overall gross margins faster than consensus models project.",
+      "source": "AASTOCKS.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX180MkhUY3NYZWItRmxFZjJtdmJxck9IRTQtc2I0VFZrTkhueVVoRThhQzNfS19NaWg5dURrQlo4SG1nUWVURS1BazZYQ1NzMnlTNEJuMGp6ZWY3Q3FaNExsNk5MVzZoR2dLdXhVWnl5S1hOdnlFSTVYeGM4YnpOdHk2ZFZpY3MzaUhv?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261222-semis-house-passes-chip-export-curbs-sends-to-trump",
       "time": "2026-12-22T02:30:00Z",
@@ -731,46 +766,6 @@
       "why": "Energy-driven headline softness with core still running hot is the worst mix for equity multiples: it validates the Fed's hawkish dot plot without giving the committee cover to stop tightening, so the discount rate on long-duration tech cash flows stays elevated. Sources frame the annual rate as easing from October while describing the underlying trend as unchanged, so the print cuts against the dip-buying case rather than for it. Rate-sensitive small caps and unprofitable AI-adjacent names carry the largest sensitivity.",
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM3Ffemo1a0tSeXBTU1M5WFlLWkZTNDFfX2Ffd1ZFS1F4NWtHRTJoaGd0dGxGRk1kcUZCRU54eTY2T0F6UDJsNzlYMlhDVXVJMmkwSi1laTR6TmlLMTdkU2tpQ0VUMkJTT2ZPRWdEWktOd1FYSi1PWEVuS0pHVXhTMEVPMGNLLVhPVm1ocWtWbVROQ2dNd2dlVnRFRjNHQQ?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261210-nvda-huang-compensation-reset-to-one-dollar",
-      "time": "2026-12-10T13:00:00Z",
-      "headline": "Nvidia board resets Huang's salary to $1 with no equity awards through 2028",
-      "impact": 6,
-      "direction": "uncertain",
-      "scope": "company",
-      "tickers": [
-        "NVDA"
-      ],
-      "why": "Eliminating multi-year CEO equity grants removes a meaningful slice of future stock-based compensation dilution, which is a small but real positive to per-share earnings and free-cash-flow quality. The signalling cuts both ways: it reads as a board pre-empting criticism while investigations are live, which keeps a governance discount attached to the multiple, and it also weakens the retention lock on a founder whose presence is itself part of the valuation.",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEhfQXRuMkxFTnpsVUcwd1ZtVDBuSllLbFZKZmprY2luRm5seTZidzVUVVFCbklwNDJXbTZmZWN1cGlTamx3WTR3d0Z0ejdMYklGRGwwNDUxeXlYOUlTSDJlaVJ1SHgwajI1b2JDRmx5NFRjU3p0Mzh3S3pPcGZ3WmQ2aU9KS293em1fWVNPcFQzRi1ha3FmdG93blJSWEFhZUJXQ0oxVGk2YWtlanVz?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261210-macro-november-cpi-next-catalyst",
-      "time": "2026-12-10T12:00:00Z",
-      "headline": "November CPI lands next with expectations pointing to an uncomfortable inflation mix",
-      "impact": 5,
-      "direction": "uncertain",
-      "scope": "macro",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "NVDA",
-        "MSFT",
-        "AAPL",
-        "AMZN",
-        "GOOGL",
-        "META",
-        "JPM",
-        "GS"
-      ],
-      "why": "With the Fed having just signalled more tightening, the inflation print is the swing variable that either ratifies the higher terminal rate or opens room to fade it, so it sets the discount rate applied to every long-duration tech multiple. A hot core reading would validate the hawkish dots and extend multiple compression; a soft one would let the market price the hikes as insurance rather than a trend.",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVGFpeHhzN01nM1dWeDN0RGdxN2ZvdmpVcDk0eThvaHIwWFdpQndFY2VOVEpUdVhMZWQxOXJKTXVlRlhkdDg4YUgwV05JX1daNFVEbjh0U0wwTGVZZkItSDE2aURDdUFuck9ISzFfZ1JDMjU3cVlhdU54VElLUzlDdnQ4a3FILVdUeHc0VU1UVnlZWDBzMnQyd2Y1T2RydUIwUVlwSWJteUR4dnRGMUNzTl8zdTBXSFlfdktHZEVwR3o3VldH?oc=5",
       "alerted": false
     }
   ]
