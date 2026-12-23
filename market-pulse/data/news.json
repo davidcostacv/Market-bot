@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-22T23:27:30Z",
-  "session_date": "2026-12-22",
+  "generated_at": "2026-12-23T06:24:53Z",
+  "session_date": "2026-12-23",
   "items": [
+    {
+      "id": "20261223-semis-trump-reservations-chip-export-bill",
+      "time": "2026-12-23T00:00:00Z",
+      "headline": "Trump Expresses Reservations About AI Chip Export Restrictions Bill Sent by Congress",
+      "impact": 8,
+      "direction": "bullish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "INTC",
+        "ASML",
+        "TSM",
+        "MRVL",
+        "AVGO",
+        "AMAT",
+        "LRCX",
+        "KLAC"
+      ],
+      "why": "President Trump publicly expressed reservations and left open whether he will sign the sweeping AI chip export control legislation passed by Congress into law. A potential presidential veto or refusal to enact the bill removes immediate regulatory headwinds and preserves overseas commercial revenues for chipmakers and equipment manufacturers. This shifts market expectations away from near-term forced export halts that drove recent sector sell-offs.",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261222-macro-us-december-consumer-confidence-falls",
       "time": "2026-12-22T15:00:00Z",
@@ -742,22 +766,6 @@
       "why": "A lapsed repurchase restriction adds a price-insensitive marginal buyer at a point when the shares sit far below their highs, and buyback capacity deployed near trough sentiment is directly accretive to EPS through share count. It also signals management confidence in the memory cycle into the print, since boards rarely lean into repurchases ahead of a guidance disappointment. The offset is that it is a capital-allocation event, not a demand event, so it does not change DRAM or HBM pricing.",
       "source": "TradingView",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaHM0WWlCQks1dndmUE1MNDZPbGZHRDZra3U2aEpvOHlXc3REbGx1aXJmRXNEeE9nZ2Z4eG0zbmZWb1pkWkJiZlFfamFfbF9sMHlVUXFFUlFUNkZZX2RtdkV3N0dxWER6OWRVZEpaMzJnd0JzSThEeU1jVFA5NFhuaFd6TDRBY1pKWS1qQktpbWIxcFZTYjZwTm9kSWtyNEpKWGZ6YldlbjFrTTJsMklFWjVxVmZfX1lNZ0dFYXRhNWxRejhOU2hGc1BycG5Pdw?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261210-smci-whistleblower-suit-china-chip-deal",
-      "time": "2026-12-10T14:00:00Z",
-      "headline": "Supermicro sued by former sales director alleging retaliation over flagged China chip transaction",
-      "impact": 6,
-      "direction": "bearish",
-      "scope": "company",
-      "tickers": [
-        "SMCI",
-        "NVDA"
-      ],
-      "why": "A whistleblower complaint alleging internal warnings about an export-controlled transaction creates discovery risk that can feed the existing federal scrutiny of diversion channels, and Supermicro's prior accounting and filing history means any new compliance allegation carries an outsized governance discount. The practical cost is not the damages claim but the possibility of hyperscaler and government customers slowing orders while the record is litigated.",
-      "source": "The Tech Buzz",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLVA0aVhxTy04WEhXZmFXTmVVWlgwc2JnVmM0WEc2N3JoOUpyOC13LXM0LUN6X1p3U2hkRk9GWGNram5iVW5aTVFnR0dlaDFKSl9uVXJsLW0xaUR2by1CNEVNaW1RVk5lQlh1c1JCNURjTm4xWXlCYW9sQVBLbnFXRC12Sm9xcGRpNEtGZHBmU25iVjQ?oc=5",
       "alerted": false
     }
   ]
