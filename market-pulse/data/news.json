@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-23T06:24:53Z",
+  "generated_at": "2026-12-23T14:12:48Z",
   "session_date": "2026-12-23",
   "items": [
+    {
+      "id": "20261223-nvda-spacex-250b-chip-deal-reports",
+      "time": "2026-12-23T07:30:00Z",
+      "headline": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket",
+      "impact": 8,
+      "direction": "bullish",
+      "scope": "company",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "AVGO",
+        "AMD"
+      ],
+      "why": "A potential multi-billion dollar chip arrangement with SpaceX introduces a massive enterprise customer outside traditional cloud hyperscalers for Nvidia's AI hardware. Long-term volume commitments improve multi-year revenue visibility for Nvidia while driving increased leading-edge wafer demand for foundry supplier TSM.",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVGhqNm52WGJYN19keThUVHpsLU1QdW5JdWRLdmZrS2JLNkNHRWxyZ09sMW52aTZ6VVJUSUp3S0xKbzFXWGROWDNMcHBncXNOWnoyb2FiWGJGZGl3UnRhU05EWkppTzgtRkhKcXRraFRfNmpxYTFjd0FyQ2czaGx6MFRjY0c2d0s3V0R6cndfYXlBRFNxQlZOWURCcy1nNW9SMUZqd2R3RG5CTjJxY1h1OGJzZFFQMm9SbE10RG9zTnJSS0s4ZkplZHN3X1VDekZGN01iSFBrYjFFRklFT3RDRg?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261223-macro-china-rare-earth-export-curbs-retaliation",
+      "time": "2026-12-23T06:00:00Z",
+      "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "impact": 8,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "TSM",
+        "AMD",
+        "INTC",
+        "AAPL",
+        "TSLA",
+        "AVGO",
+        "QCOM",
+        "AMAT",
+        "LRCX"
+      ],
+      "why": "China restricting rare earth element exports directly threatens vital supply chain inputs for semiconductor fabrication tools, microchips, and EV electronics. Broader curbs would force component cost inflation and potential production bottlenecks for major tech hardware and semiconductor manufacturers.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd1_aMnc?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261223-semis-trump-reservations-chip-export-bill",
       "time": "2026-12-23T00:00:00Z",
@@ -724,48 +766,6 @@
       "why": "With the defense-bill route stalled, the committee of jurisdiction becomes the live path for codifying chip controls, meaning the overhang migrates rather than clears. Standalone legislation is slower but can be narrower and harder to license around, keeping a discount on China-exposed revenue lines in 2027 models.",
       "source": "Legis1",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tU1VfcmVGZGczVjltRzVhMU1wOFZXbV9Jak5vZFcxMTUtdmU0ckJUNFN5VWtwUjI3YXFjT1pLLTZnM3R6N0x4Z0tmRXJJYUU5TDB1UGVONW0tcFdCdWw4Zld5UEU1YmRsUWQ2X3A3NnRQQWJZZ0Jv?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261210-semis-nscale-datacenter-pause-ai-capex-crack",
-      "time": "2026-12-10T15:00:00Z",
-      "headline": "Nscale halts construction on the campus behind its Anthropic compute contract, triggering AI complex selloff",
-      "impact": 8,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AVGO",
-        "MU",
-        "TSM",
-        "AMD",
-        "ANET",
-        "MRVL",
-        "SMCI",
-        "ORCL",
-        "MSFT"
-      ],
-      "why": "Neocloud buildouts are debt-financed against take-or-pay compute contracts, so a stopped campus is the first visible evidence that the financing chain \u2014 not end demand \u2014 is the binding constraint on GPU shipment timing. If lenders reprice risk on the tier-two cloud cohort, order visibility for accelerators, HBM, optics and networking slips out quarters rather than being cancelled, which compresses the growth multiple investors pay for the whole AI supply chain. It also puts the market's implied 2027 unit assumptions for Nvidia and its memory and foundry suppliers in play ahead of Micron's print.",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ3pQZjExRk9ZRXV4RkNMMkp0ME1zYU1DWU9ZM1kzTFpZOFQxSXpiNFI0X3RyZGdEUnVubHdqM2JiTGFXMEJ4S3VnS0FrdzV2YW9kLWFBRFBYdnVaQllFSnNUTGtKUGs5emZYVVZiQWZlQmFSdEl0RU8wdnpOMWZwY0tXR0RCUkVEdE1jUFFaODM?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261210-mu-buyback-restriction-expiry",
-      "time": "2026-12-10T14:30:00Z",
-      "headline": "Micron repurchase restriction lapses, freeing buyback capacity ahead of the quarterly report",
-      "impact": 6,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "MU",
-        "SMCI",
-        "NVDA",
-        "AVGO"
-      ],
-      "why": "A lapsed repurchase restriction adds a price-insensitive marginal buyer at a point when the shares sit far below their highs, and buyback capacity deployed near trough sentiment is directly accretive to EPS through share count. It also signals management confidence in the memory cycle into the print, since boards rarely lean into repurchases ahead of a guidance disappointment. The offset is that it is a capital-allocation event, not a demand event, so it does not change DRAM or HBM pricing.",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaHM0WWlCQks1dndmUE1MNDZPbGZHRDZra3U2aEpvOHlXc3REbGx1aXJmRXNEeE9nZ2Z4eG0zbmZWb1pkWkJiZlFfamFfbF9sMHlVUXFFUlFUNkZZX2RtdkV3N0dxWER6OWRVZEpaMzJnd0JzSThEeU1jVFA5NFhuaFd6TDRBY1pKWS1qQktpbWIxcFZTYjZwTm9kSWtyNEpKWGZ6YldlbjFrTTJsMklFWjVxVmZfX1lNZ0dFYXRhNWxRejhOU2hGc1BycG5Pdw?oc=5",
       "alerted": false
     }
   ]
