@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-23T14:12:48Z",
+  "generated_at": "2026-12-23T23:24:34Z",
   "session_date": "2026-12-23",
   "items": [
+    {
+      "id": "20261223-macro-us-november-pce-inflation-release",
+      "time": "2026-12-23T13:30:00Z",
+      "headline": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "macro",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "IWM"
+      ],
+      "why": "November PCE inflation showed headline price pressures moderated due to lower gasoline costs, but core price measures remained persistently high. Elevated underlying inflation reinforces expectations that the Federal Reserve will hold interest rates higher for longer, compressing equity valuation multiples across broad market indexes.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261223-nvda-spacex-250b-chip-deal-reports",
       "time": "2026-12-23T07:30:00Z",
@@ -744,28 +761,6 @@
       "why": "The target raise rests on MI-series datacenter attach assumptions that depend on the same neocloud financing pipeline now showing stress, so the gap between sell-side models and the tape is an argument about funding availability rather than about silicon competitiveness. Until buyers show they can finance deployments, estimate raises carry little multiple support.",
       "source": "WEEX",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOFRzOW9yUndCdzNHbHk2Vl9VaG5SODVvNFA1Sm5xcEsza3dDTm5ObVZuM2lsYnFabGhUSElOUFVzQ21EVWxnZzI1ZjNBV2N4SU5wNVQ4SjlVYzJ5TWJlaEpzU2NpY3o1TmRsd29qNml5RlVjaVd4Rm5la0tXczFxaHc0aVhubDNHcEZqLTZLcXlYSWxCT3hlNnNkZEZsQVJzTnozWFlFOThTQ3BMdk8zazNKTTVuamlleHNwV1ZfR1J3ekd5OGRuYjFJR3JwLWR3Wjdra3NmTGh1TThtX1ZvU283M0E?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261210-semis-senate-banking-export-control-review",
-      "time": "2026-12-10T16:00:00Z",
-      "headline": "Senate Banking Committee sets examination of export controls as standalone bills advance",
-      "impact": 5,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "ASML",
-        "AMAT",
-        "LRCX",
-        "KLAC",
-        "INTC",
-        "MU"
-      ],
-      "why": "With the defense-bill route stalled, the committee of jurisdiction becomes the live path for codifying chip controls, meaning the overhang migrates rather than clears. Standalone legislation is slower but can be narrower and harder to license around, keeping a discount on China-exposed revenue lines in 2027 models.",
-      "source": "Legis1",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tU1VfcmVGZGczVjltRzVhMU1wOFZXbV9Jak5vZFcxMTUtdmU0ckJUNFN5VWtwUjI3YXFjT1pLLTZnM3R6N0x4Z0tmRXJJYUU5TDB1UGVONW0tcFdCdWw4Zld5UEU1YmRsUWQ2X3A3NnRQQWJZZ0Jv?oc=5",
       "alerted": false
     }
   ]
