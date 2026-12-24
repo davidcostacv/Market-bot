@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-23T23:24:34Z",
-  "session_date": "2026-12-23",
+  "generated_at": "2026-12-24T06:34:25Z",
+  "session_date": "2026-12-24",
   "items": [
+    {
+      "id": "20261224-asml-lobbying-push-us-ai-chip-bill",
+      "time": "2026-12-24T00:00:00Z",
+      "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "impact": 6,
+      "direction": "uncertain",
+      "scope": "sector",
+      "tickers": [
+        "ASML",
+        "NVDA",
+        "TSM",
+        "LRCX",
+        "AMAT",
+        "KLAC"
+      ],
+      "why": "ASML is initiating a direct lobbying effort against restrictive U.S. AI chip export legislation that places limits on semiconductor equipment sales and maintenance services. If the campaign influences executive policy modifications or dilutes enforcement rules, chip toolmakers and AI hardware vendors could preserve critical international revenue streams.",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XUnpvNTZsRDZ1eVltaF9BeDlmcFlrZVdMaHpDbmlyelM0UXZZZ3pEN2d4VVBTT2k2REFBSUg1T2RhSktrdjFvZ1IxSDVLUE5OWExWTk1mUU5yclN2d2Mya1hOUHRqN3BvOGljM1pVTHFDMFo2UXfSAXtBVV95cUxQelpScFNGV00zX2xqX0pENXF5NEhmem1RNFlERDBXb1R2cHpSSEd0Y05pRGU2ZWVsWUlScUwySlRKRE5PZDRVcnN5Umt5N2FITU91a0tJdEJ0WnpXT0VwYmNTVWFyUWhlYURZMm9ZNzdpWjlReVdlQjNUazQ?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261223-macro-us-november-pce-inflation-release",
       "time": "2026-12-23T13:30:00Z",
@@ -743,24 +763,6 @@
       "why": "Shifting from outright sale to retained-title placement changes the accounting and capital profile: revenue recognition can stretch over a usage period instead of landing at shipment, and Nvidia absorbs residual-value and counterparty risk on hardware it still owns. That pressures near-term reported revenue quality and balance-sheet intensity even as it reduces diversion liability ahead of further congressional scrutiny. System integrators such as Supermicro lose share of the economics if Nvidia controls the full rack relationship.",
       "source": "TradingView",
       "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZXY3V0kyRmlnN0RuQVducnlfa0VDM2ljQjl3UHFnOTgwTGxUYWx5VXBSOUxDcnVwcEJEOUNlX0NwTTQ3Xy1sOF9pOUNBdzc5cnpKMHZhYnZFcTZVYS1hdUtfc1ZQZ0FhV05GajBaNEFaZmF1YTY3NE9OZm44X3RmNnBSX1JVRlV5SDhZc2lvVWVnb0ljdXhOcXQwYTBDdGRta1lqWjhIZXVxb1J5MlI5S1RPSXR6MUdQUVlXOXM5T3NST01MZG5iQnk5REdmZ1FPUnBMM0c2Y2dBUzJSLW5HTUxfdXhzVGs4MWdXaFBSdG9PQ3RPTkhMaFRVeWZYVjIwLUVHWldTU2JSU0dFSlNEZHVlZlVrdkh2T1hZ?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261210-amd-wedbush-target-raise-vs-tape",
-      "time": "2026-12-10T18:00:00Z",
-      "headline": "Wedbush lifts AMD target to $600 while the shares fall with the AI complex",
-      "impact": 5,
-      "direction": "uncertain",
-      "scope": "company",
-      "tickers": [
-        "AMD",
-        "NVDA",
-        "TSM",
-        "MU"
-      ],
-      "why": "The target raise rests on MI-series datacenter attach assumptions that depend on the same neocloud financing pipeline now showing stress, so the gap between sell-side models and the tape is an argument about funding availability rather than about silicon competitiveness. Until buyers show they can finance deployments, estimate raises carry little multiple support.",
-      "source": "WEEX",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOFRzOW9yUndCdzNHbHk2Vl9VaG5SODVvNFA1Sm5xcEsza3dDTm5ObVZuM2lsYnFabGhUSElOUFVzQ21EVWxnZzI1ZjNBV2N4SU5wNVQ4SjlVYzJ5TWJlaEpzU2NpY3o1TmRsd29qNml5RlVjaVd4Rm5la0tXczFxaHc0aVhubDNHcEZqLTZLcXlYSWxCT3hlNnNkZEZsQVJzTnozWFlFOThTQ3BMdk8zazNKTTVuamlleHNwV1ZfR1J3ekd5OGRuYjFJR3JwLWR3Wjdra3NmTGh1TThtX1ZvU283M0E?oc=5",
       "alerted": false
     }
   ]
