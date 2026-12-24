@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:16:41Z",
+  "generated_at": "2026-12-24T23:10:52Z",
   "session_date": "2026-12-24",
   "items": [
     {
@@ -20,6 +20,49 @@
       "why": "ASML is initiating a direct lobbying effort against restrictive U.S. AI chip export legislation that places limits on semiconductor equipment sales and maintenance services. If the campaign influences executive policy modifications or dilutes enforcement rules, chip toolmakers and AI hardware vendors could preserve critical international revenue streams.",
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XUnpvNTZsRDZ1eVltaF9BeDlmcFlrZVdMaHpDbmlyelM0UXZZZ3pEN2d4VVBTT2k2REFBSUg1T2RhSktrdjFvZ1IxSDVLUE5OWExWTk1mUU5yclN2d2Mya1hOUHRqN3BvOGljM1pVTHFDMFo2UXfSAXtBVV95cUxQelpScFNGV00zX2xqX0pENXF5NEhmem1RNFlERDBXb1R2cHpSSEd0Y05pRGU2ZWVsWUlScUwySlRKRE5PZDRVcnN5Umt5N2FITU91a0tJdEJ0WnpXT0VwYmNTVWFyUWhlYURZMm9ZNzdpWjlReVdlQjNUazQ?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261224-macro-us-china-trade-truce-extension",
+      "time": "2026-12-24T00:00:00Z",
+      "headline": "US and China agree to extend trade truce by six months - BBC",
+      "impact": 8,
+      "direction": "bullish",
+      "scope": "macro",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "AAPL",
+        "TSM",
+        "AMD",
+        "AMZN"
+      ],
+      "why": "The United States and China have agreed to extend their bilateral trade truce by an additional six months, preventing an immediate wave of escalating retaliatory tariffs. The extension alleviates near-term supply chain disruption risks and margin pressures for major technology hardware manufacturers and consumer enterprises with heavy trans-Pacific trade exposure.",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X3l4NWdPQUNGU1MyLUw0cHRnNl9SME9HYzVMQ1owekxxOUM2X0lDWVI5bllqUWdjOEozN1hYaWlpeEgwQ0UxWmVLd1BkdVBTTXV4VmpBZFkxSjQ?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261224-semis-trump-confirms-signing-chip-export-bill",
+      "time": "2026-12-24T00:00:00Z",
+      "headline": "Trump will sign sweeping export controls bill despite reservations - NBC News",
+      "impact": 8,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "TSM",
+        "ASML",
+        "AVGO",
+        "AMAT",
+        "LRCX",
+        "SMCI"
+      ],
+      "why": "President Trump confirmed he will sign the congressional bill restricting advanced AI chip and semiconductor equipment exports to China into law rather than exercising a presidential veto. Statutory enforcement locks in strict statutory bans on high-performance GPU and wafer-fab equipment sales to Chinese entities, capping long-term addressable market expansion for chip designers and toolmaker equipment vendors.",
+      "source": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5",
       "alerted": false
     },
     {
@@ -724,45 +767,6 @@
       "why": "Resilient comparable store sales and high-margin membership fee expansion highlight persistent market share gains among value-focused high-income demographics. The operating leverage reinforces Costco's premium valuation multiple and signals continued strong foot-traffic dynamics across warehouse club formats.",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/10/costco-cost-q1-2027-earnings.html",
-      "alerted": false
-    },
-    {
-      "id": "20261211-orcl-q2-earnings-cloud-rpo-surge",
-      "time": "2026-12-10T21:05:00Z",
-      "headline": "Oracle reports Q2 FY27 beat driven by OCI demand, raises full-year cloud revenue and RPO outlook",
-      "impact": 8,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "ORCL",
-        "NVDA",
-        "AMD",
-        "AMZN",
-        "MSFT",
-        "GOOGL"
-      ],
-      "why": "Oracle's expanding remaining performance obligations (RPO) and OCI backlog signal sustained hyperscaler capital expenditure for AI infrastructure, directly underpinning demand for GPU hardware (NVDA, AMD). The raised cloud guidance demonstrates market share gains in infrastructure-as-a-service, validating enterprise migration momentum relative to traditional cloud peers (MSFT, AMZN, GOOGL).",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/oracle-q2-earnings-cloud-infrastructure-growth-2026-12-10/",
-      "alerted": false
-    },
-    {
-      "id": "20261210-nvda-retain-ownership-vera-rubin-systems",
-      "time": "2026-12-10T20:10:00Z",
-      "headline": "Nvidia to retain ownership of complete AI systems shipped to regional cloud providers",
-      "impact": 7,
-      "direction": "uncertain",
-      "scope": "company",
-      "tickers": [
-        "NVDA",
-        "SMCI",
-        "TSM",
-        "AVGO",
-        "MRVL"
-      ],
-      "why": "Shifting from outright sale to retained-title placement changes the accounting and capital profile: revenue recognition can stretch over a usage period instead of landing at shipment, and Nvidia absorbs residual-value and counterparty risk on hardware it still owns. That pressures near-term reported revenue quality and balance-sheet intensity even as it reduces diversion liability ahead of further congressional scrutiny. System integrators such as Supermicro lose share of the economics if Nvidia controls the full rack relationship.",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZXY3V0kyRmlnN0RuQVducnlfa0VDM2ljQjl3UHFnOTgwTGxUYWx5VXBSOUxDcnVwcEJEOUNlX0NwTTQ3Xy1sOF9pOUNBdzc5cnpKMHZhYnZFcTZVYS1hdUtfc1ZQZ0FhV05GajBaNEFaZmF1YTY3NE9OZm44X3RmNnBSX1JVRlV5SDhZc2lvVWVnb0ljdXhOcXQwYTBDdGRta1lqWjhIZXVxb1J5MlI5S1RPSXR6MUdQUVlXOXM5T3NST01MZG5iQnk5REdmZ1FPUnBMM0c2Y2dBUzJSLW5HTUxfdXhzVGs4MWdXaFBSdG9PQ3RPTkhMaFRVeWZYVjIwLUVHWldTU2JSU0dFSlNEZHVlZlVrdkh2T1hZ?oc=5",
       "alerted": false
     }
   ]
