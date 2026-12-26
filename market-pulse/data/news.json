@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-26T13:36:52Z",
+  "generated_at": "2026-12-26T22:16:20Z",
   "session_date": "2026-12-26",
   "items": [
+    {
+      "id": "20261226-smci-share-authorization-increase-proxy",
+      "time": "2026-12-26T12:00:00Z",
+      "headline": "Super Micro Wants Permission to Issue More Than Double Its Share Count - Yahoo Finance",
+      "impact": 6,
+      "direction": "bearish",
+      "scope": "company",
+      "tickers": [
+        "SMCI",
+        "NVDA",
+        "DELL"
+      ],
+      "why": "Super Micro Computer has submitted a proxy proposal seeking shareholder approval to more than double its authorized common share count. The request signals potential multi-billion dollar equity dilution or convertible debt issuance to bolster liquidity and capital structure following recent accounting and filing delays. This creates equity overhang and dilution risk for existing shareholders while highlighting capital needs in the AI server market.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObVN1Q2hXZzI5WlJITDFLc25oaFN0T3NTeXpXSHdFaUNGR3NwcTBaRmlLOG53TmdVeldSNTlUM0ZETEJfaTgwcWkyS09pQjlsSjc3aVRrdnlFLW9aQ25YbDlFNm9Ob09nSlh1ZzhfVnVJWXc0QnRnMVhPVVh0eDdhZUxDRHNhM3VXZ1BUcVd0MUwyZXJUYnN2YjdlOGNVT0k3?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261224-asml-lobbying-push-us-ai-chip-bill",
       "time": "2026-12-24T00:00:00Z",
@@ -751,22 +768,6 @@
       "why": "The procedural failure on the rule removes, at least into year-end, the statutory location-verification and equipment-perimeter mandates that would have hard-capped addressable China revenue for US accelerator vendors and pulled ASML/AMAT/LRCX/KLAC service and tool revenue inside a US-defined perimeter. Export restrictions written into law are far harder to license around than BIS rules, so a stall preserves optionality on a revenue line the sell-side has been zeroing out. The offset is duration risk: the same text can ride a later vehicle, so this is a delay in the overhang rather than its removal.",
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnZpRk95X0NfakEzUGFxMHRveGVVSW92bkhuSTdGTkNLbTBDUEJUZGxvVDlHMGhIM284YUwyeGl3Uk15TmRhWWQ1dmRwbmJmeEU0aV9ISHlXTkZHR0dCOExPeVc0LW9yYURwdnVmbnlYbUs2d1lJREE1MlB4bE1wS1RpWExuZ0xhNzBMY1NOSmpuRUkydkRmU1NWWU1jamtJSjJZaGJvRFIwZU3SAbABQVVfeXFMUEtFMmRnTUdDV2E5eW5UVlIzRkZ0MlJqMGZBaEgwRG4zTE45WUVEbnl6SGVVeEt0NEV4TmRlM3I5YXBlV181cjRYMFo3bXNoZEN5TkliaW10LWtTSWc2WEhmeXBFbXVFc1RJM3FwcGpWMGVjVTJuYnZjNUFFYjgyOWpicDhIUFlfZ0JxaldacHZFUlFSTzlxOU0xZ3BqRW04WFBETUNTbkxMNGtrSzRfVmk?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261211-cost-q1-earnings-membership-fee-flowthrough",
-      "time": "2026-12-10T21:15:00Z",
-      "headline": "Costco beats Q1 estimates on robust comp store sales and membership fee growth",
-      "impact": 7,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "COST",
-        "WMT"
-      ],
-      "why": "Resilient comparable store sales and high-margin membership fee expansion highlight persistent market share gains among value-focused high-income demographics. The operating leverage reinforces Costco's premium valuation multiple and signals continued strong foot-traffic dynamics across warehouse club formats.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/costco-cost-q1-2027-earnings.html",
       "alerted": false
     }
   ]
