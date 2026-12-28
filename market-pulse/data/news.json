@@ -1,7 +1,45 @@
 {
-  "generated_at": "2026-12-27T22:35:04Z",
-  "session_date": "2026-12-27",
+  "generated_at": "2026-12-28T07:14:31Z",
+  "session_date": "2026-12-28",
   "items": [
+    {
+      "id": "20261228-mu-bofa-raises-target-top-pick-2027",
+      "time": "2026-12-28T10:00:00Z",
+      "headline": "Bank of America Raises Micron Price Target to $1,100, Names It a Top Pick for 2027 on HBM Structural Growth",
+      "impact": 7,
+      "direction": "bullish",
+      "scope": "company",
+      "tickers": [
+        "MU",
+        "NVDA",
+        "TSM",
+        "AMD"
+      ],
+      "why": "Bank of America raised its price target on Micron Technology to $1,100 and named the stock a Top Pick for 2027, citing structural demand growth for high-bandwidth memory (HBM) used in AI datacenters. The major-bank endorsement helps offset broader memory cycle concerns and underscores strong earnings visibility for premium DRAM components.",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kNFlnb1ZnMTFaZ25yZGhMRk1KRmxCamp2SHoybG5jQVpEdVBaWWhsMEIwWkpaS3c1cnZyanJSYmhoRk92RjFaQ043QkRYT3YtdTV4Tlg0MF9aZVU5a1lOdzlfQ0JFUFVFOGxrMjhmckdzX0FwWHc?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261228-semis-trump-allows-chip-export-curbs-law-without-signature",
+      "time": "2026-12-28T08:00:00Z",
+      "headline": "Trump Says China Chip Bill Is \u2018Bad And Dangerous\u2019 But Will Let It Pass \u2013 NVDA, AMD, INTC Stocks Slip",
+      "impact": 9,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "INTC",
+        "TSM",
+        "ASML",
+        "AVGO"
+      ],
+      "why": "US President Trump announced he will not sign the congressional AI chip export control bill, calling it 'bad and dangerous' for US-China ties, but confirmed he will allow it to take effect without his signature. This decision guarantees the legislation becomes law without a presidential veto, imposing tighter legal export restrictions on high-performance semiconductors and pressuring global chipmakers' long-term revenue in overseas markets.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjNEcGJGRGtIQ1dpWkxLQ2NaTnl6eEJBNFdHd1VBdXp6cEx0cjBJejZDdnRGNDM3UVhFZ0RFbWpHUERTYXJtTm0xYVcza3hCZ3NpU0NGd2lWNlhocDBhRkozQWNSYXhqb2tBdTJ3ZmU2bFJYYlhfc3I4NTNmX053NGg0LVNMRFl6OXdWS0h4UVk0TG9NTFE?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261226-smci-share-authorization-increase-proxy",
       "time": "2026-12-26T12:00:00Z",
@@ -722,52 +760,6 @@
       "why": "Securing regulatory approval for driverless commercial operation clears a critical hurdle for Tesla to monetize its autonomous ride-hailing network. This shift unlocks potential high-margin software recurring revenue streams for Tesla while escalating competitive pressure on rival platform operators like Alphabet's Waymo.",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/tesla-california-dmv-unsupervised-autonomous-testing-permit",
-      "alerted": false
-    },
-    {
-      "id": "20261211-tsm-apple-2nm-capacity-lockin-2027",
-      "time": "2026-12-11T07:30:00Z",
-      "headline": "TSMC secures expanded 2nm wafer prepayment allocations from Apple and Nvidia for 2027 production lines",
-      "impact": 8,
-      "direction": "bullish",
-      "scope": "sector",
-      "tickers": [
-        "TSM",
-        "AAPL",
-        "NVDA",
-        "ASML",
-        "LRCX",
-        "AMAT"
-      ],
-      "why": "Customer prepayments lock in high-margin utilization for TSMC's upcoming N2 process node, substantially derisking capital intensity and expanding foundry gross margin visibility. This long-term commitment guarantees order flow for advanced lithography and etch equipment suppliers (ASML, LRCX, AMAT) while securing leading-edge silicon capacity exclusively for key chip designers (AAPL, NVDA).",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/tsmc-apple-nvidia-2nm-wafer-prepayments-2027",
-      "alerted": false
-    },
-    {
-      "id": "20261210-semis-ndaa-chip-curbs-fail-house-vote",
-      "time": "2026-12-10T21:30:00Z",
-      "headline": "House fails to advance defense authorization carrying AI chip export controls, stalling China curbs",
-      "impact": 8,
-      "direction": "bullish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "INTC",
-        "AVGO",
-        "TSM",
-        "ASML",
-        "AMAT",
-        "LRCX",
-        "KLAC",
-        "MU",
-        "QCOM",
-        "SMCI"
-      ],
-      "why": "The procedural failure on the rule removes, at least into year-end, the statutory location-verification and equipment-perimeter mandates that would have hard-capped addressable China revenue for US accelerator vendors and pulled ASML/AMAT/LRCX/KLAC service and tool revenue inside a US-defined perimeter. Export restrictions written into law are far harder to license around than BIS rules, so a stall preserves optionality on a revenue line the sell-side has been zeroing out. The offset is duration risk: the same text can ride a later vehicle, so this is a delay in the overhang rather than its removal.",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnZpRk95X0NfakEzUGFxMHRveGVVSW92bkhuSTdGTkNLbTBDUEJUZGxvVDlHMGhIM284YUwyeGl3Uk15TmRhWWQ1dmRwbmJmeEU0aV9ISHlXTkZHR0dCOExPeVc0LW9yYURwdnVmbnlYbUs2d1lJREE1MlB4bE1wS1RpWExuZ0xhNzBMY1NOSmpuRUkydkRmU1NWWU1jamtJSjJZaGJvRFIwZU3SAbABQVVfeXFMUEtFMmRnTUdDV2E5eW5UVlIzRkZ0MlJqMGZBaEgwRG4zTE45WUVEbnl6SGVVeEt0NEV4TmRlM3I5YXBlV181cjRYMFo3bXNoZEN5TkliaW10LWtTSWc2WEhmeXBFbXVFc1RJM3FwcGpWMGVjVTJuYnZjNUFFYjgyOWpicDhIUFlfZ0JxaldacHZFUlFSTzlxOU0xZ3BqRW04WFBETUNTbkxMNGtrSzRfVmk?oc=5",
       "alerted": false
     }
   ]
