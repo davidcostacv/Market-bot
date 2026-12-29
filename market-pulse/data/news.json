@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-28T07:14:31Z",
-  "session_date": "2026-12-28",
+  "generated_at": "2026-12-29T07:34:04Z",
+  "session_date": "2026-12-29",
   "items": [
+    {
+      "id": "20261229-tsm-trump-taiwan-china-sovereignty-pushback",
+      "time": "2026-12-29T08:00:00Z",
+      "headline": "Trump calls Taiwan part of China and is met with pushback by the island - NBC News",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "TSM",
+        "NVDA",
+        "AMD",
+        "AAPL",
+        "AVGO",
+        "QCOM"
+      ],
+      "why": "Trump asserted that Taiwan is part of China and warned that US semiconductor export restrictions could provoke an invasion or broader global conflict, triggering official diplomatic pushback from Taipei. Questioning Taiwan's sovereignty and escalating conflict rhetoric elevates the geopolitical risk premium for TSMC's advanced fabrication facilities, threatening the supply continuity and multiples of major US fabless chip designers reliant on Taiwan for leading-edge production.",
+      "source": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVN0UjE5aGptX3lmV1JlU0dkSW5pWVZQNGQtMXp5UVR1ei0yY1pub0d3NzlobnJUMmV0VFR6cVE4VU91VkVQYVNObFl2Um9tNHl0eFp6QWFXZWZRd29KejdHMDlZWUIwTFJ4cGtkeVJ3OWl3YTNXcGExd3RvVjBXZUI1b3RyM0hadlI4a0c1ZWlDVDVkTjdydG9UNWpSVTZVeXc?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261228-mu-bofa-raises-target-top-pick-2027",
       "time": "2026-12-28T10:00:00Z",
@@ -744,22 +764,6 @@
       "why": "Decelerating wholesale price pressure alleviates fears of supply-chain margin compression for corporate earnings following sticky consumer inflation prints. The benign reading stabilizes benchmark Treasury yields, offering multiple expansion relief across long-duration growth and large-cap tech equities.",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/us-ppi-november-2026-wholesale-inflation-2026-12-11",
-      "alerted": false
-    },
-    {
-      "id": "20261211-tsla-california-robotaxi-unsupervised-permit-grant",
-      "time": "2026-12-11T10:00:00Z",
-      "headline": "California DMV grants Tesla approval for commercial unsupervised autonomous testing in select zones",
-      "impact": 8,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "TSLA",
-        "GOOGL"
-      ],
-      "why": "Securing regulatory approval for driverless commercial operation clears a critical hurdle for Tesla to monetize its autonomous ride-hailing network. This shift unlocks potential high-margin software recurring revenue streams for Tesla while escalating competitive pressure on rival platform operators like Alphabet's Waymo.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/tesla-california-dmv-unsupervised-autonomous-testing-permit",
       "alerted": false
     }
   ]
