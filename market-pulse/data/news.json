@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:34:04Z",
+  "generated_at": "2026-12-29T20:18:02Z",
   "session_date": "2026-12-29",
   "items": [
     {
@@ -20,6 +20,42 @@
       "why": "Trump asserted that Taiwan is part of China and warned that US semiconductor export restrictions could provoke an invasion or broader global conflict, triggering official diplomatic pushback from Taipei. Questioning Taiwan's sovereignty and escalating conflict rhetoric elevates the geopolitical risk premium for TSMC's advanced fabrication facilities, threatening the supply continuity and multiples of major US fabless chip designers reliant on Taiwan for leading-edge production.",
       "source": "NBC News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVN0UjE5aGptX3lmV1JlU0dkSW5pWVZQNGQtMXp5UVR1ei0yY1pub0d3NzlobnJUMmV0VFR6cVE4VU91VkVQYVNObFl2Um9tNHl0eFp6QWFXZWZRd29KejdHMDlZWUIwTFJ4cGtkeVJ3OWl3YTNXcGExd3RvVjBXZUI1b3RyM0hadlI4a0c1ZWlDVDVkTjdydG9UNWpSVTZVeXc?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261229-nvda-bofa-slashes-target-excludes-top-picks",
+      "time": "2026-12-29T00:00:00Z",
+      "headline": "Nvidia Stock Left Out of Bank of America\u2019s Top 5 Chip Picks for 2027 as Price Target Slashed 36%",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "TSM",
+        "MU"
+      ],
+      "why": "Bank of America slashed its price target on Nvidia by 36% and omitted the GPU maker from its list of top five semiconductor stock picks for 2027. The substantial target cut reflects growing sell-side concerns over margin compression and revenue deceleration stemming from stricter export controls. The decision adds near-term multiple compression pressure across major AI hardware suppliers.",
+      "source": "Stocks Down Under",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40eUdBZlJIZTkxZl9iNThOeHdEXzhhQjVJVWswVkNhMEVJNWtncXYzNDJKSFNRc2lMdUdOWHRFTVdjM1NOa3ZGQnRDNFBwd1h5YzV0aTZzcTVSdTJDWEduMXU3alhiMUlJSUhiYzJ1UUx0bEZZTU1KdFppeTZBQQ?oc=5",
+      "alerted": false
+    },
+    {
+      "id": "20261229-nvda-singapore-charges-megaspeed-chip-diversion",
+      "time": "2026-12-29T00:00:00Z",
+      "headline": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+      "impact": 6,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "SMCI",
+        "TSM"
+      ],
+      "why": "Singapore authorities have formally charged tech firm Megaspeed for illicitly transferring Nvidia AI servers, expanding global enforcement of U.S. export restrictions. Formal criminal proceedings signal tighter international compliance scrutiny on intermediary distributors and server integrators operating in Southeast Asia. Enhanced regulatory friction threatens to disrupt secondary distribution channels for high-performance GPUs into restricted markets.",
+      "source": "electronics.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSGQ5bzFPQkVnYlFKek1wMzlhajFLTkFiOU9XbEVFaW1ONFVLZnZUN2FDeVZWSE5hVklWMWRMeDFYWXozM0gzcVVhQmJvVTR2Y2JMNl9qTlhJRzhxZm9uUS1HVFBON0w4dVJNUUYyYnhUUTVrZ0xzRFNxX3NId2ljWUY5SF9lTGJIRVBxTk5aUjdwZW81cFlvWHVDNG9kT21POVgxRVNLRkZWSElqVmxGREEtOTJaSHhNVDNJbVdseENoVTlTajBYX0NkSENfQ0hsTTF5Ri1ST2VEZFVNNW4xWGhpXzRWNnc0eVVYZNIB8gFBVV95cUxOS01kQ241UXRSYWlDUWdzQ2VBd0ZvMzVwR1AxaUNlaGlLVU5WVmd6cEo2R09FWFM5M19ZN29UZjBUSGhYcjZlRnhDbk1yTWs4SkhsaEpuOExNTjR1XzVUMzVnRG5rbUJwUjVpSkZQUGtscU1nOXo0RWF2emxiWDBzSU9UWWMwX1RYajlYYWI2N2VRSlR3dmxudFNKUGs3VXBPcDF3RW94NXdyQmIwQWJjS2s2a2dRZmlOb2NRZGpsSTB5NjNiaERjSmtmY2lGQ3B5MVR6emh6SWp4clRDcTZjMUpzRXBmekk3c09Xcy02NlZYUQ?oc=5",
       "alerted": false
     },
     {
@@ -727,43 +763,6 @@
       "why": "AMD secured an $8.2 billion AI hardware infrastructure deal with Fei-Fei Li's spatial intelligence startup, World Labs. The multi-year supply commitment significantly boosts revenue visibility for AMD's Instinct accelerator roadmap, demonstrating enterprise validation as a key alternative to Nvidia while driving advanced packaging wafer demand at TSMC.",
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa1hNZmtmUlgzaXV1N21CdDhydmJQZ1laSEZPRkZhT3E2VEhJVkk5Zml6aFphRjlyM3ZYcFVFSEdwcWVXMFFPLTdvbkFaSFVUS3IzT1VUb3g4VHYzdnRvNFc3WExCYnV3TEpNNWJkd3pxM3FTTjhGZXZUWDVDWVppT0RMRDJlSGpyT2lGZ0VrQm9DWmdkQ1ZNMjFxYks?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261212-mu-deutsche-bank-target-cut",
-      "time": "2026-12-12T00:00:00Z",
-      "headline": "Deutsche Bank Cuts Micron Price Target by More Than 30% But Stays Bullish, Sees AI Raising the Earnings Floor",
-      "impact": 7,
-      "direction": "bearish",
-      "scope": "company",
-      "tickers": [
-        "MU",
-        "WDC",
-        "NVDA"
-      ],
-      "why": "Deutsche Bank slashed its price target on Micron Technology by over 30% just ahead of its December 17 earnings report. The sharp downward revision reflects near-term pricing pressure and margin compression in consumer DRAM/NAND markets, repricing near-term earnings expectations even as long-term AI-driven high-bandwidth memory (HBM) demand remains intact.",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE49bno2OGNob3E4NG0yQjFXMENCakdGdlVQLTktRWZJZVFmWGljOTlpbWtCYUdMRDBZcU9TNWNTTkZHSC1ic2ZVYVo4UGNfS2c4RFJtaXdPX05hclRZUlU0ZFVRNGtCd3hHR216VEN4a3EyRUVlTnc?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261211-macro-november-ppi-wholesale-inflation-cools",
-      "time": "2026-12-11T13:30:00Z",
-      "headline": "November PPI rises 0.2% month-over-month, matching expectations while core wholesale inflation decelerates",
-      "impact": 7,
-      "direction": "bullish",
-      "scope": "macro",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "AAPL",
-        "MSFT",
-        "NVDA"
-      ],
-      "why": "Decelerating wholesale price pressure alleviates fears of supply-chain margin compression for corporate earnings following sticky consumer inflation prints. The benign reading stabilizes benchmark Treasury yields, offering multiple expansion relief across long-duration growth and large-cap tech equities.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/us-ppi-november-2026-wholesale-inflation-2026-12-11",
       "alerted": false
     }
   ]
