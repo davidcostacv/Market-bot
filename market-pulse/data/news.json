@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-30T07:01:39Z",
+  "generated_at": "2026-12-30T19:49:58Z",
   "session_date": "2026-12-30",
   "items": [
+    {
+      "id": "20261230-asml-sk-hynix-7b-order",
+      "time": "2026-12-30T08:00:00Z",
+      "headline": "SK Hynix Stock Rises Premarket After $7B ASML Order",
+      "impact": 8,
+      "direction": "bullish",
+      "scope": "sector",
+      "tickers": [
+        "ASML",
+        "MU",
+        "NVDA"
+      ],
+      "why": "SK Hynix placed a massive $7 billion purchase order with ASML for advanced EUV lithography systems to scale high-bandwidth memory (HBM) and DRAM manufacturing capacity. The order provides substantial multi-quarter revenue visibility for ASML while signaling aggressive capex expansion that increases competitive pressure on memory rival Micron.",
+      "source": "Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3dsMnRjUWdiWDIzcXhsaTdpS0c2elF1ZzlGWVMydF9YanZ2M2x0TVFRckF5LWg4bWhfV0Z3WnZhTDRTZE1SUVM3THc4VmFlOU1LYktCTkRPUlkta2VwVmF6ektXSHdhODI3dVdFdXpTVEV2U1_ySnUwUDg2RjlEY2ZMdlRYMC1RclRVbGRZRVlYMHQyZU9MQUFRdnFjQUpLUDdwX3ZJNElYcU9Uc0tzalhsVHdNdw?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261229-tsm-trump-taiwan-china-sovereignty-pushback",
       "time": "2026-12-29T08:00:00Z",
@@ -746,23 +763,6 @@
       "why": "Nvidia's strategic expansion into direct AI server leasing disintermediates server OEMs, capturing system-level margins and disallocating hardware assembly and financing revenue. This structural disintermediation compresses long-term gross margin expectations and reduces enterprise server order visibility for hardware integrators such as Dell, Super Micro, and Hewlett Packard Enterprise.",
       "source": "Beinsure",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX1lfdk1rT3EzZnV0cEFYNEtlZmtzREs1SXQ3Y0hfdFlfVEVhTGlqLXhGRC04d0tpT05oTEE4RkVQZzZwWnExWER4Z1dtNHNtSE8wM3FkeGp1d2l6TXgtNE1sRk9oejZNUnNSck1keDg2VFhaWEE4VDZBanF0X19la29WSnFwNTNXdDFz?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261212-amd-fei-fei-li-world-labs-deal",
-      "time": "2026-12-12T00:00:00Z",
-      "headline": "Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup",
-      "impact": 8,
-      "direction": "bullish",
-      "scope": "company",
-      "tickers": [
-        "AMD",
-        "NVDA",
-        "TSM"
-      ],
-      "why": "AMD secured an $8.2 billion AI hardware infrastructure deal with Fei-Fei Li's spatial intelligence startup, World Labs. The multi-year supply commitment significantly boosts revenue visibility for AMD's Instinct accelerator roadmap, demonstrating enterprise validation as a key alternative to Nvidia while driving advanced packaging wafer demand at TSMC.",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa1hNZmtmUlgzaXV1N21CdDhydmJQZ1laSEZPRkZhT3E2VEhJVkk5Zml6aFphRjlyM3ZYcFVFSEdwcWVXMFFPLTdvbkFaSFVUS3IzT1VUb3g4VHYzdnRvNFc3WExCYnV3TEpNNWJkd3pxM3FTTjhGZXZUWDVDWVppT0RMRDJlSGpyT2lGZ0VrQm9DWmdkQ1ZNMjFxYks?oc=5",
       "alerted": false
     }
   ]
