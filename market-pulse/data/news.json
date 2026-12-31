@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-31T07:05:37Z",
+  "generated_at": "2026-12-31T20:04:34Z",
   "session_date": "2026-12-31",
   "items": [
+    {
+      "id": "20261231-macro-oil-yields-jump-iran-attack-risks",
+      "time": "2026-12-31T12:00:00Z",
+      "headline": "Dow Jones Futures Fall As Oil Prices, Yields Jump On Risk Of Fresh Iran Attacks - Investor's Business Daily",
+      "impact": 6,
+      "direction": "bearish",
+      "scope": "macro",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "XOM",
+        "CVX"
+      ],
+      "why": "Rising Middle East geopolitical tensions driven by threats of fresh Iranian attacks spurred a sharp rally in crude oil prices and Treasury yields. Higher energy input costs elevate broader inflation expectations while rising yields increase discount rates, compressing stock valuation multiples across equity futures into year-end.",
+      "source": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3FYaWtuQ0FJaDJqQ19IMWpPRGE2d0QyeUhodzRST2x2QW1PMGFRQUNJX2RJZWNJVG44ZmhCbF9oRi1hSDFDUG93aU1ZVVl1T1lLTVFZWlpyZEt6MVlkMEtRbjk5MExMVTZROF9YbHRoRU5EajI5Z0FkYmMyU000eUpHcXF4WGY3UUQ1OExrN2FRNWdmZjBEeVh4b2V5ejJxWmxNemJlY1g1MjByS0JQbmZENFFQMHp4NzhEXzNHRQ?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261230-asml-sk-hynix-7b-order",
       "time": "2026-12-30T08:00:00Z",
@@ -745,24 +763,6 @@
       "why": "Dutch resistance against expanded US export controls preserves ASML's ability to continue shipping and servicing deep ultraviolet (DUV) lithography systems in China. If export curbs are delayed or softened, it protects high-margin recurring maintenance revenue and backlogs across European and US wafer fabrication equipment suppliers.",
       "source": "The Hill",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcUJsZkhYcDV4MWVkWUVyS2kzM2FrSFpUaUkzS241SzdsYTJpbG5XRGpMUEVSQmhJY0dRMVFENVB4ZENXMUlFMkpraTloU1BxRUFFYXpPbTZ4YTl1dkFlODJnYnhycmN5djJ1enBLMEZrMFRvVE9XSzhPMGZ2LUQ3ZXBR?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261213-dell-nvda-ai-server-leasing-disintermediation",
-      "time": "2026-12-13T00:00:00Z",
-      "headline": "Dell stock falls 9% as Nvidia shifts to AI server leasing",
-      "impact": 7,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "DELL",
-        "NVDA",
-        "SMCI",
-        "HPE"
-      ],
-      "why": "Nvidia's strategic expansion into direct AI server leasing disintermediates server OEMs, capturing system-level margins and disallocating hardware assembly and financing revenue. This structural disintermediation compresses long-term gross margin expectations and reduces enterprise server order visibility for hardware integrators such as Dell, Super Micro, and Hewlett Packard Enterprise.",
-      "source": "Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX1lfdk1rT3EzZnV0cEFYNEtlZmtzREs1SXQ3Y0hfdFlfVEVhTGlqLXhGRC04d0tpT05oTEE4RkVQZzZwWnExWER4Z1dtNHNtSE8wM3FkeGp1d2l6TXgtNE1sRk9oejZNUnNSck1keDg2VFhaWEE4VDZBanF0X19la29WSnFwNTNXdDFz?oc=5",
       "alerted": false
     }
   ]
