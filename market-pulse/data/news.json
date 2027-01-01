@@ -1,7 +1,29 @@
 {
-  "generated_at": "2027-01-01T07:28:42Z",
+  "generated_at": "2027-01-01T20:17:52Z",
   "session_date": "2027-01-01",
   "items": [
+    {
+      "id": "20270101-china-ai-law-draft-retaliation-mechanisms",
+      "time": "2027-01-01T08:00:00Z",
+      "headline": "China releases full AI law draft, enables retaliation against foreign restrictions \u2014 proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+      "impact": 7,
+      "direction": "bearish",
+      "scope": "sector",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "MSFT",
+        "GOOGL",
+        "AAPL",
+        "META",
+        "AVGO",
+        "QCOM"
+      ],
+      "why": "China's newly published draft AI law creates a formal legal framework authorizing reciprocal countermeasures against foreign nations and corporate entities that enforce chip and tech export restrictions. The proposed regulations also mandate stricter compliance and operational oversight on offshore LLM providers, raising long-term regulatory compliance costs and execution risks for U.S. technology companies serving or expanding into the Chinese market.",
+      "source": "Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPLUtiMjZUSDdRREd0cjdyamdQVXZ4T2dlbDNxY1VxZGNQdUFVeGhJQ0FTMkRlWU5WREw1cHBSOFc3U2V5cmw0d1BPRkZXZGNMZjdrUVNHYXBMWFVPM0VSbDh3a2NXN0VURWFIMkM5WG5waEU2N2VQcFNYak5vMlB3T2d6cEsxaFBZcnNCN0R4MVIyaXI2UkVZeVl0ck9MdXdmWFluU09iZC1oWFlaMzlHM08xSjhucWVYYjZKVElOTUw4TU4tbEtiRy16TGFEQmJlcDBnaTFtSjJGNkQtTDVGSk9iOTNsOWxtQmlpNWc2NkJIWkU1UW9yU29wZWJkenFnU290bzh2NEFfNFZQaVRiWHIzeGZjM1l4ODB6YlhOdTRRWnFhcDJtNWgzcl9mYmZCSDV0Ml91N1l5M3oyRGFQX1JjVzhLcWU4SE5YZWNTbmZ1RFRRQm1V?oc=5",
+      "alerted": false
+    },
     {
       "id": "20270101-avgo-orcl-custom-silicon-deal",
       "time": "2027-01-01T00:00:00Z",
@@ -746,23 +768,6 @@
       "why": "Targeted export curbs on quantum computing hardware, cryogenics, and related software limit cross-border commercialization and international research deployments. The controls restrict foreign cloud access and licensing opportunities for leading US tech conglomerates building out commercial quantum ecosystems.",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3R1d1FoNUhPVlZIZVRrUkgxLWEtbXlDbXFVNkZfQV8yZGpvOVh1bzhHNjRBY0JmbHpjWEY0SzBrLTB2X1B6OTlvY3FkTlUzcXhqWU9tcEVEejdJeFpGQ2l2YlBRMWwwX3lkRm9veGl2dTVmSHdfSUtvcndjSDc1WUFsOHRrdzREUlhUMUJRWGYzYWVtaFV2VTJjd0Qzb2dHN1o3NWtYcXdWMFRJbHN4cXBn?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261213-nvda-huawei-ascend-tenfold-shipment-surge",
-      "time": "2026-12-13T06:45:00Z",
-      "headline": "Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions - South China Morning Post",
-      "impact": 6,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "TSM"
-      ],
-      "why": "A projected tenfold volume increase for Huawei's Ascend processors indicates accelerating domestic substitution across mainland hyperscalers and state-backed datacenters. This transition permanently reduces the total addressable market for downgraded, export-compliant accelerator lines offered by Nvidia and AMD, capping long-term revenue recovery in the region.",
-      "source": "South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEFNVHNzS1dqejVndy0zOHM3WmppcFNTdzJybE5LTUQ0VnB2cG4yWHVpYk1DOVNibUkzX1FHWEd1OE5uWldMVzZlVEEwNkIta1dKMUF5Z2ZhSmR4azVPb0E4OGtwSF9Hcnk4YWFJWEgwWU5hYkxjRXM2aGhkZWZIQVlWbG0zRnAxclBHQmV3SHdUWENwd3lqV1oyTHNCdW5NWmI4NzVWZmlXUjA4TFVlZFQ3cjhkd0xrbkRzcGdvdzdxTHQ4LVhacVVfbXTSAcwBQVVfeXFMTk85YndrS2xKX2NoQ3k1bWFHY09HVzN2VGU5R0oxNlZUcEg2bjdHR3IwRElkbkYxUGRJaHJhTExSUU9rYkdCYXBFWmlIUmtTTkNfWmk2SUFXZFR0eGRad2hxejY5VF94ck1pMnB0bXJxbldsV0tkX0VQM2g5UlZtdGlvWlMtRHo0TWlYdnpQMVBIeXlqV3V2SkFRU2NadHVycUk1WkRaRVZ3MUNlS3ZzTVExMTBDUERDdFJnOHJhX01EV0xkOGVBTFRxUC1K?oc=5",
       "alerted": false
     }
   ]
