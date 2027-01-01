@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-31T20:04:34Z",
-  "session_date": "2026-12-31",
+  "generated_at": "2027-01-01T07:28:42Z",
+  "session_date": "2027-01-01",
   "items": [
+    {
+      "id": "20270101-avgo-orcl-custom-silicon-deal",
+      "time": "2027-01-01T00:00:00Z",
+      "headline": "Broadcom\u2019s Reported $15.7B Oracle Deal Locks Out Nvidia\u2014Buy the Custom Silicon Breakout",
+      "impact": 7,
+      "direction": "bullish",
+      "scope": "sector",
+      "tickers": [
+        "AVGO",
+        "ORCL",
+        "NVDA",
+        "MRVL"
+      ],
+      "why": "Broadcom's reported $15.7 billion custom silicon arrangement with Oracle accelerates the hyperscaler transition toward proprietary ASIC accelerators and away from standard Nvidia GPUs. The contract provides multi-year revenue visibility for Broadcom's custom compute business while signaling margin pressure and market share erosion risk for Nvidia across cloud infrastructure providers.",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFJjSjlvendIMzhhR0JXQV9mdTF5ZU9LQnh6a0pZUWt1UUJRQ2N4NkpXVmdoWURUUEt3VVhRLVZwbjNEcHJHbS1OZk83dUkwUWh3dXpJZk9fUlRNbHZPeVcxMFpfWkhrUkQwb3JTMkxZQmxEUkpQRkp0bHRORG84Tzh5STBWNUgtMFhuazdRcXhQTnpTSDNlTXo3NGhHMXFBakExTzA5YjBmdlRkYVJNVFNsenhkak0wZlRoMENOdDdDazJlbVdlNA?oc=5",
+      "alerted": false
+    },
     {
       "id": "20261231-macro-oil-yields-jump-iran-attack-risks",
       "time": "2026-12-31T12:00:00Z",
@@ -745,24 +763,6 @@
       "why": "A projected tenfold volume increase for Huawei's Ascend processors indicates accelerating domestic substitution across mainland hyperscalers and state-backed datacenters. This transition permanently reduces the total addressable market for downgraded, export-compliant accelerator lines offered by Nvidia and AMD, capping long-term revenue recovery in the region.",
       "source": "South China Morning Post",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEFNVHNzS1dqejVndy0zOHM3WmppcFNTdzJybE5LTUQ0VnB2cG4yWHVpYk1DOVNibUkzX1FHWEd1OE5uWldMVzZlVEEwNkIta1dKMUF5Z2ZhSmR4azVPb0E4OGtwSF9Hcnk4YWFJWEgwWU5hYkxjRXM2aGhkZWZIQVlWbG0zRnAxclBHQmV3SHdUWENwd3lqV1oyTHNCdW5NWmI4NzVWZmlXUjA4TFVlZFQ3cjhkd0xrbkRzcGdvdzdxTHQ4LVhacVVfbXTSAcwBQVVfeXFMTk85YndrS2xKX2NoQ3k1bWFHY09HVzN2VGU5R0oxNlZUcEg2bjdHR3IwRElkbkYxUGRJaHJhTExSUU9rYkdCYXBFWmlIUmtTTkNfWmk2SUFXZFR0eGRad2hxejY5VF94ck1pMnB0bXJxbldsV0tkX0VQM2g5UlZtdGlvWlMtRHo0TWlYdnpQMVBIeXlqV3V2SkFRU2NadHVycUk1WkRaRVZ3MUNlS3ZzTVExMTBDUERDdFJnOHJhX01EV0xkOGVBTFRxUC1K?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261213-asml-netherlands-pushes-back-chip-tool-curbs",
-      "time": "2026-12-13T05:30:00Z",
-      "headline": "Netherlands makes final push to block new restrictions on chipmaking tools - The Hill",
-      "impact": 6,
-      "direction": "bullish",
-      "scope": "sector",
-      "tickers": [
-        "ASML",
-        "AMAT",
-        "LRCX",
-        "KLAC"
-      ],
-      "why": "Dutch resistance against expanded US export controls preserves ASML's ability to continue shipping and servicing deep ultraviolet (DUV) lithography systems in China. If export curbs are delayed or softened, it protects high-margin recurring maintenance revenue and backlogs across European and US wafer fabrication equipment suppliers.",
-      "source": "The Hill",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcUJsZkhYcDV4MWVkWUVyS2kzM2FrSFpUaUkzS241SzdsYTJpbG5XRGpMUEVSQmhJY0dRMVFENVB4ZENXMUlFMkpraTloU1BxRUFFYXpPbTZ4YTl1dkFlODJnYnhycmN5djJ1enBLMEZrMFRvVE9XSzhPMGZ2LUQ3ZXBR?oc=5",
       "alerted": false
     }
   ]
