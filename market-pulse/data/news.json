@@ -1,7 +1,26 @@
 {
-  "generated_at": "2027-01-01T20:17:52Z",
-  "session_date": "2027-01-01",
+  "generated_at": "2027-01-02T06:56:50Z",
+  "session_date": "2027-01-02",
   "items": [
+    {
+      "id": "20270102-nvda-wolfe-research-guidance-cut-succession-risk",
+      "time": "2027-01-02T08:00:00Z",
+      "headline": "Nvidia Earnings: Wolfe Research Says Stock Already Prices In Guidance Cut, Shareholder Flags Succession Risk",
+      "impact": 7,
+      "direction": "uncertain",
+      "scope": "company",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "TSM",
+        "AVGO",
+        "MU"
+      ],
+      "why": "Wolfe Research published commentary asserting that Nvidia's stock has already discounted a potential forward guidance reduction stemming from export restrictions and hyperscaler spending adjustments. However, emerging institutional investor concerns regarding executive succession planning introduce a governance overhang that could constrain earnings multiple expansion ahead of quarterly results.",
+      "source": "Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeVljX0lmUVBxR0ZIUElpQmVBOTZhaXJZeldOQ3N6YlZadnlpcjBZV2FzX29ZQ2hyQjloU1FMZDNBeFJmdFV0d3hZRjlVVElWRjNiMjdFSDRXcVhxQm5vNVVQVzRYTEtsV1_FQ3QzS2xSRzZSSDlRWHhGODRockxNaktqLVN5YUgzaFp1UUM4TTk1dkkxNTUzSnlMVExDYWxHLTIweDl1SEx3RG5Ib080WXRQMnp3OVRuNVB1UkZ2R2g5VUV5VEotamVwc3F3WWJaeGE0RDFpWWZsOGNlN2xjckE4ZG1xR0Y4LXhBVWp2Qmk0Tlhyc2hCZEpRUlF6RkU?oc=5",
+      "alerted": false
+    },
     {
       "id": "20270101-china-ai-law-draft-retaliation-mechanisms",
       "time": "2027-01-01T08:00:00Z",
@@ -750,24 +769,6 @@
       "why": "Restricting backside power delivery (BSPDN) electronic design automation tools and advanced node recipes globally limits foundries from deploying next-generation sub-2nm and A16 process tech outside cleared jurisdictions. This curbs Intel's international fab roadmap and creates supply chain bottlenecks for TSMC's lead customers planning 2027 deployments, driving up compliance and re-engineering costs across leading fabless chip designers.",
       "source": "Tom's Hardware",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQZ19SZ1BUUURyQmYyckZDcDUzNjB0anMyRjhVbTlEZ1QxNW5PV3ZHemRsbjFzcWlVSWhpbFlxQ3E5YjJWd2F2S0t0bDJRdUx1V2ZBeThTdnQyV1VzVDU1OWxZS3JiWXdrcXB5YTdua2N0RjUxckNjSkVuZGl1c3lidllLaUJwdlk1NWNDSHZYVE4tMWdrNFN6dHpxTzhZcE1XZEs2S2lHZjlQNWNJUl91NHZDUHc5ZVc1UGZDR3E0Y3dLYlVBY2lIaTAxZDlCbHAwdFpUcmdaWGd4NlJhYWNfQzJRcGJjOWt4RFdsanFvRGRVMVlIS08zUzR0bTM4WjRsNmRKYUFWWDNxUDZzdG96T2ZMNG1heEt2MUVBdlpQWjBZMFprUTdfZFdpa3g5YzFZT1E?oc=5",
-      "alerted": false
-    },
-    {
-      "id": "20261213-tech-us-quantum-computing-export-curbs",
-      "time": "2026-12-13T08:15:00Z",
-      "headline": "US to Impose Export Curbs on Technology in Quantum Computing - Bloomberg",
-      "impact": 5,
-      "direction": "bearish",
-      "scope": "sector",
-      "tickers": [
-        "IBM",
-        "GOOGL",
-        "MSFT",
-        "INTC"
-      ],
-      "why": "Targeted export curbs on quantum computing hardware, cryogenics, and related software limit cross-border commercialization and international research deployments. The controls restrict foreign cloud access and licensing opportunities for leading US tech conglomerates building out commercial quantum ecosystems.",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3R1d1FoNUhPVlZIZVRrUkgxLWEtbXlDbXFVNkZfQV8yZGpvOVh1bzhHNjRBY0JmbHpjWEY0SzBrLTB2X1B6OTlvY3FkTlUzcXhqWU9tcEVEejdJeFpGQ2l2YlBRMWwwX3lkRm9veGl2dTVmSHdfSUtvcndjSDc1WUFsOHRrdzREUlhUMUJRWGYzYWVtaFV2VTJjd0Qzb2dHN1o3NWtYcXdWMFRJbHN4cXBn?oc=5",
       "alerted": false
     }
   ]
